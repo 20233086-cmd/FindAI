@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Bí mật và cấu hình máy cá nhân
+.env
+*.env
+!.env.example
+
+# Dữ liệu nặng/trung gian: KHÔNG đưa lên git (xem README để biết cách lấy dữ liệu)
+data/raw/*
+data/interim/*
+data/processed/*
+!data/raw/.gitkeep
+!data/interim/.gitkeep
+!data/processed/.gitkeep
+
+# Dữ liệu mẫu giả lập được phép đưa lên
+!data/samples/
+!data/samples/*.pdf
+
+# Hệ điều hành / trình soạn thảo
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
