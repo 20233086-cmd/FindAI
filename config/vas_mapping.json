@@ -38,6 +38,13 @@
       "ten_noi_bo": "dau_tu_tai_chinh_ngan_han",
       "nhom": "tai_san"
     },
+    "BS:123": {
+      "ma_so": "123",
+      "bao_cao": "BS",
+      "ten_chuan": "Đầu tư nắm giữ đến ngày đáo hạn",
+      "ten_noi_bo": "dau_tu_nam_giu_den_ngay_dao_han",
+      "nhom": "tai_san"
+    },
     "BS:130": {
       "ma_so": "130",
       "bao_cao": "BS",
@@ -57,6 +64,13 @@
       "bao_cao": "BS",
       "ten_chuan": "Trả trước cho người bán ngắn hạn",
       "ten_noi_bo": "tra_truoc_nguoi_ban_ngan_han",
+      "nhom": "tai_san"
+    },
+    "BS:134": {
+      "ma_so": "134",
+      "bao_cao": "BS",
+      "ten_chuan": "Phải thu theo tiến độ kế hoạch hợp đồng xây dựng",
+      "ten_noi_bo": "phai_thu_theo_tien_do_ke_hoach_hop_dong",
       "nhom": "tai_san"
     },
     "BS:135": {
