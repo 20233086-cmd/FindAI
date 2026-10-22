@@ -1,0 +1,9 @@
+# Phần bắt buộc cho TV1: trích chữ/bảng, đếm trang, đọc danh mục và ghi log.
+pdfplumber==0.11.8
+pypdfium2==4.30.0
+pypdf>=5.0.0,<7.0.0
+pandas>=2.0.0,<3.0.0
+# Giữ wheel x86_64 cho macOS cũ; cryptography đời mới có thể chỉ phát hành ARM64/macOS mới.
+cryptography>=45.0.7,<46.0.0
+
+# OCR là tùy chọn. Xem README_TV1_EXTRACT.md để cài bộ tương thích macOS Intel.
