@@ -1,0 +1,10 @@
+# Bộ OCR 2.x phù hợp với macOS Intel; cài trong Python 3.10/3.11 x86_64.
+# NumPy <1.24 giữ tương thích với API cũ mà PaddleOCR 2.7.3 còn dùng.
+numpy>=1.21,<1.24
+paddlepaddle==2.6.2
+# PaddleOCR 2.x kéo pdf2docx; ghim bản có wheel Intel Mac để pip không build từ mã nguồn.
+# FinAI Extract không dùng PyMuPDF để đọc hay trích nội dung PDF.
+PyMuPDF==1.26.7
+# pdf2docx kéo OpenCV headless; ghim bản có wheel macOS Intel thay vì build phiên bản 5.x.
+opencv-python-headless==4.6.0.66
+paddleocr==2.7.3
