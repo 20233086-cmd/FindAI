@@ -1,4 +1,3 @@
-# -*- coding: utf-8 -*-
 """
 Cắt phần thuyết minh thành các chunk sạch theo tiêu đề (để làm RAG).
 
