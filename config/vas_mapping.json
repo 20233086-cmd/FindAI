@@ -1,973 +1,147 @@
 {
-  "phien_ban": "1.0",
-  "nguon": "Thông tư 200/2014/TT-BTC (mẫu B01-DN, B02-DN, B03-DN gián tiếp)",
-  "luu_y": "Bản khởi tạo, cần đối chiếu từng mã số với báo cáo thực tế của doanh nghiệp trước khi dùng.",
+  "phien_ban": "3.3",
+  "nguon": "Thông tư 200/2014/TT-BTC (Chuẩn hóaLeading Zero & Biến thể OCR)",
   "chi_tieu": {
-    "BS:100": {
-      "ma_so": "100",
-      "bao_cao": "BS",
-      "ten_chuan": "Tài sản ngắn hạn",
-      "ten_noi_bo": "tai_san_ngan_han",
-      "nhom": "tai_san"
-    },
-    "BS:110": {
-      "ma_so": "110",
-      "bao_cao": "BS",
-      "ten_chuan": "Tiền và các khoản tương đương tiền",
-      "ten_noi_bo": "tien_va_tuong_duong_tien",
-      "nhom": "tai_san"
-    },
-    "BS:111": {
-      "ma_so": "111",
-      "bao_cao": "BS",
-      "ten_chuan": "Tiền",
-      "ten_noi_bo": "tien",
-      "nhom": "tai_san"
-    },
-    "BS:112": {
-      "ma_so": "112",
-      "bao_cao": "BS",
-      "ten_chuan": "Các khoản tương đương tiền",
-      "ten_noi_bo": "cac_khoan_tuong_duong_tien",
-      "nhom": "tai_san"
-    },
-    "BS:120": {
-      "ma_so": "120",
-      "bao_cao": "BS",
-      "ten_chuan": "Đầu tư tài chính ngắn hạn",
-      "ten_noi_bo": "dau_tu_tai_chinh_ngan_han",
-      "nhom": "tai_san"
-    },
-    "BS:123": {
-      "ma_so": "123",
-      "bao_cao": "BS",
-      "ten_chuan": "Đầu tư nắm giữ đến ngày đáo hạn",
-      "ten_noi_bo": "dau_tu_nam_giu_den_ngay_dao_han",
-      "nhom": "tai_san"
-    },
-    "BS:130": {
-      "ma_so": "130",
-      "bao_cao": "BS",
-      "ten_chuan": "Các khoản phải thu ngắn hạn",
-      "ten_noi_bo": "phai_thu_ngan_han",
-      "nhom": "tai_san"
-    },
-    "BS:131": {
-      "ma_so": "131",
-      "bao_cao": "BS",
-      "ten_chuan": "Phải thu ngắn hạn của khách hàng",
-      "ten_noi_bo": "phai_thu_khach_hang_ngan_han",
-      "nhom": "tai_san"
-    },
-    "BS:132": {
-      "ma_so": "132",
-      "bao_cao": "BS",
-      "ten_chuan": "Trả trước cho người bán ngắn hạn",
-      "ten_noi_bo": "tra_truoc_nguoi_ban_ngan_han",
-      "nhom": "tai_san"
-    },
-    "BS:134": {
-      "ma_so": "134",
-      "bao_cao": "BS",
-      "ten_chuan": "Phải thu theo tiến độ kế hoạch hợp đồng xây dựng",
-      "ten_noi_bo": "phai_thu_theo_tien_do_ke_hoach_hop_dong",
-      "nhom": "tai_san"
-    },
-    "BS:135": {
-      "ma_so": "135",
-      "bao_cao": "BS",
-      "ten_chuan": "Phải thu về cho vay ngắn hạn",
-      "ten_noi_bo": "phai_thu_cho_vay_ngan_han",
-      "nhom": "tai_san"
-    },
-    "BS:136": {
-      "ma_so": "136",
-      "bao_cao": "BS",
-      "ten_chuan": "Phải thu ngắn hạn khác",
-      "ten_noi_bo": "phai_thu_ngan_han_khac",
-      "nhom": "tai_san"
-    },
-    "BS:137": {
-      "ma_so": "137",
-      "bao_cao": "BS",
-      "ten_chuan": "Dự phòng phải thu ngắn hạn khó đòi",
-      "ten_noi_bo": "du_phong_phai_thu_ngan_han",
-      "nhom": "tai_san"
-    },
-    "BS:140": {
-      "ma_so": "140",
-      "bao_cao": "BS",
-      "ten_chuan": "Hàng tồn kho",
-      "ten_noi_bo": "hang_ton_kho",
-      "nhom": "tai_san"
-    },
-    "BS:141": {
-      "ma_so": "141",
-      "bao_cao": "BS",
-      "ten_chuan": "Hàng tồn kho (chi tiết)",
-      "ten_noi_bo": "hang_ton_kho_chi_tiet",
-      "nhom": "tai_san"
-    },
-    "BS:149": {
-      "ma_so": "149",
-      "bao_cao": "BS",
-      "ten_chuan": "Dự phòng giảm giá hàng tồn kho",
-      "ten_noi_bo": "du_phong_hang_ton_kho",
-      "nhom": "tai_san"
-    },
-    "BS:150": {
-      "ma_so": "150",
-      "bao_cao": "BS",
-      "ten_chuan": "Tài sản ngắn hạn khác",
-      "ten_noi_bo": "tai_san_ngan_han_khac",
-      "nhom": "tai_san"
-    },
-    "BS:151": {
-      "ma_so": "151",
-      "bao_cao": "BS",
-      "ten_chuan": "Chi phí trả trước ngắn hạn",
-      "ten_noi_bo": "chi_phi_tra_truoc_ngan_han",
-      "nhom": "tai_san"
-    },
-    "BS:152": {
-      "ma_so": "152",
-      "bao_cao": "BS",
-      "ten_chuan": "Thuế giá trị gia tăng được khấu trừ",
-      "ten_noi_bo": "thue_gtgt_duoc_khau_tru",
-      "nhom": "tai_san"
-    },
-    "BS:153": {
-      "ma_so": "153",
-      "bao_cao": "BS",
-      "ten_chuan": "Thuế và các khoản khác phải thu Nhà nước",
-      "ten_noi_bo": "thue_phai_thu_nha_nuoc",
-      "nhom": "tai_san"
-    },
-    "BS:200": {
-      "ma_so": "200",
-      "bao_cao": "BS",
-      "ten_chuan": "Tài sản dài hạn",
-      "ten_noi_bo": "tai_san_dai_han",
-      "nhom": "tai_san"
-    },
-    "BS:210": {
-      "ma_so": "210",
-      "bao_cao": "BS",
-      "ten_chuan": "Các khoản phải thu dài hạn",
-      "ten_noi_bo": "phai_thu_dai_han",
-      "nhom": "tai_san"
-    },
-    "BS:215": {
-      "ma_so": "215",
-      "bao_cao": "BS",
-      "ten_chuan": "Phải thu về cho vay dài hạn",
-      "ten_noi_bo": "phai_thu_cho_vay_dai_han",
-      "nhom": "tai_san"
-    },
-    "BS:216": {
-      "ma_so": "216",
-      "bao_cao": "BS",
-      "ten_chuan": "Phải thu dài hạn khác",
-      "ten_noi_bo": "phai_thu_dai_han_khac",
-      "nhom": "tai_san"
-    },
-    "BS:219": {
-      "ma_so": "219",
-      "bao_cao": "BS",
-      "ten_chuan": "Dự phòng phải thu dài hạn khó đòi",
-      "ten_noi_bo": "du_phong_phai_thu_dai_han",
-      "nhom": "tai_san"
-    },
-    "BS:220": {
-      "ma_so": "220",
-      "bao_cao": "BS",
-      "ten_chuan": "Tài sản cố định",
-      "ten_noi_bo": "tai_san_co_dinh",
-      "nhom": "tai_san"
-    },
-    "BS:221": {
-      "ma_so": "221",
-      "bao_cao": "BS",
-      "ten_chuan": "Tài sản cố định hữu hình",
-      "ten_noi_bo": "tscd_huu_hinh",
-      "nhom": "tai_san"
-    },
-    "BS:222": {
-      "ma_so": "222",
-      "bao_cao": "BS",
-      "ten_chuan": "Nguyên giá TSCĐ hữu hình",
-      "ten_noi_bo": "nguyen_gia_tscd_huu_hinh",
-      "nhom": "tai_san"
-    },
-    "BS:223": {
-      "ma_so": "223",
-      "bao_cao": "BS",
-      "ten_chuan": "Giá trị hao mòn lũy kế TSCĐ hữu hình",
-      "ten_noi_bo": "hao_mon_luy_ke_tscd_huu_hinh",
-      "nhom": "tai_san"
-    },
-    "BS:224": {
-      "ma_so": "224",
-      "bao_cao": "BS",
-      "ten_chuan": "Tài sản cố định thuê tài chính",
-      "ten_noi_bo": "tscd_thue_tai_chinh",
-      "nhom": "tai_san"
-    },
-    "BS:225": {
-      "ma_so": "225",
-      "bao_cao": "BS",
-      "ten_chuan": "Nguyên giá TSCĐ thuê tài chính",
-      "ten_noi_bo": "nguyen_gia_tscd_thue_tai_chinh",
-      "nhom": "tai_san"
-    },
-    "BS:226": {
-      "ma_so": "226",
-      "bao_cao": "BS",
-      "ten_chuan": "Giá trị hao mòn lũy kế TSCĐ thuê tài chính",
-      "ten_noi_bo": "hao_mon_luy_ke_tscd_thue_tai_chinh",
-      "nhom": "tai_san"
-    },
-    "BS:227": {
-      "ma_so": "227",
-      "bao_cao": "BS",
-      "ten_chuan": "Tài sản cố định vô hình",
-      "ten_noi_bo": "tscd_vo_hinh",
-      "nhom": "tai_san"
-    },
-    "BS:230": {
-      "ma_so": "230",
-      "bao_cao": "BS",
-      "ten_chuan": "Bất động sản đầu tư",
-      "ten_noi_bo": "bat_dong_san_dau_tu",
-      "nhom": "tai_san"
-    },
-    "BS:240": {
-      "ma_so": "240",
-      "bao_cao": "BS",
-      "ten_chuan": "Tài sản dở dang dài hạn",
-      "ten_noi_bo": "tai_san_do_dang_dai_han",
-      "nhom": "tai_san"
-    },
-    "BS:242": {
-      "ma_so": "242",
-      "bao_cao": "BS",
-      "ten_chuan": "Chi phí xây dựng cơ bản dở dang",
-      "ten_noi_bo": "chi_phi_xdcb_do_dang",
-      "nhom": "tai_san"
-    },
-    "BS:250": {
-      "ma_so": "250",
-      "bao_cao": "BS",
-      "ten_chuan": "Đầu tư tài chính dài hạn",
-      "ten_noi_bo": "dau_tu_tai_chinh_dai_han",
-      "nhom": "tai_san"
-    },
-    "BS:252": {
-      "ma_so": "252",
-      "bao_cao": "BS",
-      "ten_chuan": "Đầu tư vào công ty liên doanh, liên kết",
-      "ten_noi_bo": "dau_tu_cong_ty_lien_doanh_lien_ket",
-      "nhom": "tai_san"
-    },
-    "BS:253": {
-      "ma_so": "253",
-      "bao_cao": "BS",
-      "ten_chuan": "Đầu tư góp vốn vào đơn vị khác",
-      "ten_noi_bo": "dau_tu_gop_von_don_vi_khac",
-      "nhom": "tai_san"
-    },
-    "BS:254": {
-      "ma_so": "254",
-      "bao_cao": "BS",
-      "ten_chuan": "Dự phòng đầu tư tài chính dài hạn",
-      "ten_noi_bo": "du_phong_dau_tu_tai_chinh_dai_han",
-      "nhom": "tai_san"
-    },
-    "BS:255": {
-      "ma_so": "255",
-      "bao_cao": "BS",
-      "ten_chuan": "Đầu tư nắm giữ đến ngày đáo hạn dài hạn",
-      "ten_noi_bo": "dau_tu_nam_giu_den_ngay_dao_han_dai_han",
-      "nhom": "tai_san"
-    },
-    "BS:260": {
-      "ma_so": "260",
-      "bao_cao": "BS",
-      "ten_chuan": "Tài sản dài hạn khác",
-      "ten_noi_bo": "tai_san_dai_han_khac",
-      "nhom": "tai_san"
-    },
-    "BS:261": {
-      "ma_so": "261",
-      "bao_cao": "BS",
-      "ten_chuan": "Chi phí trả trước dài hạn",
-      "ten_noi_bo": "chi_phi_tra_truoc_dai_han",
-      "nhom": "tai_san"
-    },
-    "BS:262": {
-      "ma_so": "262",
-      "bao_cao": "BS",
-      "ten_chuan": "Tài sản thuế thu nhập hoãn lại",
-      "ten_noi_bo": "tai_san_thue_hoan_lai",
-      "nhom": "tai_san"
-    },
-    "BS:269": {
-      "ma_so": "269",
-      "bao_cao": "BS",
-      "ten_chuan": "Lợi thế thương mại",
-      "ten_noi_bo": "loi_the_thuong_mai",
-      "nhom": "tai_san"
-    },
-    "BS:270": {
-      "ma_so": "270",
-      "bao_cao": "BS",
-      "ten_chuan": "Tổng cộng tài sản",
-      "ten_noi_bo": "tong_tai_san",
-      "nhom": "tai_san"
-    },
-    "BS:300": {
-      "ma_so": "300",
-      "bao_cao": "BS",
-      "ten_chuan": "Nợ phải trả",
-      "ten_noi_bo": "no_phai_tra",
-      "nhom": "nguon_von"
-    },
-    "BS:310": {
-      "ma_so": "310",
-      "bao_cao": "BS",
-      "ten_chuan": "Nợ ngắn hạn",
-      "ten_noi_bo": "no_ngan_han",
-      "nhom": "nguon_von"
-    },
-    "BS:311": {
-      "ma_so": "311",
-      "bao_cao": "BS",
-      "ten_chuan": "Phải trả người bán ngắn hạn",
-      "ten_noi_bo": "phai_tra_nguoi_ban_ngan_han",
-      "nhom": "nguon_von"
-    },
-    "BS:312": {
-      "ma_so": "312",
-      "bao_cao": "BS",
-      "ten_chuan": "Người mua trả tiền trước ngắn hạn",
-      "ten_noi_bo": "nguoi_mua_tra_tien_truoc_ngan_han",
-      "nhom": "nguon_von"
-    },
-    "BS:313": {
-      "ma_so": "313",
-      "bao_cao": "BS",
-      "ten_chuan": "Thuế và các khoản phải nộp Nhà nước",
-      "ten_noi_bo": "thue_phai_nop_nha_nuoc",
-      "nhom": "nguon_von"
-    },
-    "BS:314": {
-      "ma_so": "314",
-      "bao_cao": "BS",
-      "ten_chuan": "Phải trả người lao động",
-      "ten_noi_bo": "phai_tra_nguoi_lao_dong",
-      "nhom": "nguon_von"
-    },
-    "BS:315": {
-      "ma_so": "315",
-      "bao_cao": "BS",
-      "ten_chuan": "Chi phí phải trả ngắn hạn",
-      "ten_noi_bo": "chi_phi_phai_tra_ngan_han",
-      "nhom": "nguon_von"
-    },
-    "BS:317": {
-      "ma_so": "317",
-      "bao_cao": "BS",
-      "ten_chuan": "Phải trả theo tiến độ kế hoạch hợp đồng xây dựng",
-      "ten_noi_bo": "phai_tra_theo_tien_do_ke_hoach_hop_dong",
-      "nhom": "nguon_von"
-    },
-    "BS:318": {
-      "ma_so": "318",
-      "bao_cao": "BS",
-      "ten_chuan": "Doanh thu chưa thực hiện ngắn hạn",
-      "ten_noi_bo": "doanh_thu_chua_thuc_hien_ngan_han",
-      "nhom": "nguon_von"
-    },
-    "BS:319": {
-      "ma_so": "319",
-      "bao_cao": "BS",
-      "ten_chuan": "Phải trả ngắn hạn khác",
-      "ten_noi_bo": "phai_tra_ngan_han_khac",
-      "nhom": "nguon_von"
-    },
-    "BS:320": {
-      "ma_so": "320",
-      "bao_cao": "BS",
-      "ten_chuan": "Vay và nợ thuê tài chính ngắn hạn",
-      "ten_noi_bo": "vay_ngan_han",
-      "nhom": "nguon_von"
-    },
-    "BS:321": {
-      "ma_so": "321",
-      "bao_cao": "BS",
-      "ten_chuan": "Dự phòng phải trả ngắn hạn",
-      "ten_noi_bo": "du_phong_phai_tra_ngan_han",
-      "nhom": "nguon_von"
-    },
-    "BS:322": {
-      "ma_so": "322",
-      "bao_cao": "BS",
-      "ten_chuan": "Quỹ khen thưởng, phúc lợi",
-      "ten_noi_bo": "quy_khen_thuong_phuc_loi",
-      "nhom": "nguon_von"
-    },
-    "BS:330": {
-      "ma_so": "330",
-      "bao_cao": "BS",
-      "ten_chuan": "Nợ dài hạn",
-      "ten_noi_bo": "no_dai_han",
-      "nhom": "nguon_von"
-    },
-    "BS:336": {
-      "ma_so": "336",
-      "bao_cao": "BS",
-      "ten_chuan": "Doanh thu chưa thực hiện dài hạn",
-      "ten_noi_bo": "doanh_thu_chua_thuc_hien_dai_han",
-      "nhom": "nguon_von"
-    },
-    "BS:337": {
-      "ma_so": "337",
-      "bao_cao": "BS",
-      "ten_chuan": "Phải trả dài hạn khác",
-      "ten_noi_bo": "phai_tra_dai_han_khac",
-      "nhom": "nguon_von"
-    },
-    "BS:338": {
-      "ma_so": "338",
-      "bao_cao": "BS",
-      "ten_chuan": "Vay và nợ thuê tài chính dài hạn",
-      "ten_noi_bo": "vay_dai_han",
-      "nhom": "nguon_von"
-    },
-    "BS:341": {
-      "ma_so": "341",
-      "bao_cao": "BS",
-      "ten_chuan": "Thuế thu nhập hoãn lại phải trả",
-      "ten_noi_bo": "thue_hoan_lai_phai_tra",
-      "nhom": "nguon_von"
-    },
-    "BS:342": {
-      "ma_so": "342",
-      "bao_cao": "BS",
-      "ten_chuan": "Dự phòng phải trả dài hạn",
-      "ten_noi_bo": "du_phong_phai_tra_dai_han",
-      "nhom": "nguon_von"
-    },
-    "BS:343": {
-      "ma_so": "343",
-      "bao_cao": "BS",
-      "ten_chuan": "Quỹ phát triển khoa học và công nghệ",
-      "ten_noi_bo": "quy_phat_trien_khcn",
-      "nhom": "nguon_von"
-    },
-    "BS:400": {
-      "ma_so": "400",
-      "bao_cao": "BS",
-      "ten_chuan": "Vốn chủ sở hữu",
-      "ten_noi_bo": "von_chu_so_huu",
-      "nhom": "nguon_von"
-    },
-    "BS:410": {
-      "ma_so": "410",
-      "bao_cao": "BS",
-      "ten_chuan": "Vốn chủ sở hữu (chi tiết)",
-      "ten_noi_bo": "von_chu_so_huu_chi_tiet",
-      "nhom": "nguon_von"
-    },
-    "BS:411": {
-      "ma_so": "411",
-      "bao_cao": "BS",
-      "ten_chuan": "Vốn góp của chủ sở hữu",
-      "ten_noi_bo": "von_gop_chu_so_huu",
-      "nhom": "nguon_von"
-    },
-    "BS:411a": {
-      "ma_so": "411a",
-      "bao_cao": "BS",
-      "ten_chuan": "Cổ phiếu phổ thông có quyền biểu quyết",
-      "ten_noi_bo": "co_phieu_pho_thong",
-      "nhom": "nguon_von"
-    },
-    "BS:412": {
-      "ma_so": "412",
-      "bao_cao": "BS",
-      "ten_chuan": "Thặng dư vốn cổ phần",
-      "ten_noi_bo": "thang_du_von_co_phan",
-      "nhom": "nguon_von"
-    },
-    "BS:414": {
-      "ma_so": "414",
-      "bao_cao": "BS",
-      "ten_chuan": "Vốn khác của chủ sở hữu",
-      "ten_noi_bo": "von_khac_chu_so_huu",
-      "nhom": "nguon_von"
-    },
-    "BS:417": {
-      "ma_so": "417",
-      "bao_cao": "BS",
-      "ten_chuan": "Chênh lệch tỷ giá hối đoái",
-      "ten_noi_bo": "chenh_lech_ty_gia",
-      "nhom": "nguon_von"
-    },
-    "BS:418": {
-      "ma_so": "418",
-      "bao_cao": "BS",
-      "ten_chuan": "Quỹ đầu tư phát triển",
-      "ten_noi_bo": "quy_dau_tu_phat_trien",
-      "nhom": "nguon_von"
-    },
-    "BS:420": {
-      "ma_so": "420",
-      "bao_cao": "BS",
-      "ten_chuan": "Quỹ khác thuộc vốn chủ sở hữu",
-      "ten_noi_bo": "quy_khac_thuoc_vcsht",
-      "nhom": "nguon_von"
-    },
-    "BS:421": {
-      "ma_so": "421",
-      "bao_cao": "BS",
-      "ten_chuan": "Lợi nhuận sau thuế chưa phân phối",
-      "ten_noi_bo": "lnst_chua_phan_phoi",
-      "nhom": "nguon_von"
-    },
-    "BS:421a": {
-      "ma_so": "421a",
-      "bao_cao": "BS",
-      "ten_chuan": "LNST chưa phân phối lũy kế của các năm trước",
-      "ten_noi_bo": "lnst_chua_phan_phoi_nam_truoc",
-      "nhom": "nguon_von"
-    },
-    "BS:421b": {
-      "ma_so": "421b",
-      "bao_cao": "BS",
-      "ten_chuan": "LNST chưa phân phối của năm nay",
-      "ten_noi_bo": "lnst_chua_phan_phoi_nam_nay",
-      "nhom": "nguon_von"
-    },
-    "BS:429": {
-      "ma_so": "429",
-      "bao_cao": "BS",
-      "ten_chuan": "Lợi ích cổ đông không kiểm soát",
-      "ten_noi_bo": "loi_ich_co_dong_khong_kiem_soat",
-      "nhom": "nguon_von"
-    },
-    "BS:430": {
-      "ma_so": "430",
-      "bao_cao": "BS",
-      "ten_chuan": "Nguồn kinh phí và quỹ khác",
-      "ten_noi_bo": "nguon_kinh_phi_va_quy_khac",
-      "nhom": "nguon_von"
-    },
-    "BS:431": {
-      "ma_so": "431",
-      "bao_cao": "BS",
-      "ten_chuan": "Nguồn kinh phí",
-      "ten_noi_bo": "nguon_kinh_phi",
-      "nhom": "nguon_von"
-    },
-    "BS:440": {
-      "ma_so": "440",
-      "bao_cao": "BS",
-      "ten_chuan": "Tổng cộng nguồn vốn",
-      "ten_noi_bo": "tong_nguon_von",
-      "nhom": "nguon_von"
-    },
-    "IS:01": {
-      "ma_so": "01",
-      "bao_cao": "IS",
-      "ten_chuan": "Doanh thu bán hàng và cung cấp dịch vụ",
-      "ten_noi_bo": "doanh_thu_ban_hang",
-      "nhom": "ket_qua"
-    },
-    "IS:02": {
-      "ma_so": "02",
-      "bao_cao": "IS",
-      "ten_chuan": "Các khoản giảm trừ doanh thu",
-      "ten_noi_bo": "giam_tru_doanh_thu",
-      "nhom": "ket_qua"
-    },
-    "IS:10": {
-      "ma_so": "10",
-      "bao_cao": "IS",
-      "ten_chuan": "Doanh thu thuần về bán hàng và cung cấp dịch vụ",
-      "ten_noi_bo": "doanh_thu_thuan",
-      "nhom": "ket_qua"
-    },
-    "IS:11": {
-      "ma_so": "11",
-      "bao_cao": "IS",
-      "ten_chuan": "Giá vốn hàng bán",
-      "ten_noi_bo": "gia_von_hang_ban",
-      "nhom": "ket_qua"
-    },
-    "IS:20": {
-      "ma_so": "20",
-      "bao_cao": "IS",
-      "ten_chuan": "Lợi nhuận gộp về bán hàng và cung cấp dịch vụ",
-      "ten_noi_bo": "loi_nhuan_gop",
-      "nhom": "ket_qua"
-    },
-    "IS:21": {
-      "ma_so": "21",
-      "bao_cao": "IS",
-      "ten_chuan": "Doanh thu hoạt động tài chính",
-      "ten_noi_bo": "doanh_thu_tai_chinh",
-      "nhom": "ket_qua"
-    },
-    "IS:22": {
-      "ma_so": "22",
-      "bao_cao": "IS",
-      "ten_chuan": "Chi phí tài chính",
-      "ten_noi_bo": "chi_phi_tai_chinh",
-      "nhom": "ket_qua"
-    },
-    "IS:23": {
-      "ma_so": "23",
-      "bao_cao": "IS",
-      "ten_chuan": "Trong đó: Chi phí lãi vay",
-      "ten_noi_bo": "chi_phi_lai_vay",
-      "nhom": "ket_qua"
-    },
-    "IS:24": {
-      "ma_so": "24",
-      "bao_cao": "IS",
-      "ten_chuan": "Phần lãi hoặc lỗ trong công ty liên doanh, liên kết",
-      "ten_noi_bo": "lai_lo_cong_ty_lien_ket",
-      "nhom": "ket_qua"
-    },
-    "IS:25": {
-      "ma_so": "25",
-      "bao_cao": "IS",
-      "ten_chuan": "Chi phí bán hàng",
-      "ten_noi_bo": "chi_phi_ban_hang",
-      "nhom": "ket_qua"
-    },
-    "IS:26": {
-      "ma_so": "26",
-      "bao_cao": "IS",
-      "ten_chuan": "Chi phí quản lý doanh nghiệp",
-      "ten_noi_bo": "chi_phi_quan_ly_dn",
-      "nhom": "ket_qua"
-    },
-    "IS:30": {
-      "ma_so": "30",
-      "bao_cao": "IS",
-      "ten_chuan": "Lợi nhuận thuần từ hoạt động kinh doanh",
-      "ten_noi_bo": "loi_nhuan_thuan_hdkd",
-      "nhom": "ket_qua"
-    },
-    "IS:31": {
-      "ma_so": "31",
-      "bao_cao": "IS",
-      "ten_chuan": "Thu nhập khác",
-      "ten_noi_bo": "thu_nhap_khac",
-      "nhom": "ket_qua"
-    },
-    "IS:32": {
-      "ma_so": "32",
-      "bao_cao": "IS",
-      "ten_chuan": "Chi phí khác",
-      "ten_noi_bo": "chi_phi_khac",
-      "nhom": "ket_qua"
-    },
-    "IS:40": {
-      "ma_so": "40",
-      "bao_cao": "IS",
-      "ten_chuan": "Lợi nhuận khác",
-      "ten_noi_bo": "loi_nhuan_khac",
-      "nhom": "ket_qua"
-    },
-    "IS:50": {
-      "ma_so": "50",
-      "bao_cao": "IS",
-      "ten_chuan": "Tổng lợi nhuận kế toán trước thuế",
-      "ten_noi_bo": "loi_nhuan_truoc_thue",
-      "nhom": "ket_qua"
-    },
-    "IS:51": {
-      "ma_so": "51",
-      "bao_cao": "IS",
-      "ten_chuan": "Chi phí thuế thu nhập doanh nghiệp hiện hành",
-      "ten_noi_bo": "thue_tndn_hien_hanh",
-      "nhom": "ket_qua"
-    },
-    "IS:52": {
-      "ma_so": "52",
-      "bao_cao": "IS",
-      "ten_chuan": "Chi phí thuế thu nhập doanh nghiệp hoãn lại",
-      "ten_noi_bo": "thue_tndn_hoan_lai",
-      "nhom": "ket_qua"
-    },
-    "IS:60": {
-      "ma_so": "60",
-      "bao_cao": "IS",
-      "ten_chuan": "Lợi nhuận sau thuế thu nhập doanh nghiệp",
-      "ten_noi_bo": "loi_nhuan_sau_thue",
-      "nhom": "ket_qua"
-    },
-    "IS:61": {
-      "ma_so": "61",
-      "bao_cao": "IS",
-      "ten_chuan": "Lợi nhuận sau thuế của công ty mẹ",
-      "ten_noi_bo": "lnst_cong_ty_me",
-      "nhom": "ket_qua"
-    },
-    "IS:62": {
-      "ma_so": "62",
-      "bao_cao": "IS",
-      "ten_chuan": "Lợi nhuận sau thuế của cổ đông không kiểm soát",
-      "ten_noi_bo": "lnst_co_dong_khong_kiem_soat",
-      "nhom": "ket_qua"
-    },
-    "IS:70": {
-      "ma_so": "70",
-      "bao_cao": "IS",
-      "ten_chuan": "Lãi cơ bản trên cổ phiếu",
-      "ten_noi_bo": "lai_co_ban_tren_co_phieu",
-      "nhom": "ket_qua"
-    },
-    "IS:71": {
-      "ma_so": "71",
-      "bao_cao": "IS",
-      "ten_chuan": "Lãi suy giảm trên cổ phiếu",
-      "ten_noi_bo": "lai_suy_giam_tren_co_phieu",
-      "nhom": "ket_qua"
-    },
-    "CF:01": {
-      "ma_so": "01",
-      "bao_cao": "CF",
-      "ten_chuan": "Lợi nhuận kế toán trước thuế",
-      "ten_noi_bo": "lntt_luu_chuyen",
-      "nhom": "dong_tien"
-    },
-    "CF:02": {
-      "ma_so": "02",
-      "bao_cao": "CF",
-      "ten_chuan": "Khấu hao tài sản cố định và phân bổ lợi thế thương mại",
-      "ten_noi_bo": "khau_hao_va_loi_the_thuong_mai",
-      "nhom": "dong_tien"
-    },
-    "CF:03": {
-      "ma_so": "03",
-      "bao_cao": "CF",
-      "ten_chuan": "Các khoản dự phòng",
-      "ten_noi_bo": "cac_khoan_du_phong_cf",
-      "nhom": "dong_tien"
-    },
-    "CF:04": {
-      "ma_so": "04",
-      "bao_cao": "CF",
-      "ten_chuan": "(Lãi)/lỗ chênh lệch tỷ giá hối đoái do đánh giá lại các khoản mục tiền tệ có gốc ngoại tệ",
-      "ten_noi_bo": "lai_lo_ty_gia_chua_thuc_hien",
-      "nhom": "dong_tien"
-    },
-    "CF:05": {
-      "ma_so": "05",
-      "bao_cao": "CF",
-      "ten_chuan": "Lãi từ hoạt động đầu tư",
-      "ten_noi_bo": "lai_tu_hoat_dong_dau_tu",
-      "nhom": "dong_tien"
-    },
-    "CF:06": {
-      "ma_so": "06",
-      "bao_cao": "CF",
-      "ten_chuan": "Chi phí lãi vay",
-      "ten_noi_bo": "chi_phi_lai_vay_cf",
-      "nhom": "dong_tien"
-    },
-    "CF:08": {
-      "ma_so": "08",
-      "bao_cao": "CF",
-      "ten_chuan": "Lợi nhuận từ hoạt động kinh doanh trước những thay đổi vốn lưu động",
-      "ten_noi_bo": "ln_truoc_thay_doi_vld",
-      "nhom": "dong_tien"
-    },
-    "CF:09": {
-      "ma_so": "09",
-      "bao_cao": "CF",
-      "ten_chuan": "Tăng/giảm các khoản phải thu",
-      "ten_noi_bo": "bien_dong_phai_thu",
-      "nhom": "dong_tien"
-    },
-    "CF:10": {
-      "ma_so": "10",
-      "bao_cao": "CF",
-      "ten_chuan": "Giảm/(tăng) hàng tồn kho",
-      "ten_noi_bo": "bien_dong_hang_ton_kho",
-      "nhom": "dong_tien"
-    },
-    "CF:11": {
-      "ma_so": "11",
-      "bao_cao": "CF",
-      "ten_chuan": "Tăng/giảm các khoản phải trả",
-      "ten_noi_bo": "bien_dong_phai_tra",
-      "nhom": "dong_tien"
-    },
-    "CF:12": {
-      "ma_so": "12",
-      "bao_cao": "CF",
-      "ten_chuan": "Giảm/(tăng) chi phí trả trước",
-      "ten_noi_bo": "bien_dong_chi_phi_tra_truoc",
-      "nhom": "dong_tien"
-    },
-    "CF:14": {
-      "ma_so": "14",
-      "bao_cao": "CF",
-      "ten_chuan": "Tiền lãi vay đã trả",
-      "ten_noi_bo": "tien_lai_vay_da_tra",
-      "nhom": "dong_tien"
-    },
-    "CF:15": {
-      "ma_so": "15",
-      "bao_cao": "CF",
-      "ten_chuan": "Thuế TNDN đã nộp",
-      "ten_noi_bo": "thue_tndn_da_nop",
-      "nhom": "dong_tien"
-    },
-    "CF:17": {
-      "ma_so": "17",
-      "bao_cao": "CF",
-      "ten_chuan": "Tiền chi khác từ hoạt động kinh doanh",
-      "ten_noi_bo": "tien_chi_khac_hdkd",
-      "nhom": "dong_tien"
-    },
-    "CF:20": {
-      "ma_so": "20",
-      "bao_cao": "CF",
-      "ten_chuan": "Lưu chuyển tiền thuần từ hoạt động kinh doanh",
-      "ten_noi_bo": "luu_chuyen_tien_hdkd",
-      "nhom": "dong_tien"
-    },
-    "CF:21": {
-      "ma_so": "21",
-      "bao_cao": "CF",
-      "ten_chuan": "Tiền chi để mua sắm, xây dựng TSCĐ và các tài sản dài hạn khác",
-      "ten_noi_bo": "tien_chi_mua_sam_tscd",
-      "nhom": "dong_tien"
-    },
-    "CF:22": {
-      "ma_so": "22",
-      "bao_cao": "CF",
-      "ten_chuan": "Tiền thu từ thanh lý, nhượng bán TSCĐ và tài sản dài hạn khác",
-      "ten_noi_bo": "tien_thu_thanh_ly_tscd",
-      "nhom": "dong_tien"
-    },
-    "CF:23": {
-      "ma_so": "23",
-      "bao_cao": "CF",
-      "ten_chuan": "Tiền chi cho vay, mua các công cụ nợ của đơn vị khác",
-      "ten_noi_bo": "tien_chi_cho_vay_cong_cu_no",
-      "nhom": "dong_tien"
-    },
-    "CF:24": {
-      "ma_so": "24",
-      "bao_cao": "CF",
-      "ten_chuan": "Tiền thu hồi cho vay, bán lại các công cụ nợ của đơn vị khác",
-      "ten_noi_bo": "tien_thu_hoi_cho_vay_cong_cu_no",
-      "nhom": "dong_tien"
-    },
-    "CF:25": {
-      "ma_so": "25",
-      "bao_cao": "CF",
-      "ten_chuan": "Tiền chi đầu tư góp vốn vào đơn vị khác",
-      "ten_noi_bo": "tien_chi_dau_tu_gop_von",
-      "nhom": "dong_tien"
-    },
-    "CF:26": {
-      "ma_so": "26",
-      "bao_cao": "CF",
-      "ten_chuan": "Tiền thu hồi đầu tư góp vốn vào đơn vị khác",
-      "ten_noi_bo": "tien_thu_hoi_dau_tu_gop_von",
-      "nhom": "dong_tien"
-    },
-    "CF:27": {
-      "ma_so": "27",
-      "bao_cao": "CF",
-      "ten_chuan": "Tiền thu lãi cho vay, cổ tức và lợi nhuận được chia",
-      "ten_noi_bo": "tien_thu_lai_cho_vay_co_tuc",
-      "nhom": "dong_tien"
-    },
-    "CF:30": {
-      "ma_so": "30",
-      "bao_cao": "CF",
-      "ten_chuan": "Lưu chuyển tiền thuần từ hoạt động đầu tư",
-      "ten_noi_bo": "luu_chuyen_tien_dau_tu",
-      "nhom": "dong_tien"
-    },
-    "CF:31": {
-      "ma_so": "31",
-      "bao_cao": "CF",
-      "ten_chuan": "Tiền thu từ phát hành cổ phiếu",
-      "ten_noi_bo": "tien_thu_phat_hanh_co_phieu",
-      "nhom": "dong_tien"
-    },
-    "CF:33": {
-      "ma_so": "33",
-      "bao_cao": "CF",
-      "ten_chuan": "Tiền thu từ đi vay",
-      "ten_noi_bo": "tien_thu_tu_di_vay",
-      "nhom": "dong_tien"
-    },
-    "CF:34": {
-      "ma_so": "34",
-      "bao_cao": "CF",
-      "ten_chuan": "Tiền chi trả nợ gốc vay",
-      "ten_noi_bo": "tien_chi_tra_no_goc_vay",
-      "nhom": "dong_tien"
-    },
-    "CF:35": {
-      "ma_so": "35",
-      "bao_cao": "CF",
-      "ten_chuan": "Tiền chi trả nợ gốc thuê tài chính",
-      "ten_noi_bo": "tien_chi_tra_no_goc_thue_tai_chinh",
-      "nhom": "dong_tien"
-    },
-    "CF:36": {
-      "ma_so": "36",
-      "bao_cao": "CF",
-      "ten_chuan": "Tiền cổ tức, lợi nhuận đã trả cho chủ sở hữu",
-      "ten_noi_bo": "tien_co_tuc_da_tra",
-      "nhom": "dong_tien"
-    },
-    "CF:40": {
-      "ma_so": "40",
-      "bao_cao": "CF",
-      "ten_chuan": "Lưu chuyển tiền thuần từ hoạt động tài chính",
-      "ten_noi_bo": "luu_chuyen_tien_tai_chinh",
-      "nhom": "dong_tien"
-    },
-    "CF:50": {
-      "ma_so": "50",
-      "bao_cao": "CF",
-      "ten_chuan": "Lưu chuyển tiền thuần trong năm",
-      "ten_noi_bo": "luu_chuyen_tien_thuan_trong_ky",
-      "nhom": "dong_tien"
-    },
-    "CF:60": {
-      "ma_so": "60",
-      "bao_cao": "CF",
-      "ten_chuan": "Tiền và tương đương tiền đầu năm",
-      "ten_noi_bo": "tien_dau_ky",
-      "nhom": "dong_tien"
-    },
-    "CF:61": {
-      "ma_so": "61",
-      "bao_cao": "CF",
-      "ten_chuan": "Ảnh hưởng của thay đổi tỷ giá hối đoái quy đổi ngoại tệ",
-      "ten_noi_bo": "anh_huong_ty_gia",
-      "nhom": "dong_tien"
-    },
-    "CF:70": {
-      "ma_so": "70",
-      "bao_cao": "CF",
-      "ten_chuan": "Tiền và tương đương tiền cuối năm",
-      "ten_noi_bo": "tien_cuoi_ky",
-      "nhom": "dong_tien"
-    }
+    "BS:100": { "ma_so": "100", "bao_cao": "BS", "ten_chuan": "Tài sản ngắn hạn", "ten_noi_bo": "tai_san_ngan_han", "nhom": "tai_san", "ten_bien_the": ["Tài sản ngắn hạn", "TỔNG CỘNG TÀI SẢN NGẮN HẠN", "A - TÀI SẢN NGẮN HẠN"] },
+    "BS:110": { "ma_so": "110", "bao_cao": "BS", "ten_chuan": "Tiền và các khoản tương đương tiền", "ten_noi_bo": "tien_va_tuong_duong_tien", "nhom": "tai_san", "ten_bien_the": ["Tiền và các khoản tương đương tiền", "Tiền và tương đương tiền", "Tiền và các khoản tương đương tiền cuối kỳ", "Tiền và tương đương tiền cuối năm"] },
+    "BS:111": { "ma_so": "111", "bao_cao": "BS", "ten_chuan": "Tiền", "ten_noi_bo": "tien", "nhom": "tai_san", "ten_bien_the": ["Tiền", "Tiền mặt", "Tiền gửi ngân hàng"] },
+    "BS:112": { "ma_so": "112", "bao_cao": "BS", "ten_chuan": "Các khoản tương đương tiền", "ten_noi_bo": "cac_khoan_tuong_duong_tien", "nhom": "tai_san", "ten_bien_the": ["Các khoản tương đương tiền", "Tương đương tiền"] },
+    "BS:120": { "ma_so": "120", "bao_cao": "BS", "ten_chuan": "Đầu tư tài chính ngắn hạn", "ten_noi_bo": "dau_tu_tai_chinh_ngan_han", "nhom": "tai_san", "ten_bien_the": ["Đầu tư tài chính ngắn hạn", "Các khoản đầu tư tài chính ngắn hạn"] },
+    "BS:121": { "ma_so": "121", "bao_cao": "BS", "ten_chuan": "Chứng khoán kinh doanh", "ten_noi_bo": "chung_khoan_kinh_doanh", "nhom": "tai_san", "ten_bien_the": ["Chứng khoán kinh doanh"] },
+    "BS:122": { "ma_so": "122", "bao_cao": "BS", "ten_chuan": "Dự phòng giảm giá chứng khoán kinh doanh", "ten_noi_bo": "du_phong_chung_khoan_kinh_doanh", "nhom": "tai_san", "ten_bien_the": ["Dự phòng giảm giá chứng khoán kinh doanh"] },
+    "BS:123": { "ma_so": "123", "bao_cao": "BS", "ten_chuan": "Đầu tư nắm giữ đến ngày đáo hạn", "ten_noi_bo": "dau_tu_nam_giu_den_ngay_dao_han", "nhom": "tai_san", "ten_bien_the": ["Đầu tư nắm giữ đến ngày đáo hạn", "Đầu tư nắm giữ đến ngày đáo hạn ngắn hạn"] },
+    "BS:130": { "ma_so": "130", "bao_cao": "BS", "ten_chuan": "Các khoản phải thu ngắn hạn", "ten_noi_bo": "phai_thu_ngan_han", "nhom": "tai_san", "ten_bien_the": ["Các khoản phải thu ngắn hạn", "Phải thu ngắn hạn"] },
+    "BS:131": { "ma_so": "131", "bao_cao": "BS", "ten_chuan": "Phải thu ngắn hạn của khách hàng", "ten_noi_bo": "phai_thu_khach_hang_ngan_han", "nhom": "tai_san", "ten_bien_the": ["Phải thu ngắn hạn của khách hàng", "Phải thu khách hàng ngắn hạn", "Phải thu của khách hàng", "Phải thu ngắn hạn khách hàng"] },
+    "BS:132": { "ma_so": "132", "bao_cao": "BS", "ten_chuan": "Trả trước cho người bán ngắn hạn", "ten_noi_bo": "tra_truoc_nguoi_ban_ngan_han", "nhom": "tai_san", "ten_bien_the": ["Trả trước cho người bán ngắn hạn", "Trả trước cho người bán"] },
+    "BS:134": { "ma_so": "134", "bao_cao": "BS", "ten_chuan": "Phải thu theo tiến độ kế hoạch hợp đồng xây dựng", "ten_noi_bo": "phai_thu_theo_tien_do_hop_dong_xay_dung", "nhom": "tai_san", "ten_bien_the": ["Phải thu theo tiến độ kế hoạch hợp đồng xây dựng"] },
+    "BS:135": { "ma_so": "135", "bao_cao": "BS", "ten_chuan": "Phải thu về cho vay ngắn hạn", "ten_noi_bo": "phai_thu_cho_vay_ngan_han", "nhom": "tai_san", "ten_bien_the": ["Phải thu về cho vay ngắn hạn", "Cho vay ngắn hạn"] },
+    "BS:136": { "ma_so": "136", "bao_cao": "BS", "ten_chuan": "Phải thu ngắn hạn khác", "ten_noi_bo": "phai_thu_ngan_han_khac", "nhom": "tai_san", "ten_bien_the": ["Phải thu ngắn hạn khác"] },
+    "BS:137": { "ma_so": "137", "bao_cao": "BS", "ten_chuan": "Dự phòng phải thu ngắn hạn khó đòi", "ten_noi_bo": "du_phong_phai_thu_ngan_han", "nhom": "tai_san", "ten_bien_the": ["Dự phòng phải thu ngắn hạn khó đòi"] },
+    "BS:140": { "ma_so": "140", "bao_cao": "BS", "ten_chuan": "Hàng tồn kho", "ten_noi_bo": "hang_ton_kho_tong", "nhom": "tai_san", "ten_bien_the": ["Hàng tồn kho", "TỔNG HÀNG TỒN KHO"] },
+    "BS:141": { "ma_so": "141", "bao_cao": "BS", "ten_chuan": "Hàng tồn kho", "ten_noi_bo": "hang_ton_kho", "nhom": "tai_san", "ten_bien_the": ["Hàng tồn kho (chi tiết)"] },
+    "BS:149": { "ma_so": "149", "bao_cao": "BS", "ten_chuan": "Dự phòng giảm giá hàng tồn kho", "ten_noi_bo": "du_phong_hang_ton_kho", "nhom": "tai_san", "ten_bien_the": ["Dự phòng giảm giá hàng tồn kho"] },
+    "BS:150": { "ma_so": "150", "bao_cao": "BS", "ten_chuan": "Tài sản ngắn hạn khác", "ten_noi_bo": "tai_san_ngan_han_khac_tong", "nhom": "tai_san", "ten_bien_the": ["Tài sản ngắn hạn khác"] },
+    "BS:151": { "ma_so": "151", "bao_cao": "BS", "ten_chuan": "Chi phí trả trước ngắn hạn", "ten_noi_bo": "chi_phi_tra_truoc_ngan_han", "nhom": "tai_san", "ten_bien_the": ["Chi phí trả trước ngắn hạn"] },
+    "BS:152": { "ma_so": "152", "bao_cao": "BS", "ten_chuan": "Thuế GTGT được khấu trừ", "ten_noi_bo": "thue_gtgt_duoc_khau_tru", "nhom": "tai_san", "ten_bien_the": ["Thuế GTGT được khấu trừ"] },
+    "BS:153": { "ma_so": "153", "bao_cao": "BS", "ten_chuan": "Thuế và các khoản khác phải thu Nhà nước", "ten_noi_bo": "thue_va_phai_thu_nn", "nhom": "tai_san", "ten_bien_the": ["Thuế và các khoản khác phải thu Nhà nước"] },
+    "BS:200": { "ma_so": "200", "bao_cao": "BS", "ten_chuan": "Tài sản dài hạn", "ten_noi_bo": "tai_san_dai_han", "nhom": "tai_san", "ten_bien_the": ["Tài sản dài hạn", "B - TÀI SẢN DÀI HẠN"] },
+    "BS:210": { "ma_so": "210", "bao_cao": "BS", "ten_chuan": "Các khoản phải thu dài hạn", "ten_noi_bo": "phai_thu_dai_han_tong", "nhom": "tai_san", "ten_bien_the": ["Các khoản phải thu dài hạn", "Phải thu dài hạn"] },
+    "BS:215": { "ma_so": "215", "bao_cao": "BS", "ten_chuan": "Phải thu dài hạn khác", "ten_noi_bo": "phai_thu_dai_han_khac", "nhom": "tai_san", "ten_bien_the": ["Phải thu dài hạn khác"] },
+    "BS:216": { "ma_so": "216", "bao_cao": "BS", "ten_chuan": "Dự phòng phải thu dài hạn khó đòi", "ten_noi_bo": "du_phong_phai_thu_dai_han", "nhom": "tai_san", "ten_bien_the": ["Dự phòng phải thu dài hạn khó đòi"] },
+    "BS:220": { "ma_so": "220", "bao_cao": "BS", "ten_chuan": "Tài sản cố định", "ten_noi_bo": "tai_san_co_dinh", "nhom": "tai_san", "ten_bien_the": ["Tài sản cố định"] },
+    "BS:221": { "ma_so": "221", "bao_cao": "BS", "ten_chuan": "Tài sản cố định hữu hình", "ten_noi_bo": "tscd_huu_hinh", "nhom": "tai_san", "ten_bien_the": ["Tài sản cố định hữu hình", "TSCĐ hữu hình"] },
+    "BS:222": { "ma_so": "222", "bao_cao": "BS", "ten_chuan": "Nguyên giá TSCĐ hữu hình", "ten_noi_bo": "nguyen_gia_tscd_huu_hinh", "nhom": "tai_san", "ten_bien_the": ["Nguyên giá TSCĐ hữu hình"] },
+    "BS:223": { "ma_so": "223", "bao_cao": "BS", "ten_chuan": "Hao mòn lũy kế TSCĐ hữu hình", "ten_noi_bo": "hao_mon_luy_ke_tscd_huu_hinh", "nhom": "tai_san", "ten_bien_the": ["Hao mòn lũy kế TSCĐ hữu hình", "Giá trị hao mòn lũy kế TSCĐ hữu hình"] },
+    "BS:224": { "ma_so": "224", "bao_cao": "BS", "ten_chuan": "Tài sản cố định thuê tài chính", "ten_noi_bo": "tscd_thue_tai_chinh", "nhom": "tai_san", "ten_bien_the": ["Tài sản cố định thuê tài chính"] },
+    "BS:225": { "ma_so": "225", "bao_cao": "BS", "ten_chuan": "Nguyên giá TSCĐ thuê tài chính", "ten_noi_bo": "nguyen_gia_tscd_thue_tai_chinh", "nhom": "tai_san", "ten_bien_the": ["Nguyên giá TSCĐ thuê tài chính"] },
+    "BS:226": { "ma_so": "226", "bao_cao": "BS", "ten_chuan": "Hao mòn lũy kế TSCĐ thuê tài chính", "ten_noi_bo": "hao_mon_luy_ke_tscd_thue_tai_chinh", "nhom": "tai_san", "ten_bien_the": ["Hao mòn lũy kế TSCĐ thuê tài chính"] },
+    "BS:227": { "ma_so": "227", "bao_cao": "BS", "ten_chuan": "Tài sản cố định vô hình", "ten_noi_bo": "tscd_vo_hinh", "nhom": "tai_san", "ten_bien_the": ["Tài sản cố định vô hình"] },
+    "BS:228": { "ma_so": "228", "bao_cao": "BS", "ten_chuan": "Nguyên giá TSCĐ vô hình", "ten_noi_bo": "nguyen_gia_tscd_vo_hinh", "nhom": "tai_san", "ten_bien_the": ["Nguyên giá TSCĐ vô hình"] },
+    "BS:229": { "ma_so": "229", "bao_cao": "BS", "ten_chuan": "Hao mòn lũy kế TSCĐ vô hình", "ten_noi_bo": "hao_mon_luy_ke_tscd_vo_hinh", "nhom": "tai_san", "ten_bien_the": ["Hao mòn lũy kế TSCĐ vô hình"] },
+    "BS:230": { "ma_so": "230", "bao_cao": "BS", "ten_chuan": "Bất động sản đầu tư", "ten_noi_bo": "bat_dong_san_dau_tu_tong", "nhom": "tai_san", "ten_bien_the": ["Bất động sản đầu tư"] },
+    "BS:240": { "ma_so": "240", "bao_cao": "BS", "ten_chuan": "Tài sản dở dang dài hạn", "ten_noi_bo": "tai_san_do_dang_dai_han", "nhom": "tai_san", "ten_bien_the": ["Tài sản dở dang dài hạn"] },
+    "BS:241": { "ma_so": "241", "bao_cao": "BS", "ten_chuan": "Chi phí sản xuất, kinh doanh dở dang dài hạn", "ten_noi_bo": "cp_sxkd_do_dang_dai_han", "nhom": "tai_san", "ten_bien_the": ["Chi phí sản xuất, kinh doanh dở dang dài hạn", "Chi phí sản xuất kinh doanh dở dang dài hạn"] },
+    "BS:242": { "ma_so": "242", "bao_cao": "BS", "ten_chuan": "Chi phí xây dựng cơ bản dở dang", "ten_noi_bo": "chi_phi_xdcb_do_dang", "nhom": "tai_san", "ten_bien_the": ["Chi phí xây dựng cơ bản dở dang", "Xây dựng cơ bản dở dang"] },
+    "BS:250": { "ma_so": "250", "bao_cao": "BS", "ten_chuan": "Đầu tư tài chính dài hạn", "ten_noi_bo": "dau_tu_tai_chinh_dai_han", "nhom": "tai_san", "ten_bien_the": ["Đầu tư tài chính dài hạn"] },
+    "BS:252": { "ma_so": "252", "bao_cao": "BS", "ten_chuan": "Đầu tư vào công ty liên kết, liên doanh", "ten_noi_bo": "dau_tu_cong_ty_lien_ket_lien_doanh", "nhom": "tai_san", "ten_bien_the": ["Đầu tư vào công ty liên kết, liên doanh", "Đầu tư vào công ty liên kết"] },
+    "BS:253": { "ma_so": "253", "bao_cao": "BS", "ten_chuan": "Đầu tư góp vốn vào đơn vị khác", "ten_noi_bo": "dau_tu_gop_von_don_vi_khac", "nhom": "tai_san", "ten_bien_the": ["Đầu tư góp vốn vào đơn vị khác"] },
+    "BS:254": { "ma_so": "254", "bao_cao": "BS", "ten_chuan": "Đầu tư nắm giữ đến ngày đáo hạn dài hạn", "ten_noi_bo": "dau_tu_nam_giu_den_ngay_dao_han_dai_han", "nhom": "tai_san", "ten_bien_the": ["Đầu tư nắm giữ đến ngày đáo hạn dài hạn"] },
+    "BS:255": { "ma_so": "255", "bao_cao": "BS", "ten_chuan": "Dự phòng tổn thất đầu tư tài chính dài hạn", "ten_noi_bo": "du_phong_dau_tu_tai_chinh_dai_han", "nhom": "tai_san", "ten_bien_the": ["Dự phòng tổn thất đầu tư tài chính dài hạn"] },
+    "BS:260": { "ma_so": "260", "bao_cao": "BS", "ten_chuan": "Tài sản dài hạn khác", "ten_noi_bo": "tai_san_dai_han_khac", "nhom": "tai_san", "ten_bien_the": ["Tài sản dài hạn khác"] },
+    "BS:261": { "ma_so": "261", "bao_cao": "BS", "ten_chuan": "Chi phí trả trước dài hạn", "ten_noi_bo": "chi_phi_tra_truoc_dai_han", "nhom": "tai_san", "ten_bien_the": ["Chi phí trả trước dài hạn"] },
+    "BS:262": { "ma_so": "262", "bao_cao": "BS", "ten_chuan": "Tài sản thuế thu nhập hoãn lại", "ten_noi_bo": "tai_san_thue_thu_nhap_hoan_lai", "nhom": "tai_san", "ten_bien_the": ["Tài sản thuế thu nhập hoãn lại"] },
+    "BS:269": { "ma_so": "269", "bao_cao": "BS", "ten_chuan": "Lợi thế thương mại", "ten_noi_bo": "loi_the_thuong_mai", "nhom": "tai_san", "ten_bien_the": ["Lợi thế thương mại"] },
+    "BS:270": { "ma_so": "270", "bao_cao": "BS", "ten_chuan": "Tổng cộng tài sản", "ten_noi_bo": "tong_tai_san", "nhom": "tai_san", "ten_bien_the": ["Tổng cộng tài sản", "TỔNG CỘNG TÀI SẢN"] },
+    "BS:300": { "ma_so": "300", "bao_cao": "BS", "ten_chuan": "Nợ phải trả", "ten_noi_bo": "no_phai_tra", "nhom": "nguon_von", "ten_bien_the": ["Nợ phải trả", "C - NỢ PHẢI TRẢ", "TỔNG NỢ PHẢI TRẢ"] },
+    "BS:310": { "ma_so": "310", "bao_cao": "BS", "ten_chuan": "Nợ ngắn hạn", "ten_noi_bo": "no_ngan_han", "nhom": "nguon_von", "ten_bien_the": ["Nợ ngắn hạn", "I. Nợ ngắn hạn"] },
+    "BS:311": { "ma_so": "311", "bao_cao": "BS", "ten_chuan": "Phải trả người bán ngắn hạn", "ten_noi_bo": "phai_tra_nguoi_ban_ngan_han", "nhom": "nguon_von", "ten_bien_the": ["Phải trả người bán ngắn hạn", "Phải trả người bán", "Phải trả cho người bán", "Phải trả người bán ngắn hạn"] },
+    "BS:312": { "ma_so": "312", "bao_cao": "BS", "ten_chuan": "Người mua trả tiền trước ngắn hạn", "ten_noi_bo": "nguoi_mua_tra_tien_truoc_ngan_han", "nhom": "nguon_von", "ten_bien_the": ["Người mua trả tiền trước ngắn hạn", "Người mua trả tiền trước"] },
+    "BS:313": { "ma_so": "313", "bao_cao": "BS", "ten_chuan": "Thuế và các khoản phải nộp Nhà nước", "ten_noi_bo": "thue_va_phai_nop_nn_ngan_han", "nhom": "nguon_von", "ten_bien_the": ["Thuế và các khoản phải nộp Nhà nước"] },
+    "BS:314": { "ma_so": "314", "bao_cao": "BS", "ten_chuan": "Phải trả người lao động", "ten_noi_bo": "phai_tra_nguoi_lao_dong", "nhom": "nguon_von", "ten_bien_the": ["Phải trả người lao động"] },
+    "BS:315": { "ma_so": "315", "bao_cao": "BS", "ten_chuan": "Chi phí phải trả ngắn hạn", "ten_noi_bo": "chi_phi_phai_tra_ngan_han", "nhom": "nguon_von", "ten_bien_the": ["Chi phí phải trả ngắn hạn", "Chi phí phải trả"] },
+    "BS:317": { "ma_so": "317", "bao_cao": "BS", "ten_chuan": "Phải trả theo tiến độ kế hoạch hợp đồng xây dựng", "ten_noi_bo": "phai_tra_theo_tien_do_hop_dong_xay_dung", "nhom": "nguon_von", "ten_bien_the": ["Phải trả theo tiến độ kế hoạch hợp đồng xây dựng"] },
+    "BS:318": { "ma_so": "318", "bao_cao": "BS", "ten_chuan": "Phải trả nội bộ ngắn hạn", "ten_noi_bo": "phai_tra_noi_bo_ngan_han", "nhom": "nguon_von", "ten_bien_the": ["Phải trả nội bộ ngắn hạn"] },
+    "BS:319": { "ma_so": "319", "bao_cao": "BS", "ten_chuan": "Doanh thu chưa thực hiện ngắn hạn", "ten_noi_bo": "doanh_thu_chua_thuc_hien_ngan_han", "nhom": "nguon_von", "ten_bien_the": ["Doanh thu chưa thực hiện ngắn hạn"] },
+    "BS:320": { "ma_so": "320", "bao_cao": "BS", "ten_chuan": "Vay và nợ thuê tài chính ngắn hạn", "ten_noi_bo": "vay_va_no_thue_tai_chinh_ngan_han", "nhom": "nguon_von", "ten_bien_the": ["Vay và nợ thuê tài chính ngắn hạn", "Vay ngắn hạn"] },
+    "BS:321": { "ma_so": "321", "bao_cao": "BS", "ten_chuan": "Phải trả ngắn hạn khác", "ten_noi_bo": "phai_tra_ngan_han_khac", "nhom": "nguon_von", "ten_bien_the": ["Phải trả ngắn hạn khác"] },
+    "BS:322": { "ma_so": "322", "bao_cao": "BS", "ten_chuan": "Dự phòng phải trả ngắn hạn", "ten_noi_bo": "du_phong_phai_tra_ngan_han", "nhom": "nguon_von", "ten_bien_the": ["Dự phòng phải trả ngắn hạn"] },
+    "BS:330": { "ma_so": "330", "bao_cao": "BS", "ten_chuan": "Nợ dài hạn", "ten_noi_bo": "no_dai_han", "nhom": "nguon_von", "ten_bien_the": ["Nợ dài hạn"] },
+    "BS:336": { "ma_so": "336", "bao_cao": "BS", "ten_chuan": "Doanh thu chưa thực hiện dài hạn", "ten_noi_bo": "doanh_thu_chua_thuc_hien_dai_han", "nhom": "nguon_von", "ten_bien_the": ["Doanh thu chưa thực hiện dài hạn"] },
+    "BS:337": { "ma_so": "337", "bao_cao": "BS", "ten_chuan": "Phải trả dài hạn khác", "ten_noi_bo": "phai_tra_dai_han_khac", "nhom": "nguon_von", "ten_bien_the": ["Phải trả dài hạn khác"] },
+    "BS:338": { "ma_so": "338", "bao_cao": "BS", "ten_chuan": "Vay và nợ thuê tài chính dài hạn", "ten_noi_bo": "vay_va_no_thue_tai_chinh_dai_han", "nhom": "nguon_von", "ten_bien_the": ["Vay và nợ thuê tài chính dài hạn", "Vay dài hạn"] },
+    "BS:341": { "ma_so": "341", "bao_cao": "BS", "ten_chuan": "Trái phiếu phát hành dài hạn", "ten_noi_bo": "trai_phieu_phat_hanh_dai_han", "nhom": "nguon_von", "ten_bien_the": ["Trái phiếu phát hành dài hạn"] },
+    "BS:342": { "ma_so": "342", "bao_cao": "BS", "ten_chuan": "Dự phòng phải trả dài hạn", "ten_noi_bo": "du_phong_phai_tra_dai_han", "nhom": "nguon_von", "ten_bien_the": ["Dự phòng phải trả dài hạn", "Dự phòng phai trả dai han", "Dw phòng phai tra dai han", "Dự phòng phải tra dai han"] },
+    "BS:343": { "ma_so": "343", "bao_cao": "BS", "ten_chuan": "Thuế thu nhập hoãn lại phải trả", "ten_noi_bo": "thue_thu_nhap_hoan_lai_phai_tra", "nhom": "nguon_von", "ten_bien_the": ["Thuế thu nhập hoãn lại phải trả"] },
+    "BS:400": { "ma_so": "400", "bao_cao": "BS", "ten_chuan": "Vốn chủ sở hữu", "ten_noi_bo": "von_chu_so_huu", "nhom": "nguon_von", "ten_bien_the": ["Vốn chủ sở hữu", "D - VỐN CHỦ SỞ HỮU", "TỔNG VỐN CHỦ SỞ HỮU"] },
+    "BS:410": { "ma_so": "410", "bao_cao": "BS", "ten_chuan": "Vốn chủ sở hữu", "ten_noi_bo": "von_chu_so_huu_tong", "nhom": "nguon_von", "ten_bien_the": ["Vốn chủ sở hữu"] },
+    "BS:411": { "ma_so": "411", "bao_cao": "BS", "ten_chuan": "Vốn góp của chủ sở hữu", "ten_noi_bo": "von_gop_chu_so_huu", "nhom": "nguon_von", "ten_bien_the": ["Vốn góp của chủ sở hữu", "Vốn điều lệ"] },
+    "BS:411a": { "ma_so": "411a", "bao_cao": "BS", "ten_chuan": "Cổ phiếu phổ thông có quyền biểu quyết", "ten_noi_bo": "co_phieu_pho_thong_co_quyen_bieu_quyet", "nhom": "nguon_von", "ten_bien_the": ["Cổ phiếu phổ thông có quyền biểu quyết"] },
+    "BS:412": { "ma_so": "412", "bao_cao": "BS", "ten_chuan": "Thặng dư vốn cổ phần", "ten_noi_bo": "thang_du_von_co_phan", "nhom": "nguon_von", "ten_bien_the": ["Thặng dư vốn cổ phần"] },
+    "BS:414": { "ma_so": "414", "bao_cao": "BS", "ten_chuan": "Cổ phiếu quỹ", "ten_noi_bo": "co_phieu_quy", "nhom": "nguon_von", "ten_bien_the": ["Cổ phiếu quỹ"] },
+    "BS:415": { "ma_so": "415", "bao_cao": "BS", "ten_chuan": "Quỹ đầu tư phát triển", "ten_noi_bo": "quy_dau_tu_phat_trien", "nhom": "nguon_von", "ten_bien_the": ["Quỹ đầu tư phát triển"] },
+    "BS:417": { "ma_so": "417", "bao_cao": "BS", "ten_chuan": "Quỹ khác thuộc vốn chủ sở hữu", "ten_noi_bo": "quy_khac_thuoc_vcsu", "nhom": "nguon_von", "ten_bien_the": ["Quỹ khác thuộc vốn chủ sở hữu"] },
+    "BS:418": { "ma_so": "418", "bao_cao": "BS", "ten_chuan": "Lợi nhuận sau thuế chưa phân phối", "ten_noi_bo": "lnst_chua_phan_phoi_tong", "nhom": "nguon_von", "ten_bien_the": ["Lợi nhuận sau thuế chưa phân phối"] },
+    "BS:421": { "ma_so": "421", "bao_cao": "BS", "ten_chuan": "Lợi nhuận sau thuế chưa phân phối", "ten_noi_bo": "lnst_chua_phan_phoi", "nhom": "nguon_von", "ten_bien_the": ["Lợi nhuận sau thuế chưa phân phối"] },
+    "BS:421a": { "ma_so": "421a", "bao_cao": "BS", "ten_chuan": "LNST chưa phân phối lũy kế đến cuối kỳ trước", "ten_noi_bo": "lnst_chua_phan_phoi_luy_ke_ky_truoc", "nhom": "nguon_von", "ten_bien_the": ["LNST chưa phân phối lũy kế đến cuối kỳ trước", "LNST chưa phân phối lũy kế của các năm trước"] },
+    "BS:421b": { "ma_so": "421b", "bao_cao": "BS", "ten_chuan": "LNST chưa phân phối kỳ này", "ten_noi_bo": "lnst_chua_phan_phoi_ky_nay", "nhom": "nguon_von", "ten_bien_the": ["LNST chưa phân phối kỳ này", "LNST chưa phân phối của năm nay"] },
+    "BS:429": { "ma_so": "429", "bao_cao": "BS", "ten_chuan": "Lợi ích cổ đông không kiểm soát", "ten_noi_bo": "loi_ich_co_dong_khong_kiem_soat", "nhom": "nguon_von", "ten_bien_the": ["Lợi ích cổ đông không kiểm soát"] },
+    "BS:430": { "ma_so": "430", "bao_cao": "BS", "ten_chuan": "Nguồn kinh phí và quỹ khác", "ten_noi_bo": "nguon_kinh_phi_va_quy_khac", "nhom": "nguon_von", "ten_bien_the": ["Nguồn kinh phí và quỹ khác", "Nguồn kinh phi va quỹ khác", "Nguôn kinh phi va quỹ khác", "Nguồn kinh phi va quỹ khac"] },
+    "BS:431": { "ma_so": "431", "bao_cao": "BS", "ten_chuan": "Nguồn kinh phí", "ten_noi_bo": "nguon_kinh_phi", "nhom": "nguon_von", "ten_bien_the": ["Nguồn kinh phí", "Nguồn kinh phi"] },
+    "BS:440": { "ma_so": "440", "bao_cao": "BS", "ten_chuan": "Tổng cộng nguồn vốn", "ten_noi_bo": "tong_nguon_von", "nhom": "nguon_von", "ten_bien_the": ["Tổng cộng nguồn vốn", "TỔNG CỘNG NGUỒN VỐN"] },
+
+    "IS:01": { "ma_so": "01", "bao_cao": "IS", "ten_chuan": "Doanh thu bán hàng và cung cấp dịch vụ", "ten_noi_bo": "doanh_thu_ban_hang", "nhom": "ket_qua", "ten_bien_the": ["Doanh thu bán hàng và cung cấp dịch vụ", "Doanh thu bán hàng"] },
+    "IS:02": { "ma_so": "02", "bao_cao": "IS", "ten_chuan": "Các khoản giảm trừ doanh thu", "ten_noi_bo": "giam_tru_doanh_thu", "nhom": "ket_qua", "ten_bien_the": ["Các khoản giảm trừ doanh thu"] },
+    "IS:10": { "ma_so": "10", "bao_cao": "IS", "ten_chuan": "Doanh thu thuần về bán hàng và cung cấp dịch vụ", "ten_noi_bo": "doanh_thu_thuan", "nhom": "ket_qua", "ten_bien_the": ["Doanh thu thuần về bán hàng và cung cấp dịch vụ", "Doanh thu thuần"] },
+    "IS:11": { "ma_so": "11", "bao_cao": "IS", "ten_chuan": "Giá vốn hàng bán", "ten_noi_bo": "gia_von_hang_ban", "nhom": "ket_qua", "ten_bien_the": ["Giá vốn hàng bán"] },
+    "IS:20": { "ma_so": "20", "bao_cao": "IS", "ten_chuan": "Lợi nhuận gộp về bán hàng và cung cấp dịch vụ", "ten_noi_bo": "loi_nhuan_gop", "nhom": "ket_qua", "ten_bien_the": ["Lợi nhuận gộp về bán hàng và cung cấp dịch vụ", "Lợi nhuận gộp"] },
+    "IS:21": { "ma_so": "21", "bao_cao": "IS", "ten_chuan": "Doanh thu hoạt động tài chính", "ten_noi_bo": "doanh_thu_tai_chinh", "nhom": "ket_qua", "ten_bien_the": ["Doanh thu hoạt động tài chính"] },
+    "IS:22": { "ma_so": "22", "bao_cao": "IS", "ten_chuan": "Chi phí tài chính", "ten_noi_bo": "chi_phi_tai_chinh", "nhom": "ket_qua", "ten_bien_the": ["Chi phí tài chính"] },
+    "IS:23": { "ma_so": "23", "bao_cao": "IS", "ten_chuan": "Trong đó: Chi phí lãi vay", "ten_noi_bo": "chi_phi_lai_vay", "nhom": "ket_qua", "ten_bien_the": ["Trong đó: Chi phí lãi vay", "Chi phí lãi vay"] },
+    "IS:24": { "ma_so": "24", "bao_cao": "IS", "ten_chuan": "Phần lãi hoặc lỗ trong công ty liên doanh, liên kết", "ten_noi_bo": "lai_lo_cong_ty_lien_ket", "nhom": "ket_qua", "ten_bien_the": ["Phần lãi hoặc lỗ trong công ty liên doanh, liên kết"] },
+    "IS:25": { "ma_so": "25", "bao_cao": "IS", "ten_chuan": "Chi phí bán hàng", "ten_noi_bo": "chi_phi_ban_hang", "nhom": "ket_qua", "ten_bien_the": ["Chi phí bán hàng"] },
+    "IS:26": { "ma_so": "26", "bao_cao": "IS", "ten_chuan": "Chi phí quản lý doanh nghiệp", "ten_noi_bo": "chi_phi_quan_ly_dn", "nhom": "ket_qua", "ten_bien_the": ["Chi phí quản lý doanh nghiệp", "Chi phí QLDN"] },
+    "IS:30": { "ma_so": "30", "bao_cao": "IS", "ten_chuan": "Lợi nhuận thuần từ hoạt động kinh doanh", "ten_noi_bo": "loi_nhuan_thuan_hdkd", "nhom": "ket_qua", "ten_bien_the": ["Lợi nhuận thuần từ hoạt động kinh doanh"] },
+    "IS:31": { "ma_so": "31", "bao_cao": "IS", "ten_chuan": "Thu nhập khác", "ten_noi_bo": "thu_nhap_khac", "nhom": "ket_qua", "ten_bien_the": ["Thu nhập khác", "Thu nhap khac"] },
+    "IS:32": { "ma_so": "32", "bao_cao": "IS", "ten_chuan": "Chi phí khác", "ten_noi_bo": "chi_phi_khac", "nhom": "ket_qua", "ten_bien_the": ["Chi phí khác", "Chi phi khac"] },
+    "IS:40": { "ma_so": "40", "bao_cao": "IS", "ten_chuan": "Lợi nhuận khác", "ten_noi_bo": "loi_nhuan_khac", "nhom": "ket_qua", "ten_bien_the": ["Lợi nhuận khác"] },
+    "IS:50": { "ma_so": "50", "bao_cao": "IS", "ten_chuan": "Tổng lợi nhuận kế toán trước thuế", "ten_noi_bo": "loi_nhuan_truoc_thue", "nhom": "ket_qua", "ten_bien_the": ["Tổng lợi nhuận kế toán trước thuế", "Lợi nhuận trước thuế"] },
+    "IS:51": { "ma_so": "51", "bao_cao": "IS", "ten_chuan": "Chi phí thuế TNDN hiện hành", "ten_noi_bo": "chi_phi_thue_tndn_hien_hanh", "nhom": "ket_qua", "ten_bien_the": ["Chi phí thuế TNDN hiện hành", "Chi phí thuế thu nhập doanh nghiệp hiện hành"] },
+    "IS:52": { "ma_so": "52", "bao_cao": "IS", "ten_chuan": "Chi phí thuế TNDN hoãn lại", "ten_noi_bo": "chi_phi_thue_tndn_hoan_lai", "ten_bien_the": ["Chi phí thuế TNDN hoãn lại", "Thu nhập thuế TNDN hoãn lại", "Thu nhập thué TNDN hoãn lai 32(b)"]},
+    "IS:60": { "ma_so": "60", "bao_cao": "IS", "ten_chuan": "Lợi nhuận sau thuế thu nhập doanh nghiệp", "ten_noi_bo": "loi_nhuan_sau_thue", "nhom": "ket_qua", "ten_bien_the": ["Lợi nhuận sau thuế thu nhập doanh nghiệp", "Lợi nhuận sau thuế"] },
+    "IS:61": { "ma_so": "61", "bao_cao": "IS", "ten_chuan": "LNST phân bổ cho chủ sở hữu công ty mẹ", "ten_noi_bo": "lnst_phan_bo_co_dong_cong_ty_me", "nhom": "ket_qua", "ten_bien_the": ["LNST phân bổ cho chủ sở hữu công ty mẹ"] },
+    "IS:62": { "ma_so": "62", "bao_cao": "IS", "ten_chuan": "LNST phân bổ cho cổ đông không kiểm soát", "ten_noi_bo": "lnst_phan_bo_co_dong_khong_kiem_soat", "nhom": "ket_qua", "ten_bien_the": ["LNST phân bổ cho cổ đông không kiểm soát"] },
+    "IS:70": { "ma_so": "70", "bao_cao": "IS", "ten_chuan": "Lãi cơ bản trên cổ phiếu", "ten_noi_bo": "lai_co_ban_tren_co_phieu", "nhom": "ket_qua", "ten_bien_the": ["Lãi cơ bản trên cổ phiếu"] },
+    "IS:71": { "ma_so": "71", "bao_cao": "IS", "ten_chuan": "Lãi suy giảm trên cổ phiếu", "ten_noi_bo": "lai_suy_giam_tren_co_phieu", "nhom": "ket_qua", "ten_bien_the": ["Lãi suy giảm trên cổ phiếu"] },
+
+    "CF:01": { "ma_so": "01", "bao_cao": "CF", "ten_chuan": "Lợi nhuận trước thuế", "ten_noi_bo": "ln_truoc_thue_cf", "nhom": "dong_tien", "ten_bien_the": ["Lợi nhuận trước thuế", "Lợi nhuận kế toán trước thuế"] },
+    "CF:02": { "ma_so": "02", "bao_cao": "CF", "ten_chuan": "Khấu hao TSCĐ và BĐS ĐT", "ten_noi_bo": "khau_hao_tscd_bdsdt_cf", "nhom": "dong_tien", "ten_bien_the": ["Khấu hao TSCĐ và BĐS ĐT", "Khấu hao tài sản cố định và phân bổ lợi thế thương mại"] },
+    "CF:03": { "ma_so": "03", "bao_cao": "CF", "ten_chuan": "Các khoản dự phòng", "ten_noi_bo": "cac_khoan_du_phong_cf", "nhom": "dong_tien", "ten_bien_the": ["Các khoản dự phòng", "Cac khoan dy phòng"] },
+    "CF:04": { "ma_so": "04", "bao_cao": "CF", "ten_chuan": "Lãi, lỗ chênh lệch tỷ giá hối đoái", "ten_noi_bo": "lai_lo_chenh_lech_ty_gia_cf", "nhom": "dong_tien", "ten_bien_the": ["Lãi, lỗ từ chênh lệch tỷ giá hối đoái", "(Lãi)/lỗ chênh lệch tỷ giá hối đoái do đánh giá lại các khoản mục tiền tệ có gốc ngoại tệ"] },
+    "CF:05": { "ma_so": "05", "bao_cao": "CF", "ten_chuan": "Lãi, lỗ từ hoạt động đầu tư", "ten_noi_bo": "lai_lo_tu_hd_dau_tu_cf", "nhom": "dong_tien", "ten_bien_the": ["Lãi, lỗ từ hoạt động đầu tư", "Lai từ hoat dong dau tu", "Lai tir hoạt động dau tu"] },
+    "CF:06": { "ma_so": "06", "bao_cao": "CF", "ten_chuan": "Chi phí lãi vay", "ten_noi_bo": "chi_phi_lai_vay_cf", "nhom": "dong_tien", "ten_bien_the": ["Chi phí lãi vay", "Chi phi lai vay", "Chi phi lãi vay"] },
+    "CF:08": { "ma_so": "08", "bao_cao": "CF", "ten_chuan": "Lợi nhuận từ HĐKD trước thay đổi vốn lưu động", "ten_noi_bo": "ln_hdkd_truoc_thay_doi_vld", "nhom": "dong_tien", "ten_bien_the": ["Lợi nhuận từ hoạt động kinh doanh trước những thay đổi vốn lưu động", "Lợi nhuận từ HĐKD trước thay đổi vốn lưu động"] },
+    "CF:09": { "ma_so": "09", "bao_cao": "CF", "ten_chuan": "Tăng, giảm các khoản phải thu", "ten_noi_bo": "tang_giam_cac_khoan_phai_thu", "nhom": "dong_tien", "ten_bien_the": ["Tăng các khoản phải thu", "(Tăng)/giảm các khoản phải thu", "Tăng, giảm các khoản phải thu"] },
+    "CF:10": { "ma_so": "10", "bao_cao": "CF", "ten_chuan": "Tăng, giảm hàng tồn kho", "ten_noi_bo": "tang_giam_hang_ton_kho", "nhom": "dong_tien", "ten_bien_the": ["Giảm/(tăng) hang tồn kho", "Tăng hang tén kho", "(Tăng)/giảm hàng tồn kho", "Tăng, giảm hàng tồn kho"] },
+    "CF:11": { "ma_so": "11", "bao_cao": "CF", "ten_chuan": "Tăng, giảm các khoản phải trả", "ten_noi_bo": "tang_giam_cac_khoan_phai_tra", "nhom": "dong_tien", "ten_bien_the": ["Tăng các khoản phải trả", "Tang các khoản phải trả", "Tăng, giảm các khoản phải trả"] },
+    "CF:12": { "ma_so": "12", "bao_cao": "CF", "ten_chuan": "Tăng, giảm chi phí trả trước", "ten_noi_bo": "tang_giam_chi_phi_tra_truoc", "nhom": "dong_tien", "ten_bien_the": ["Giảm/(tăng) chi phi tra trước", "TAng chi phi tra trước", "Tăng, giảm chi phí trả trước"] },
+    "CF:14": { "ma_so": "14", "bao_cao": "CF", "ten_chuan": "Tiền lãi vay đã trả", "ten_noi_bo": "tien_lai_vay_da_tra", "nhom": "dong_tien", "ten_bien_the": ["Tiền lãi vay đã trả", "Tiền lãi vay da tra", "Tiền lai vay da tra"] },
+    "CF:15": { "ma_so": "15", "bao_cao": "CF", "ten_chuan": "Thuế thu nhập doanh nghiệp đã nộp", "ten_noi_bo": "thue_tndn_da_nop", "nhom": "dong_tien", "ten_bien_the": ["Thuế thu nhập doanh nghiệp đã nộp", "Thuế TNDN da nộp", "Thuế TNDN đã nộp"] },
+    "CF:17": { "ma_so": "17", "bao_cao": "CF", "ten_chuan": "Tiền chi khác cho hoạt động kinh doanh", "ten_noi_bo": "tien_chi_khac_hdkd", "nhom": "dong_tien", "ten_bien_the": ["Tiền chi khác cho hoạt động kinh doanh", "Tiền chỉ khác từ hoạt động kinh doanh", "Tiền chi khác từ hoạt động kinh doanh", "Tiền chi khác tir hoạt động kinh doanh"] },
+    "CF:20": { "ma_so": "20", "bao_cao": "CF", "ten_chuan": "Lưu chuyển tiền thuần từ hoạt động kinh doanh", "ten_noi_bo": "luu_chuyen_tien_hdkd", "nhom": "dong_tien", "ten_bien_the": ["Lưu chuyển tiền thuần từ hoạt động kinh doanh", "Lưu chuyển tiền thuần từ HĐKD"] },
+    "CF:25": { "ma_so": "25", "bao_cao": "CF", "ten_chuan": "Tiền chi đầu tư góp vốn vào đơn vị khác", "ten_noi_bo": "tien_chi_dau_tu_gop_von", "nhom": "dong_tien", "ten_bien_the": ["Tiền chi đầu tư góp vốn vào đơn vị khác", "Tiền chi dau tư góp vốn vào don vi khác", "Tiễn chi dau tư góp vn vào don vi khác", "Tién chi dau tư gdp vốn vao don vi khác"] },
+    "CF:26": { "ma_so": "26", "bao_cao": "CF", "ten_chuan": "Tiền thu hồi đầu tư góp vốn vào đơn vị khác", "ten_noi_bo": "tien_thu_hoi_dau_tu_gop_von", "nhom": "dong_tien", "ten_bien_the": ["Tiền thu hồi đầu tư góp vốn vào đơn vị khác", "Tiền thu hồi dau tư góp vén vào don vi khác", "Tiền thu hdi dau tu gdp von vào don vi khác", "Tiền thu hồi dau tu góp vốn vao don vj khác"] },
+    "CF:27": { "ma_so": "27", "bao_cao": "CF", "ten_chuan": "Tiền thu lãi cho vay, cổ tức và lợi nhuận được chia", "ten_noi_bo": "tien_thu_lai_va_co_duc", "nhom": "dong_tien", "ten_bien_the": ["Tiền thu lãi cho vay, cổ tức và lợi nhuận được chia", "Tiền thu lãi cho vay, cỗ tức va lợi nhuận dug chia", "Tiền thu lãi cho ori tức va loi nhuận được chia"] },
+    "CF:30": { "ma_so": "30", "bao_cao": "CF", "ten_chuan": "Lưu chuyển tiền thuần từ hoạt động đầu tư", "ten_noi_bo": "luu_chuyen_tien_dau_tu", "nhom": "dong_tien", "ten_bien_the": ["Lưu chuyển tiền thuần từ hoạt động đầu tư"] },
+    "CF:31": { "ma_so": "31", "bao_cao": "CF", "ten_chuan": "Tiền thu từ phát hành cổ phiếu, nhận vốn góp của chủ sở hữu", "ten_noi_bo": "tien_thu_phat_hanh_co_phieu", "nhom": "dong_tien", "ten_bien_the": ["Tiền thu từ phát hành cổ phiếu, nhận vốn góp của chủ sở hữu", "Tién thu tir phat hành cỗ phiéu", "Tién thu tử phat hanh cổ phiều", "Tién thu từ phat hành cỏ phiéu"] },
+    "CF:33": { "ma_so": "33", "bao_cao": "CF", "ten_chuan": "Tiền thu từ đi vay", "ten_noi_bo": "tien_thu_tu_di_vay", "nhom": "dong_tien", "ten_bien_the": ["Tiền thu từ đi vay", "Tién thu tir di vay"] },
+    "CF:34": { "ma_so": "34", "bao_cao": "CF", "ten_chuan": "Tiền trả nợ gốc vay", "ten_noi_bo": "tien_tra_no_goc_vay", "ten_bien_the": ["Tiền trả nợ gốc vay", "Tiền chi trả nợ gốc vay", "Tién chi tra nợ gốc vay"]},
+    "CF:35": { "ma_so": "35", "bao_cao": "CF", "ten_chuan": "Tiền trả nợ gốc thuê tài chính", "ten_noi_bo": "tien_tra_no_thue_tai_chinh", "nhom": "dong_tien", "ten_bien_the": ["Tiền trả nợ gốc thuê tài chính", "Tién chi tra nợ géc thuê tai chính"] },
+    "CF:36": { "ma_so": "36", "bao_cao": "CF", "ten_chuan": "Cổ tức, lợi nhuận đã trả cho chủ sở hữu", "ten_noi_bo": "co_duc_loi_nhuan_da_tra", "nhom": "dong_tien", "ten_bien_the": ["Cổ tức, lợi nhuận đã trả cho chủ sở hữu", "Tién cé tức, lợi nhuận đã tra cho chủ sở hữu"] },
+    "CF:40": { "ma_so": "40", "bao_cao": "CF", "ten_chuan": "Lưu chuyển tiền thuần từ hoạt động tài chính", "ten_noi_bo": "luu_chuyen_tien_tai_chinh", "nhom": "dong_tien", "ten_bien_the": ["Lưu chuyển tiền thuần từ hoạt động tài chính"] },
+    "CF:50": { "ma_so": "50", "bao_cao": "CF", "ten_chuan": "Lưu chuyển tiền thuần trong năm", "ten_noi_bo": "luu_chuyen_tien_thuan_trong_ky", "nhom": "dong_tien", "ten_bien_the": ["Lưu chuyển tiền thuần trong năm"] },
+    "CF:60": { "ma_so": "60", "bao_cao": "CF", "ten_chuan": "Tiền và tương đương tiền đầu kỳ", "ten_noi_bo": "tien_va_tuong_duong_tien_dau_ky", "nhom": "dong_tien", "ten_bien_the": ["Tiền và tương đương tiền đầu kỳ", "Tiền và các khoản tương đương tiền đầu kỳ", "Tiền và tương đương tiền đầu năm", "Tiền và các khoản tương đương tiền đầu năm", "Tiền và tương đương tiền tại thời điểm đầu năm", "Tiền va tương đương tiền dau ky", "Tien va tuong duong tien dau ky"]},
+    "CF:61": { "ma_so": "61", "bao_cao": "CF", "ten_chuan": "Ảnh hưởng của thay đổi tỷ giá hối đoái quy đổi ngoại tệ", "ten_noi_bo": "anh_huong_thay_doi_ty_gia", "nhom": "dong_tien", "ten_bien_the": ["Ảnh hưởng của thay đổi tỷ giá hối đoái quy đổi ngoại tệ"] },
+    "CF:62": { "ma_so": "62", "bao_cao": "CF", "ten_chuan": "Tiền và tương đương tiền đầu kỳ", "ten_noi_bo": "tien_dau_ky", "nhom": "dong_tien", "ten_bien_the": ["Tiền và tương đương tiền đầu kỳ"] },
+    "CF:70": { "ma_so": "70", "bao_cao": "CF", "ten_chuan": "Tiền và tương đương tiền cuối năm", "ten_noi_bo": "tien_cuoi_ky", "nhom": "dong_tien", "ten_bien_the": ["Tiền và tương đương tiền cuối năm"] }
   }
 }
