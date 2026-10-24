@@ -1,1 +1,24 @@
+# --- Xử lý dữ liệu (giai đoạn 1) ---
+pdfplumber>=0.11
+pypdf>=5.0
+pandas>=2.2
+openpyxl>=3.1
+rapidfuzz
 
+# --- API ---
+fastapi>=0.110
+uvicorn>=0.29
+
+# --- Kiểm thử ---
+pytest>=8.0
+reportlab>=4.0      # sinh PDF giả lập cho bộ kiểm thử
+httpx>=0.27         # TestClient của FastAPI
+
+# --- OCR cho PDF scan (cài khi cần; nặng, tải mô hình lần đầu) ---
+paddleocr
+paddlepaddle
+
+# --- Giai đoạn 2 (chưa dùng) ---
+# chromadb
+# sentence-transformers      # BGE-M3
+# langchain / llama-index    # chọn sau khi thử nghiệm
