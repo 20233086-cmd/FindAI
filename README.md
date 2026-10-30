@@ -65,7 +65,20 @@ pip install -r frontend/requirements.txt
 cp backend/.env.example backend/.env      # chỉnh nếu cần
 ```
 PDF scan cần thêm: `pip install paddleocr paddlepaddle` (nặng, tải mô hình lần đầu).
+## Chạy backend
+```powershell
+cd backend
+uvicorn main:app --reload --port 8000
+```
+## Chạy giao diện
 
+Mở terminal tại thư mục chứa `index.html`, chạy:
+
+```powershell
+python -m http.server 5500
+```
+
+Sau đó mở `http://localhost:5500`.
 ## Chạy thử trên dữ liệu mẫu giả lập
 ```
 cd backend
