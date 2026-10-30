@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#061326">
+<title>FindAI — Trợ lý tài chính doanh nghiệp</title>
+
+<!-- Font Awesome 6 CDN -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="styles.css">
+<script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+</head>
+<body>
+<div class="bg-glow glow-a"></div><div class="bg-glow glow-b"></div><div class="grain"></div>
+
+<header class="topbar">
+  <a class="brand" href="#home" data-view="home">
+    <span class="logo-mark"><i class="fa-solid fa-chart-line"></i></span>
+    <span>Find<span>AI</span><small>FINANCIAL INTELLIGENCE</small></span>
+  </a>
+  
+  <!-- MENU NGANG ĐƯỢC GIỮ LẠI TRÊN TOPBAR -->
+  <nav id="nav">
+    <a class="nav-link active" href="#home" data-view="home"><i class="fa-solid fa-house"></i> Tổng quan</a>
+    <a class="nav-link" href="#analysis" data-view="analysis"><i class="fa-solid fa-chart-pie"></i> Chỉ số & DuPont</a>
+    <a class="nav-link" href="#chat" data-view="chat"><i class="fa-solid fa-comments"></i> Chat với AI</a>
+    <a class="nav-link" href="#scenario" data-view="scenario"><i class="fa-solid fa-sliders"></i> Mô phỏng</a>
+    <a class="nav-link" href="#summary" data-view="summary"><i class="fa-solid fa-file-contract"></i> Tóm tắt điều hành</a>
+    <a class="nav-link" href="#alerts" data-view="alerts"><i class="fa-solid fa-triangle-exclamation"></i> Z-Score & M-Score</a>
+    <a class="nav-link" href="#benchmarks" data-view="benchmarks"><i class="fa-solid fa-scale-balanced"></i> Đối sánh ngành</a>
+    <a class="nav-link" href="#quality" data-view="quality"><i class="fa-solid fa-shield-halved"></i> Chất lượng dữ liệu</a>
+  </nav>
+
+  <div class="head-actions">
+    <span class="api-status" id="apiStatus"><i></i> Đang kiểm tra API</span>
+    <button class="icon-btn" id="themeToggle" aria-label="Đổi giao diện"><i class="fa-solid fa-circle-half-stroke"></i></button>
+    <button class="menu-btn" id="menuBtn"><i class="fa-solid fa-bars"></i></button>
+  </div>
+</header>
+
+<main>
+<!-- HERO LANDING SECTION (Chỉ hiện ở trang Home) -->
+<section class="hero" id="heroSection">
+  <div class="hero-copy">
+    <div class="eyebrow"><i class="fa-solid fa-brain"></i> AI PHÂN TÍCH & DỰ BÁO TÀI CHÍNH DOANH NGHIỆP</div>
+    <h1>Biến dữ liệu tài chính<br>thành <span>quyết định sáng suốt.</span></h1>
+    <p>Trợ lý AI giúp bạn đọc hiểu báo cáo tài chính, theo dõi chỉ số, phát hiện rủi ro và đặt câu hỏi dựa trên dữ liệu có nguồn gốc.</p>
+    <div class="hero-actions">
+      <a class="btn primary" href="#chat" data-view="chat"><i class="fa-solid fa-paper-plane"></i> Bắt đầu trò chuyện <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+      <a class="btn secondary" href="#analysis" data-view="analysis">Khám phá dashboard</a>
+    </div>
+    <div class="hero-points">
+      <div><b><i class="fa-solid fa-bolt"></i></b><span>Phân tích nhanh<small>Chỉ số đa kỳ</small></span></div>
+      <div><b><i class="fa-solid fa-cube"></i></b><span>Dữ liệu minh bạch<small>Truy xuất nguồn</small></span></div>
+      <div><b><i class="fa-solid fa-chart-line"></i></b><span>Hỗ trợ quyết định<small>Cảnh báo rủi ro</small></span></div>
+    </div>
+  </div>
+  <div class="hero-art">
+    <div class="art-grid"></div><div class="ring ring-1"></div><div class="ring ring-2"></div>
+    <div class="robot">
+      <div class="robot-ear left"></div><div class="robot-ear right"></div>
+      <div class="robot-head"><div class="robot-glass"><i></i><i></i></div><div class="robot-smile"></div></div>
+      <div class="robot-body"><span><i class="fa-solid fa-sparkles"></i></span><div class="mini-chart"><i></i><i></i><i></i><i></i><i></i></div></div>
+      <div class="robot-shadow"></div>
+    </div>
+    <div class="float-card float-revenue">
+      <small>DOANH THU THUẦN</small>
+      <strong id="heroRevenue">Phân tích dữ liệu</strong>
+      <span><i class="fa-solid fa-arrow-trend-up"></i> Theo kỳ báo cáo</span>
+      <div class="sparkline"><i class="fa-solid fa-wave-square"></i></div>
+    </div>
+    <div class="float-card float-profit">
+      <small>AI FINANCIAL INSIGHT</small>
+      <strong>Đọc hiểu báo cáo</strong>
+      <span class="chip"><i class="fa-solid fa-database"></i> Nguồn dữ liệu · BCTC</span>
+    </div>
+    <div class="art-caption">FINANCIAL DATA · INTELLIGENCE · INSIGHT</div>
+  </div>
+</section>
+
+<!-- WORKSPACE CONTAINER (Đã ẩn Sidebar dọc) -->
+<section class="workspace" id="workspace">
+  <div class="main-panel">
+    <!-- PANEL HEADING & FILTERS -->
+    <div class="panel-heading">
+      <div>
+        <div class="eyebrow compact">FINANCIAL WORKSPACE</div>
+        <h2 id="panelTitle">Tổng quan doanh nghiệp</h2>
+      </div>
+      <div class="filters">
+        <label>Doanh nghiệp<select id="companySelect"><option value="">Đang tải...</option></select></label>
+        <label>Kỳ báo cáo<select id="yearSelect"><option value="">—</option></select></label>
+        <button class="refresh-btn" id="refreshBtn" title="Tải lại dữ liệu"><i class="fa-solid fa-rotate-right"></i></button>
+      </div>
+    </div>
+
+    <!-- VIEW 1: HOME (TỔNG QUAN) -->
+    <div id="view-home" class="page-view">
+      <div class="metric-grid" id="metrics">
+        <div class="metric-card"><small>ROE</small><strong>—</strong><span>Chờ dữ liệu API</span></div>
+        <div class="metric-card"><small>ROA</small><strong>—</strong><span>Chờ dữ liệu API</span></div>
+        <div class="metric-card"><small>CURRENT RATIO</small><strong>—</strong><span>Chờ dữ liệu API</span></div>
+        <div class="metric-card"><small>D/E</small><strong>—</strong><span>Chờ dữ liệu API</span></div>
+      </div>
+      <div class="sub-panels">
+        <article class="panel-card">
+          <div class="card-heading"><div><h3>Phân tích & Công cụ chuyên sâu</h3><p>Chọn công cụ cần thao tác</p></div></div>
+          <div class="quick-links">
+            <a href="#chat" data-view="chat"><b><i class="fa-solid fa-comments"></i></b><span>Chatbot AI BCTC<small>Hỏi đáp chi tiết theo thuyết minh</small></span><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            <a href="#scenario" data-view="scenario"><b><i class="fa-solid fa-sliders"></i></b><span>Mô phỏng 3 biến<small>Kiểm tra độ nhạy kịch bản</small></span><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            <a href="#summary" data-view="summary"><b><i class="fa-solid fa-file-contract"></i></b><span>Tóm tắt điều hành<small>Tạo bản tóm tắt có kiểm tra số</small></span><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          </div>
+        </article>
+        <article class="panel-card system-card">
+          <div class="card-heading"><div><h3>Trạng thái hệ thống</h3><p>Kết nối backend và dữ liệu</p></div></div>
+          <div id="systemInfo">
+            <div class="system-row"><span>API backend</span><b class="muted">Đang kiểm tra</b></div>
+            <div class="system-row"><span>Dữ liệu chỉ số</span><b class="muted">Chưa tải</b></div>
+            <div class="system-row"><span>Nguồn dữ liệu</span><b>BCTC doanh nghiệp</b></div>
+          </div>
+          <button class="outline-btn" id="testApi">Kiểm tra kết nối <i class="fa-solid fa-arrow-up-right-from-square"></i></button>
+        </article>
+      </div>
+    </div>
+
+    <!-- VIEW 2: PHÂN TÍCH CHỈ SỐ TÀI CHÍNH -->
+    <div id="view-analysis" class="page-view hidden">
+      <article class="panel-card" style="margin-bottom: 20px;">
+        <div class="card-heading">
+        <div>
+            <h3>Phân rã Chỉ số ROE (Mô hình DuPont 3 bước)</h3>
+            <p>Phân tích động lực tăng trưởng đến từ Biên LN Ròng, Vòng quay tài sản hay Đòn bẩy tài chính</p>
+        </div>
+        <span class="tag">DUPONT ANALYSIS</span>
+        </div>
+        <div id="dupontContainer"></div>
+      </article>
+      <article class="panel-card chart-card">
+        <div class="card-heading">
+          <div><h3>Bảng tổng hợp chỉ số tài chính</h3><p>Dữ liệu trích xuất chính thức từ BCTC theo doanh nghiệp và kỳ</p></div>
+          <span class="tag">LIVE DATA</span>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Chỉ số</th><th>Giá trị</th><th>Đơn vị</th><th>Trạng thái</th><th>Ghi chú</th></tr></thead>
+            <tbody id="ratioRows"><tr><td colspan="5" class="empty">Đang tải dữ liệu…</td></tr></tbody>
+          </table>
+        </div>
+      </article>
+    </div>
+
+    <!-- VIEW 3: TRANG CHATBOT AI RIÊNG -->
+    <div id="view-chat" class="page-view hidden">
+      <article class="panel-card full-chat-card">
+        <div class="card-heading">
+          <div>
+            <h3>Trợ lý Chatbot AI — Hỏi Đáp & Tra Cứu BCTC</h3>
+            <p>Tra cứu số liệu có cấu trúc và thuyết minh BCTC từ ChromaDB RAG. Tự động đối chiếu số thật.</p>
+          </div>
+          <span class="bot-badge"><i class="fa-solid fa-robot"></i></span>
+        </div>
+        
+        <div class="full-chat-stream" id="chatMessages">
+          <div class="assistant-bubble">
+            <b>FindAI Assistant</b>
+            <p>Xin chào! Tôi có thể giúp bạn giải đáp các thông tin BCTC, thuyết minh kiểm toán, các khoản nợ vay hay các chỉ số tài chính. Hãy nhập câu hỏi phía dưới!</p>
+          </div>
+        </div>
+
+        <div class="prompt-list full-prompts">
+          <button data-prompt="Phân tích chi tiết dư nợ vay ngắn hạn và dài hạn của doanh nghiệp"><i class="fa-solid fa-thumbtack"></i> Phân tích dư nợ vay</button>
+          <button data-prompt="Các rủi ro chính cần lưu ý trong kỳ báo cáo này là gì?"><i class="fa-solid fa-triangle-exclamation"></i> Dấu hiệu rủi ro BCTC</button>
+          <button data-prompt="Tóm tắt tình hình hàng tồn kho và khả năng thanh toán"><i class="fa-solid fa-boxes-stacked"></i> Hàng tồn kho & Thanh toán</button>
+        </div>
+
+        <form id="chatForm" class="chat-form full-chat-form">
+          <input id="chatInput" placeholder="Nhập câu hỏi chi tiết về BCTC (VD: Vay ngắn hạn năm 2024 của VNM là bao nhiêu?)..." autocomplete="off" required>
+          <button aria-label="Gửi câu hỏi">Gửi câu hỏi <i class="fa-solid fa-paper-plane"></i></button>
+        </form>
+        <p class="disclaimer">Mọi con số phản hồi đều được hệ thống tự động kiểm chứng với dữ liệu nguồn BCTC gốc.</p>
+      </article>
+    </div>
+
+    <!-- VIEW 4-7: CÁC CÔNG CỤ -->
+    <div id="view-tool" class="page-view hidden">
+      <section class="tool-view">
+        <div class="tool-view-head" style="margin-bottom: 12px;">
+          <p id="toolDescription" style="margin: 0; color: var(--muted); font-size: 12px;"></p>
+        </div>
+        <div id="toolContent"></div>
+      </section>
+    </div>
+
+  </div>
+</section>
+</main>
+
+<footer>
+  <a class="brand" href="#home" data-view="home"><span class="logo-mark"><i class="fa-solid fa-chart-line"></i></span><span>Find<span>AI</span><small>FINANCIAL INTELLIGENCE</small></span></a>
+  <span>© 2026 FindAI · Trợ lý tài chính doanh nghiệp</span>
+  <span class="footer-note">Công cụ tham khảo, không phải khuyến nghị đầu tư.</span>
+</footer>
+
+<div class="toast" id="toast"></div>
+<script src="app.js"></script>
+</body>
+</html>
