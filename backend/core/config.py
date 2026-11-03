@@ -18,6 +18,11 @@ PROCESSED_DIR = DATA_DIR / "processed"
 GROUND_TRUTH_DIR = DATA_DIR / "ground_truth"
 DANH_MUC_PATH = DATA_DIR / "danh_muc_nguon.csv"
 MAPPING_PATH = ROOT / "config" / "vas_mapping.json"
+UPLOAD_DIR = RAW_DIR / "_uploads"        # tệp tải lên qua API (extract/upload) trước khi xếp vào raw/{ma_dn}/{năm}/
+
+# Nguồn đọc số liệu của API: csv (mặc định) hoặc mysql; origin được phép gọi API (frontend React/Vite)
+NGUON_SO = os.getenv("FINAI_NGUON_SO", "csv").lower()
+CORS_ORIGINS = [o.strip() for o in os.getenv("FINAI_CORS_ORIGINS", "http://localhost:5173,http://127.0.0.1:5173").split(",") if o.strip()]
 
 # Trang có ít hơn ngần này ký tự (sau khi bỏ khoảng trắng) thì coi là trang scan, cần OCR
 NGUONG_KY_TU_TRANG_CO_CHU = 100
