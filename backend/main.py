@@ -1,48 +1,53 @@
 """
-API FinAI (FastAPI). Hiện chỉ ĐỌC các bảng kết quả do pipeline sinh ra ở data/processed để frontend hiển thị.
+Khởi tạo ứng dụng FastAPI. CHỈ gắn router; KHÔNG khai báo API tại đây (mỗi API nằm trong modules/<tên>/routers.py).
 
-Chạy (từ thư mục backend/):  uvicorn main:app --reload --port 8000
-Tài liệu API tự sinh:        http://localhost:8000/docs
-Các chức năng giai đoạn 2 (hỏi đáp RAG, mô phỏng kịch bản, tóm tắt điều hành, cảnh báo) sẽ thêm router ở modules/.
+Chạy:  uvicorn main:app --reload --port 8000
 """
 from __future__ import annotations
 
-from pathlib import Path
+import logging
 
-from fastapi import Depends, FastAPI, Query
+from fastapi import FastAPI, Request
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.responses import JSONResponse
 
-from dependencies import doc_bang_csv, lay_thu_muc_xu_ly, loc_bang, sang_json
+from core.config import CORS_ORIGINS
+from core.exceptions import FinAIError
+from modules.alerts.routers import router as alerts_router
+from modules.analysis.routers import router as analysis_router
+from modules.catalog.routers import router as catalog_router
+from modules.extract.routers import router as extract_router
+from modules.pipeline.routers import router as pipeline_router
+from modules.rag.routers import router as rag_router
+from modules.risk.routers import router as risk_router
+from modules.scenario.routers import router as scenario_router
+from modules.standards.routers import router as standards_router
+from modules.summary.routers import router as summary_router
+from modules.system.routers import router as system_router
+from modules.validate.routers import router as validate_router
 
-app = FastAPI(title="FinAI API", version="0.1.0",
-              description="Trợ lý ảo phân tích tài chính quy mô nhỏ - API đọc kết quả pipeline xử lý BCTC")
-app.add_middleware(CORSMiddleware, allow_origins=["http://localhost:8501"], allow_methods=["GET"], allow_headers=["*"])
-
-
-@app.get("/health")
-def kiem_tra_song() -> dict:
-    """Kiểm tra API đang chạy."""
-    return {"trang_thai": "ok"}
-
-
-@app.get("/api/items")
-def lay_items(ma_dn: str | None = Query(None), ky: str | None = Query(None), bao_cao: str | None = Query(None),
-              thu_muc: Path = Depends(lay_thu_muc_xu_ly)) -> list[dict]:
-    """Số liệu BCTC chuẩn hóa (financial_items), lọc theo doanh nghiệp, kỳ, loại báo cáo (BS/IS/CF)."""
-    df = loc_bang(doc_bang_csv(thu_muc, "financial_items.csv"), ma_dn=ma_dn, ky=ky, bao_cao=bao_cao)
-    return sang_json(df)
+API_PREFIX = "/api/v1"
 
 
-@app.get("/api/ratios")
-def lay_chi_so(ma_dn: str | None = Query(None), ky: str | None = Query(None),
-               thu_muc: Path = Depends(lay_thu_muc_xu_ly)) -> list[dict]:
-    """Bộ chỉ số tài chính (ratios), lọc theo doanh nghiệp và kỳ."""
-    return sang_json(loc_bang(doc_bang_csv(thu_muc, "ratios.csv"), ma_dn=ma_dn, ky=ky))
+class AppFactory:
+    """Dựng ứng dụng: middleware, bộ xử lý lỗi thống nhất, danh sách router."""
+
+    ROUTERS = (system_router, catalog_router, standards_router, extract_router, pipeline_router, validate_router,
+               analysis_router, risk_router, alerts_router, scenario_router, summary_router, rag_router)
+
+    @classmethod
+    def create(cls) -> FastAPI:
+        logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s: %(message)s")
+        app = FastAPI(title="FinAI - Trợ lý phân tích tài chính", version="1.0.0")
+        app.add_middleware(CORSMiddleware, allow_origins=CORS_ORIGINS, allow_methods=["*"], allow_headers=["*"])
+        app.add_exception_handler(FinAIError, cls._xu_ly_loi)
+        for r in cls.ROUTERS:
+            app.include_router(r, prefix=API_PREFIX)
+        return app
+
+    @staticmethod
+    async def _xu_ly_loi(_: Request, loi: FinAIError) -> JSONResponse:
+        return JSONResponse(status_code=loi.status_code, content={"detail": loi.chi_tiet})
 
 
-@app.get("/api/can-doi")
-def lay_can_doi(ma_dn: str | None = Query(None), ky: str | None = Query(None), ket_qua: str | None = Query(None),
-                thu_muc: Path = Depends(lay_thu_muc_xu_ly)) -> list[dict]:
-    """Kết quả kiểm tra cân đối (co_can_doi), lọc theo kết quả: dat | lech | thieu_du_lieu."""
-    return sang_json(loc_bang(doc_bang_csv(thu_muc, "co_can_doi.csv"), ma_dn=ma_dn, ky=ky, ket_qua=ket_qua))
-
+app = AppFactory.create()
