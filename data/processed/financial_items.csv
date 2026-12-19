@@ -1,0 +1,1021 @@
+﻿ma_dn,ky,pham_vi,bao_cao,ma_so,ten_chi_tieu,gia_tri_goc,gia_tri_chuan,don_vi,tep,trang,do_tin_cay,co_loi,ly_do_sua
+FPT,2023,hop_nhat,BS,100,Tài sản ngắn hạn,36.705.751.751.876,36705751751876.0,dong,FPT_2023_hop_nhat_bctc.pdf,9,0.811,False,
+FPT,2023,hop_nhat,BS,110,Tiền và các khoản tương đương tiền,8.279.156.683.221,8279156683221.0,dong,FPT_2023_hop_nhat_bctc.pdf,9,0.811,False,
+FPT,2023,hop_nhat,BS,111,Tiền,5.975.127.685.903,5975127685903.0,dong,FPT_2023_hop_nhat_bctc.pdf,9,0.811,False,
+FPT,2023,hop_nhat,BS,112,Các khoản tương đương tiền,2.304.028.997.318,2304028997318.0,dong,FPT_2023_hop_nhat_bctc.pdf,9,0.811,False,
+FPT,2023,hop_nhat,BS,120,Đầu tư tài chính ngắn hạn,16.104.205.358.010,16104205358010.0,dong,FPT_2023_hop_nhat_bctc.pdf,9,0.811,False,
+FPT,2023,hop_nhat,BS,123,Đầu tư nắm giữ đến ngày đáo hạn,16.104.205.358.010,16104205358010.0,dong,FPT_2023_hop_nhat_bctc.pdf,9,0.811,False,
+FPT,2023,hop_nhat,BS,130,Các khoản phải thu ngắn hạn,9.674.343.237.344,9674343237344.0,dong,FPT_2023_hop_nhat_bctc.pdf,9,0.811,False,
+FPT,2023,hop_nhat,BS,131,Phải thu ngắn hạn của khách hàng,9.057.647.206.985,9057647206985.0,dong,FPT_2023_hop_nhat_bctc.pdf,9,0.811,False,
+FPT,2023,hop_nhat,BS,132,Trả trước cho người bán ngắn hạn,482.074.732.731,482074732731.0,dong,FPT_2023_hop_nhat_bctc.pdf,9,0.811,False,
+FPT,2023,hop_nhat,BS,134,Phải thu theo tiến độ kế hoạch hợp đồng xây dựng,176.770.894.412,176770894412.0,dong,FPT_2023_hop_nhat_bctc.pdf,9,0.811,False,
+FPT,2023,hop_nhat,BS,135,Phải thu về cho vay ngắn hạn,515.430.000,515430000.0,dong,FPT_2023_hop_nhat_bctc.pdf,9,0.811,False,
+FPT,2023,hop_nhat,BS,136,Phải thu ngắn hạn khác,869.491.618.296,869491618296.0,dong,FPT_2023_hop_nhat_bctc.pdf,9,0.811,False,
+FPT,2023,hop_nhat,BS,137,Dự phòng phải thu ngắn hạn khó đòi,(912.156.645.080),-912156645080.0,dong,FPT_2023_hop_nhat_bctc.pdf,9,0.811,False,
+FPT,2023,hop_nhat,BS,140,Hàng tồn kho,1.593.411.075.233,1593411075233.0,dong,FPT_2023_hop_nhat_bctc.pdf,9,0.811,False,
+FPT,2023,hop_nhat,BS,149,Dự phòng giảm giá hàng tồn kho,(131.545.849.438),-131545849438.0,dong,FPT_2023_hop_nhat_bctc.pdf,9,0.811,False,
+FPT,2023,hop_nhat,BS,150,Tài sản ngắn hạn khác,1.054.635.398.068,1054635398068.0,dong,FPT_2023_hop_nhat_bctc.pdf,9,0.811,False,
+FPT,2023,hop_nhat,BS,151,Chi phí trả trước ngắn hạn,449.245.737.865,449245737865.0,dong,FPT_2023_hop_nhat_bctc.pdf,9,0.8,False,"các nguồn lệch nhau [449245737865.0, 4489245737865.0]; chọn giá trị thỏa cân đối kế toán"
+FPT,2023,hop_nhat,BS,152,Thuế GTGT được khấu trừ,528.984.574.991,528984574991.0,dong,FPT_2023_hop_nhat_bctc.pdf,9,0.811,False,
+FPT,2023,hop_nhat,BS,153,Thuế và các khoản khác phải thu Nhà nước,76.405.085.212,76405085212.0,dong,FPT_2023_hop_nhat_bctc.pdf,9,0.811,False,
+FPT,2023,hop_nhat,BS,200,Tài sản dài hạn,23.577.075.781.023,23577075781023.0,dong,FPT_2023_hop_nhat_bctc.pdf,10,0.825,False,
+FPT,2023,hop_nhat,BS,210,Các khoản phải thu dài hạn,247.392.102.550,247392102550.0,dong,FPT_2023_hop_nhat_bctc.pdf,10,0.825,False,
+FPT,2023,hop_nhat,BS,215,Phải thu dài hạn khác,-,0.0,dong,FPT_2023_hop_nhat_bctc.pdf,10,0.825,False,dấu gạch được hiểu là 0
+FPT,2023,hop_nhat,BS,216,Dự phòng phải thu dài hạn khó đòi,299.764.585.187,299764585187.0,dong,FPT_2023_hop_nhat_bctc.pdf,10,0.825,False,
+FPT,2023,hop_nhat,BS,216,Dự phòng phải thu dài hạn khó đòi #2,(52.372.482.637),-52372482637.0,dong,FPT_2023_hop_nhat_bctc.pdf,10,0.825,False,Khớp Fuzzy tên (0.97) với mã 216
+FPT,2023,hop_nhat,BS,220,Tài sản cố định,13.643.232.649.833,13643232649833.0,dong,FPT_2023_hop_nhat_bctc.pdf,10,0.825,False,
+FPT,2023,hop_nhat,BS,221,Tài sản cố định hữu hình,12.382.116.875.249,12382116875249.0,dong,FPT_2023_hop_nhat_bctc.pdf,10,0.825,False,
+FPT,2023,hop_nhat,BS,222,Nguyên giá TSCĐ hữu hình,22.288.962.278.190,22288962278190.0,dong,FPT_2023_hop_nhat_bctc.pdf,10,0.825,False,
+FPT,2023,hop_nhat,BS,223,Hao mòn lũy kế TSCĐ hữu hình,(9.906.845.402.941),-9906845402941.0,dong,FPT_2023_hop_nhat_bctc.pdf,10,0.825,False,
+FPT,2023,hop_nhat,BS,224,Tài sản cố định thuê tài chính,4.018.633.151,4018633151.0,dong,FPT_2023_hop_nhat_bctc.pdf,10,0.825,False,
+FPT,2023,hop_nhat,BS,225,Nguyên giá TSCĐ thuê tài chính,8.032.465.332,8032465332.0,dong,FPT_2023_hop_nhat_bctc.pdf,10,0.825,False,
+FPT,2023,hop_nhat,BS,227,Tài sản cố định vô hình,1.257.097.141.433,1257097141433.0,dong,FPT_2023_hop_nhat_bctc.pdf,10,0.825,False,
+FPT,2023,hop_nhat,BS,228,Nguyên giá TSCĐ vô hình,2.595.586.732.247,2595586732247.0,dong,FPT_2023_hop_nhat_bctc.pdf,10,0.825,False,
+FPT,2023,hop_nhat,BS,229,Hao mòn lũy kế TSCĐ vô hình,(1.338.489.590.814),-1338489590814.0,dong,FPT_2023_hop_nhat_bctc.pdf,10,0.825,False,
+FPT,2023,hop_nhat,BS,240,Tài sản dở dang dài hạn,1.315.270.136.003,1315270136003.0,dong,FPT_2023_hop_nhat_bctc.pdf,10,0.825,False,
+FPT,2023,hop_nhat,BS,242,Chi phí xây dựng cơ bản dở dang,1.315.270.136.003,1315270136003.0,dong,FPT_2023_hop_nhat_bctc.pdf,10,0.825,False,
+FPT,2023,hop_nhat,BS,250,Đầu tư tài chính dài hạn,"3.335.009,108.332",3335009108332.0,dong,FPT_2024_hop_nhat_bctc.pdf,10,0.6,False,"dấu phân cách lẫn lộn, coi tất cả là phân cách hàng nghìn; các nguồn lệch nhau [3335009108332.0, 33350094108332.0]; chọn giá trị thỏa cân đối kế toán"
+FPT,2023,hop_nhat,BS,252,"Đầu tư vào công ty liên kết, liên doanh",2.107.616.686.383,2107616686383.0,dong,FPT_2023_hop_nhat_bctc.pdf,10,0.825,False,
+FPT,2023,hop_nhat,BS,253,Đầu tư góp vốn vào đơn vị khác,2.830.348.813.038,2830348813038.0,dong,FPT_2023_hop_nhat_bctc.pdf,10,0.825,False,
+FPT,2023,hop_nhat,BS,254,Đầu tư nắm giữ đến ngày đáo hạn dài hạn,(1623.156.391.089),-1623156391089.0,dong,FPT_2023_hop_nhat_bctc.pdf,10,0.825,False,
+FPT,2023,hop_nhat,BS,255,Dự phòng tổn thất đầu tư tài chính dài hạn,20.200.000.000,20200000000.0,dong,FPT_2023_hop_nhat_bctc.pdf,10,0.825,False,
+FPT,2023,hop_nhat,BS,260,Tài sản dài hạn khác,5.036.171.784.305,5036171784305.0,dong,FPT_2023_hop_nhat_bctc.pdf,10,0.825,False,
+FPT,2023,hop_nhat,BS,261,Chi phí trả trước dài hạn,3.391.434.748.762,3391434748762.0,dong,FPT_2023_hop_nhat_bctc.pdf,10,0.825,False,
+FPT,2023,hop_nhat,BS,262,Tài sản thuế thu nhập hoãn lại,360.946.956.414,360946956414.0,dong,FPT_2023_hop_nhat_bctc.pdf,10,0.825,False,
+FPT,2023,hop_nhat,BS,269,Lợi thế thương mại,1.283.790.079.129,1283790079129.0,dong,FPT_2023_hop_nhat_bctc.pdf,10,0.825,False,
+FPT,2023,hop_nhat,BS,270,Tổng cộng tài sản,60.282.827.532.899,60282827532899.0,dong,FPT_2023_hop_nhat_bctc.pdf,10,0.825,False,
+FPT,2023,hop_nhat,BS,300,Nợ phải trả,30.349.816.316.666,30349816316666.0,dong,FPT_2023_hop_nhat_bctc.pdf,11,0.857,False,
+FPT,2023,hop_nhat,BS,310,Nợ ngắn hạn,29.651.673.556.227,29651673556227.0,dong,FPT_2023_hop_nhat_bctc.pdf,11,0.857,False,
+FPT,2023,hop_nhat,BS,311,Phải trả người bán ngắn hạn,2.602.977.290.710,2602977290710.0,dong,FPT_2023_hop_nhat_bctc.pdf,11,0.857,False,
+FPT,2023,hop_nhat,BS,312,Người mua trả tiền trước ngắn hạn,602.010.036.721,602010036721.0,dong,FPT_2023_hop_nhat_bctc.pdf,11,0.857,False,
+FPT,2023,hop_nhat,BS,313,Thuế và các khoản phải nộp Nhà nước,1.432.356.605.157,1432356605157.0,dong,FPT_2023_hop_nhat_bctc.pdf,11,0.857,False,
+FPT,2023,hop_nhat,BS,314,Phải trả người lao động,3.734.341.060.086,3734341060086.0,dong,FPT_2023_hop_nhat_bctc.pdf,11,0.857,False,
+FPT,2023,hop_nhat,BS,317,Phải trả theo tiến độ kế hoạch hợp đồng xây dựng,78.456.375.540,78456375540.0,dong,FPT_2023_hop_nhat_bctc.pdf,11,0.857,False,
+FPT,2023,hop_nhat,BS,318,Phải trả nội bộ ngắn hạn,3.620.205.460.042,3620205460042.0,dong,FPT_2023_hop_nhat_bctc.pdf,11,0.857,False,
+FPT,2023,hop_nhat,BS,319,Doanh thu chưa thực hiện ngắn hạn,1.015.101.605.957,1015101605957.0,dong,FPT_2023_hop_nhat_bctc.pdf,11,0.857,False,
+FPT,2023,hop_nhat,BS,320,Vay và nợ thuê tài chính ngắn hạn,13.837.894.474.107,13837894474107.0,dong,FPT_2023_hop_nhat_bctc.pdf,11,0.857,False,
+FPT,2023,hop_nhat,BS,321,Phải trả ngắn hạn khác,417.401.434.437,417401434437.0,dong,FPT_2023_hop_nhat_bctc.pdf,11,0.857,False,
+FPT,2023,hop_nhat,BS,322,Dự phòng phải trả ngắn hạn,1.462.636.131.060,1462636131060.0,dong,FPT_2023_hop_nhat_bctc.pdf,11,0.857,False,
+FPT,2023,hop_nhat,BS,330,Nợ dài hạn,698.142.760.439,698142760439.0,dong,FPT_2023_hop_nhat_bctc.pdf,11,0.857,False,
+FPT,2023,hop_nhat,BS,336,Doanh thu chưa thực hiện dài hạn,132.927.038.647,132927038647.0,dong,FPT_2023_hop_nhat_bctc.pdf,11,0.857,False,
+FPT,2023,hop_nhat,BS,337,Phải trả dài hạn khác,41.914.135.058,41914135058.0,dong,FPT_2023_hop_nhat_bctc.pdf,11,0.857,False,
+FPT,2023,hop_nhat,BS,338,Vay và nợ thuê tài chính dài hạn,208.074.996.962,208074996962.0,dong,FPT_2023_hop_nhat_bctc.pdf,11,0.857,False,
+FPT,2023,hop_nhat,BS,341,Trái phiếu phát hành dài hạn,245.716.712.513,245716712513.0,dong,FPT_2023_hop_nhat_bctc.pdf,11,0.857,False,
+FPT,2023,hop_nhat,BS,342,Dự phòng phải trả dài hạn,69.317.780.976,69317780976.0,dong,FPT_2023_hop_nhat_bctc.pdf,11,0.857,False,
+FPT,2023,hop_nhat,BS,343,Thuế thu nhập hoãn lại phải trả,192.096.283,192096283.0,dong,FPT_2023_hop_nhat_bctc.pdf,11,0.857,False,
+FPT,2023,hop_nhat,BS,400,Vốn chủ sở hữu,29.933.011.216.233,29933011216233.0,dong,FPT_2023_hop_nhat_bctc.pdf,12,0.812,False,
+FPT,2023,hop_nhat,BS,410,Vốn chủ sở hữu,29.930.261.216.233,29930261216233.0,dong,FPT_2023_hop_nhat_bctc.pdf,12,0.812,False,
+FPT,2023,hop_nhat,BS,411,Vốn góp của chủ sở hữu,12.699.688.750.000,12699688750000.0,dong,FPT_2023_hop_nhat_bctc.pdf,12,0.6,False,"các nguồn lệch nhau [12699688750000.0, 12699888750000.0]; không phân định được bằng cân đối, giữ nguồn ưu tiên"
+FPT,2023,hop_nhat,BS,411a,Cổ phiếu phổ thông có quyền biểu quyết,10.970.265,10970265.0,dong,FPT_2023_hop_nhat_bctc.pdf,12,0.812,False,
+FPT,2023,hop_nhat,BS,412,Thặng dư vốn cổ phần,49.713.213.411,49713213411.0,dong,FPT_2023_hop_nhat_bctc.pdf,12,0.812,False,
+FPT,2023,hop_nhat,BS,414,Cổ phiếu quỹ,1.928.602.158.147,1928602158147.0,dong,FPT_2023_hop_nhat_bctc.pdf,12,0.8,False,tên gốc khác từ điển (độ giống 0.26)
+FPT,2023,hop_nhat,BS,417,Quỹ khác thuộc vốn chủ sở hữu,(17.778.502.626),-17778502626.0,dong,FPT_2023_hop_nhat_bctc.pdf,12,0.812,False,
+FPT,2023,hop_nhat,BS,418,Lợi nhuận sau thuế chưa phân phối,1.649.850.939.920,1649850939920.0,dong,FPT_2023_hop_nhat_bctc.pdf,12,0.6,False,"các nguồn lệch nhau [1549850939920.0, 1649850939920.0]; không phân định được bằng cân đối, giữ nguồn ưu tiên"
+FPT,2023,hop_nhat,BS,417,Quỹ khác thuộc vốn chủ sở hữu #2,87.203.093.024,87203093024.0,dong,FPT_2023_hop_nhat_bctc.pdf,12,0.812,False,Khớp Fuzzy tên (0.90) với mã 417
+FPT,2023,hop_nhat,BS,421,Lợi nhuận sau thuế chưa phân phối,8.674.126.708.670,8674126708670.0,dong,FPT_2023_hop_nhat_bctc.pdf,12,0.812,False,
+FPT,2023,hop_nhat,BS,421a,LNST chưa phân phối lũy kế đến cuối kỳ trước,"4,471,895.918.464",4471895918464.0,dong,FPT_2023_hop_nhat_bctc.pdf,12,0.6,False,"dấu phân cách lẫn lộn, coi tất cả là phân cách hàng nghìn; các nguồn lệch nhau [4471695918464.0, 4471895918464.0]; chọn giá trị thỏa cân đối kế toán"
+FPT,2023,hop_nhat,BS,421b,LNST chưa phân phối kỳ này,"4,202.230.790.206",4202230790206.0,dong,FPT_2023_hop_nhat_bctc.pdf,12,0.6,False,"dấu phân cách lẫn lộn, coi tất cả là phân cách hàng nghìn"
+FPT,2023,hop_nhat,BS,429,Lợi ích cổ đông không kiểm soát,"4,958.854.855.687",4958854855687.0,dong,FPT_2023_hop_nhat_bctc.pdf,12,0.6,False,"dấu phân cách lẫn lộn, coi tất cả là phân cách hàng nghìn"
+FPT,2023,hop_nhat,BS,430,Nguồn kinh phí và quỹ khác,2.750.000.000,2750000000.0,dong,FPT_2023_hop_nhat_bctc.pdf,12,0.812,False,
+FPT,2023,hop_nhat,BS,431,Nguồn kinh phí,2.750.000.000,2750000000.0,dong,FPT_2023_hop_nhat_bctc.pdf,12,0.812,False,
+FPT,2023,hop_nhat,BS,440,Tổng cộng nguồn vốn,60.282.827.532.899,60282827532899.0,dong,FPT_2023_hop_nhat_bctc.pdf,12,0.812,False,
+FPT,2023,hop_nhat,BS,141,Hàng tồn kho,"1.724,.956.924.671",1724956924671.0,dong,FPT_2024_hop_nhat_bctc.pdf,9,0.6,False,"dấu phân cách lẫn lộn, coi tất cả là phân cách hàng nghìn"
+FPT,2023,hop_nhat,BS,226,Hao mòn lũy kế TSCĐ thuê tài chính,(4.013.832.181),-4013832181.0,dong,FPT_2024_hop_nhat_bctc.pdf,10,0.852,False,
+FPT,2023,hop_nhat,BS,315,Chi phí phải trả ngắn hạn,848.293.082.410,848293082410.0,dong,FPT_2024_hop_nhat_bctc.pdf,11,0.878,False,
+FPT,2022,hop_nhat,BS,100,Tài sản ngắn hạn,30.937.711.076.141,30937711076141.0,dong,FPT_2023_hop_nhat_bctc.pdf,9,0.811,False,
+FPT,2022,hop_nhat,BS,110,Tiền và các khoản tương đương tiền,6.440.177.174.322,6440177174322.0,dong,FPT_2023_hop_nhat_bctc.pdf,9,0.811,False,
+FPT,2022,hop_nhat,BS,111,Tiền,3.880.860.111.180,3880860111180.0,dong,FPT_2023_hop_nhat_bctc.pdf,9,0.811,False,
+FPT,2022,hop_nhat,BS,112,Các khoản tương đương tiền,2.559.317.063.142,2559317063142.0,dong,FPT_2023_hop_nhat_bctc.pdf,9,0.811,False,
+FPT,2022,hop_nhat,BS,120,Đầu tư tài chính ngắn hạn,13.047.234.131.950,13047234131950.0,dong,FPT_2023_hop_nhat_bctc.pdf,9,0.811,False,
+FPT,2022,hop_nhat,BS,123,Đầu tư nắm giữ đến ngày đáo hạn,13.047.234.131.950,13047234131950.0,dong,FPT_2023_hop_nhat_bctc.pdf,9,0.811,False,
+FPT,2022,hop_nhat,BS,130,Các khoản phải thu ngắn hạn,8.502.895.161.839,8502895161839.0,dong,FPT_2023_hop_nhat_bctc.pdf,9,0.811,False,
+FPT,2022,hop_nhat,BS,131,Phải thu ngắn hạn của khách hàng,7.990.076.948.983,7990076948983.0,dong,FPT_2023_hop_nhat_bctc.pdf,9,0.811,False,
+FPT,2022,hop_nhat,BS,132,Trả trước cho người bán ngắn hạn,292.916.357.080,292916357080.0,dong,FPT_2023_hop_nhat_bctc.pdf,9,0.811,False,
+FPT,2022,hop_nhat,BS,134,Phải thu theo tiến độ kế hoạch hợp đồng xây dựng,"199.252.243,559",199252243559.0,dong,FPT_2023_hop_nhat_bctc.pdf,9,0.6,False,"dấu phân cách lẫn lộn, coi tất cả là phân cách hàng nghìn"
+FPT,2022,hop_nhat,BS,135,Phải thu về cho vay ngắn hạn,882.560.9011,8825609011.0,dong,FPT_2023_hop_nhat_bctc.pdf,9,0.811,False,
+FPT,2022,hop_nhat,BS,136,Phải thu ngắn hạn khác,719.203.074.569,719203074569.0,dong,FPT_2023_hop_nhat_bctc.pdf,9,0.811,False,
+FPT,2022,hop_nhat,BS,137,Dự phòng phải thu ngắn hạn khó đòi,(699.436.023.253),-699436023253.0,dong,FPT_2023_hop_nhat_bctc.pdf,9,0.811,False,
+FPT,2022,hop_nhat,BS,140,Hàng tồn kho,1.985.787.736.563,1985787736563.0,dong,FPT_2023_hop_nhat_bctc.pdf,9,0.811,False,
+FPT,2022,hop_nhat,BS,149,Dự phòng giảm giá hàng tồn kho,(155.330.302.999),-155330302999.0,dong,FPT_2023_hop_nhat_bctc.pdf,9,0.811,False,
+FPT,2022,hop_nhat,BS,150,Tài sản ngắn hạn khác,981.616.871.467,981616871467.0,dong,FPT_2023_hop_nhat_bctc.pdf,9,0.811,False,
+FPT,2022,hop_nhat,BS,151,Chi phí trả trước ngắn hạn,409.346.699.247,409346699247.0,dong,FPT_2023_hop_nhat_bctc.pdf,9,0.811,False,
+FPT,2022,hop_nhat,BS,152,Thuế GTGT được khấu trừ,392.864.305.787,392864305787.0,dong,FPT_2023_hop_nhat_bctc.pdf,9,0.811,False,
+FPT,2022,hop_nhat,BS,153,Thuế và các khoản khác phải thu Nhà nước,179.405.866.433,179405866433.0,dong,FPT_2023_hop_nhat_bctc.pdf,9,0.811,False,
+FPT,2022,hop_nhat,BS,200,Tài sản dài hạn,20.712.692.658.989,20712692658989.0,dong,FPT_2023_hop_nhat_bctc.pdf,10,0.825,False,
+FPT,2022,hop_nhat,BS,210,Các khoản phải thu dài hạn,225.090.876.189,225090876189.0,dong,FPT_2023_hop_nhat_bctc.pdf,10,0.825,False,
+FPT,2022,hop_nhat,BS,215,Phải thu dài hạn khác,1.189.922.137,1189922137.0,dong,FPT_2023_hop_nhat_bctc.pdf,10,0.825,False,
+FPT,2022,hop_nhat,BS,216,Dự phòng phải thu dài hạn khó đòi,276.273.436.689,276273436689.0,dong,FPT_2023_hop_nhat_bctc.pdf,10,0.825,False,
+FPT,2022,hop_nhat,BS,216,Dự phòng phải thu dài hạn khó đòi #2,(52.372.482.637),-52372482637.0,dong,FPT_2023_hop_nhat_bctc.pdf,10,0.825,False,Khớp Fuzzy tên (0.97) với mã 216
+FPT,2022,hop_nhat,BS,220,Tài sản cố định,12.032.914.964.907,12032914964907.0,dong,FPT_2023_hop_nhat_bctc.pdf,10,0.825,False,
+FPT,2022,hop_nhat,BS,221,Tài sản cố định hữu hình,10.714.231.138520,,dong,FPT_2023_hop_nhat_bctc.pdf,10,0.0,True,"Tự động gộp chuỗi số bị dính dấu phân cách OCR; chuỗi số bị OCR dính dấu, không tin cậy nên không dùng"
+FPT,2022,hop_nhat,BS,222,Nguyên giá TSCĐ hữu hình,19.007.982.397.113,19007982397113.0,dong,FPT_2023_hop_nhat_bctc.pdf,10,0.825,False,
+FPT,2022,hop_nhat,BS,223,Hao mòn lũy kế TSCĐ hữu hình,(8.293.751.258.593),-8293751258593.0,dong,FPT_2023_hop_nhat_bctc.pdf,10,0.825,False,
+FPT,2022,hop_nhat,BS,224,Tài sản cố định thuê tài chính,331.623.636.433,331623636433.0,dong,FPT_2023_hop_nhat_bctc.pdf,10,0.825,False,
+FPT,2022,hop_nhat,BS,225,Nguyên giá TSCĐ thuê tài chính,54.439.419.528,54439419528.0,dong,FPT_2023_hop_nhat_bctc.pdf,10,0.825,False,
+FPT,2022,hop_nhat,BS,227,Tài sản cố định vô hình,1.287.060.189.954,1287060189954.0,dong,FPT_2023_hop_nhat_bctc.pdf,10,0.825,False,
+FPT,2022,hop_nhat,BS,228,Nguyên giá TSCĐ vô hình,2.547.883.324.785,2547883324785.0,dong,FPT_2023_hop_nhat_bctc.pdf,10,0.825,False,
+FPT,2022,hop_nhat,BS,229,Hao mòn lũy kế TSCĐ vô hình,(1.260.823.134.831),-1260823134831.0,dong,FPT_2023_hop_nhat_bctc.pdf,10,0.825,False,
+FPT,2022,hop_nhat,BS,240,Tài sản dở dang dài hạn,1.062.184.742.251,1062184742251.0,dong,FPT_2023_hop_nhat_bctc.pdf,10,0.825,False,
+FPT,2022,hop_nhat,BS,242,Chi phí xây dựng cơ bản dở dang,1.062.184.742.251,1062184742251.0,dong,FPT_2023_hop_nhat_bctc.pdf,10,0.825,False,
+FPT,2022,hop_nhat,BS,250,Đầu tư tài chính dài hạn,3.238.299.217.787,3238299217787.0,dong,FPT_2023_hop_nhat_bctc.pdf,10,0.825,False,
+FPT,2022,hop_nhat,BS,252,"Đầu tư vào công ty liên kết, liên doanh",2.205.736.337.893,2205736337893.0,dong,FPT_2023_hop_nhat_bctc.pdf,10,0.825,False,
+FPT,2022,hop_nhat,BS,253,Đầu tư góp vốn vào đơn vị khác,2.399.073.118.584,2399073118584.0,dong,FPT_2023_hop_nhat_bctc.pdf,10,0.825,False,
+FPT,2022,hop_nhat,BS,254,Đầu tư nắm giữ đến ngày đáo hạn dài hạn,(1.376.710.238.490),-1376710238490.0,dong,FPT_2023_hop_nhat_bctc.pdf,10,0.825,False,
+FPT,2022,hop_nhat,BS,255,Dự phòng tổn thất đầu tư tài chính dài hạn,10.200.000.000,10200000000.0,dong,FPT_2023_hop_nhat_bctc.pdf,10,0.825,False,
+FPT,2022,hop_nhat,BS,260,Tài sản dài hạn khác,4.154.202.857.855,4154202857855.0,dong,FPT_2023_hop_nhat_bctc.pdf,10,0.825,False,
+FPT,2022,hop_nhat,BS,261,Chi phí trả trước dài hạn,3.488252.134.893,,dong,FPT_2023_hop_nhat_bctc.pdf,10,0.0,True,"Tự động gộp chuỗi số bị dính dấu phân cách OCR; chuỗi số bị OCR dính dấu, không tin cậy nên không dùng"
+FPT,2022,hop_nhat,BS,262,Tài sản thuế thu nhập hoãn lại,258.005.875.001,258005875001.0,dong,FPT_2023_hop_nhat_bctc.pdf,10,0.825,False,
+FPT,2022,hop_nhat,BS,269,Lợi thế thương mại,407.944.847.961,407944847961.0,dong,FPT_2023_hop_nhat_bctc.pdf,10,0.825,False,
+FPT,2022,hop_nhat,BS,270,Tổng cộng tài sản,51.650.403.735.130,51650403735130.0,dong,FPT_2023_hop_nhat_bctc.pdf,10,0.825,False,
+FPT,2022,hop_nhat,BS,300,Nợ phải trả,26.294.279.047.318,26294279047318.0,dong,FPT_2023_hop_nhat_bctc.pdf,11,0.857,False,
+FPT,2022,hop_nhat,BS,310,Nợ ngắn hạn,24.521.161.696.202,24521161696202.0,dong,FPT_2023_hop_nhat_bctc.pdf,11,0.857,False,
+FPT,2022,hop_nhat,BS,311,Phải trả người bán ngắn hạn,"3,.209.205.494.368",3209205494368.0,dong,FPT_2023_hop_nhat_bctc.pdf,11,0.6,False,"dấu phân cách lẫn lộn, coi tất cả là phân cách hàng nghìn"
+FPT,2022,hop_nhat,BS,312,Người mua trả tiền trước ngắn hạn,491.097.603.761,491097603761.0,dong,FPT_2023_hop_nhat_bctc.pdf,11,0.857,False,
+FPT,2022,hop_nhat,BS,313,Thuế và các khoản phải nộp Nhà nước,670.648.917.592,670648917592.0,dong,FPT_2023_hop_nhat_bctc.pdf,11,0.857,False,
+FPT,2022,hop_nhat,BS,314,Phải trả người lao động,3.276.098.433.947,3276098433947.0,dong,FPT_2023_hop_nhat_bctc.pdf,11,0.857,False,
+FPT,2022,hop_nhat,BS,317,Phải trả theo tiến độ kế hoạch hợp đồng xây dựng,78.663.541.041,78663541041.0,dong,FPT_2023_hop_nhat_bctc.pdf,11,0.857,False,
+FPT,2022,hop_nhat,BS,318,Phải trả nội bộ ngắn hạn,3.200.401.361.855,3200401361855.0,dong,FPT_2023_hop_nhat_bctc.pdf,11,0.857,False,
+FPT,2022,hop_nhat,BS,319,Doanh thu chưa thực hiện ngắn hạn,568.807.386.283,568807386283.0,dong,FPT_2023_hop_nhat_bctc.pdf,11,0.857,False,
+FPT,2022,hop_nhat,BS,320,Vay và nợ thuê tài chính ngắn hạn,10.904.344.845.014,10904344845014.0,dong,FPT_2023_hop_nhat_bctc.pdf,11,0.857,False,
+FPT,2022,hop_nhat,BS,321,Phải trả ngắn hạn khác,251.132.995.783,251132995783.0,dong,FPT_2023_hop_nhat_bctc.pdf,11,0.857,False,
+FPT,2022,hop_nhat,BS,322,Dự phòng phải trả ngắn hạn,1.062.521.021.900,1062521021900.0,dong,FPT_2023_hop_nhat_bctc.pdf,11,0.857,False,
+FPT,2022,hop_nhat,BS,330,Nợ dài hạn,1.773.117.351.116,1773117351116.0,dong,FPT_2023_hop_nhat_bctc.pdf,11,0.857,False,
+FPT,2022,hop_nhat,BS,336,Doanh thu chưa thực hiện dài hạn,114.879.436.367,114879436367.0,dong,FPT_2023_hop_nhat_bctc.pdf,11,0.857,False,
+FPT,2022,hop_nhat,BS,337,Phải trả dài hạn khác,28.148.819.108,28148819108.0,dong,FPT_2023_hop_nhat_bctc.pdf,11,0.857,False,
+FPT,2022,hop_nhat,BS,338,Vay và nợ thuê tài chính dài hạn,1.477.830.333.990,1477830333990.0,dong,FPT_2023_hop_nhat_bctc.pdf,11,0.857,False,
+FPT,2022,hop_nhat,BS,341,Trái phiếu phát hành dài hạn,149.305.200.735,149305200735.0,dong,FPT_2023_hop_nhat_bctc.pdf,11,0.857,False,
+FPT,2022,hop_nhat,BS,342,Dự phòng phải trả dài hạn,"2.763.464,633",2763464633.0,dong,FPT_2023_hop_nhat_bctc.pdf,11,0.6,False,"dấu phân cách lẫn lộn, coi tất cả là phân cách hàng nghìn"
+FPT,2022,hop_nhat,BS,343,Thuế thu nhập hoãn lại phải trả,192.096.283,192096283.0,dong,FPT_2023_hop_nhat_bctc.pdf,11,0.857,False,
+FPT,2022,hop_nhat,BS,400,Vốn chủ sở hữu,25.356.124.687.812,25356124687812.0,dong,FPT_2023_hop_nhat_bctc.pdf,12,0.812,False,
+FPT,2022,hop_nhat,BS,410,Vốn chủ sở hữu,25.353.374.687.812,25353374687812.0,dong,FPT_2023_hop_nhat_bctc.pdf,12,0.812,False,
+FPT,2022,hop_nhat,BS,411,Vốn góp của chủ sở hữu,10.970.265.720.000,10970265720000.0,dong,FPT_2023_hop_nhat_bctc.pdf,12,0.812,False,
+FPT,2022,hop_nhat,BS,411a,Cổ phiếu phổ thông có quyền biểu quyết,720.000,720000.0,dong,FPT_2023_hop_nhat_bctc.pdf,12,0.812,False,
+FPT,2022,hop_nhat,BS,412,Thặng dư vốn cổ phần,49.713.213.411,49713213411.0,dong,FPT_2023_hop_nhat_bctc.pdf,12,0.812,False,
+FPT,2022,hop_nhat,BS,414,Cổ phiếu quỹ,1.179.064.868.147,1179064868147.0,dong,FPT_2023_hop_nhat_bctc.pdf,12,0.8,False,tên gốc khác từ điển (độ giống 0.26)
+FPT,2022,hop_nhat,BS,417,Quỹ khác thuộc vốn chủ sở hữu,(40.480.690.557),-40480690557.0,dong,FPT_2023_hop_nhat_bctc.pdf,12,0.812,False,
+FPT,2022,hop_nhat,BS,418,Lợi nhuận sau thuế chưa phân phối,1.086.270.726.048,1086270726048.0,dong,FPT_2023_hop_nhat_bctc.pdf,12,0.812,False,
+FPT,2022,hop_nhat,BS,417,Quỹ khác thuộc vốn chủ sở hữu #2,87.203.093.024,87203093024.0,dong,FPT_2023_hop_nhat_bctc.pdf,12,0.812,False,Khớp Fuzzy tên (0.90) với mã 417
+FPT,2022,hop_nhat,BS,421,Lợi nhuận sau thuế chưa phân phối,7.711.681.484.541,7711681484541.0,dong,FPT_2023_hop_nhat_bctc.pdf,12,0.812,False,
+FPT,2022,hop_nhat,BS,421a,LNST chưa phân phối lũy kế đến cuối kỳ trước,4.103787.447.601,,dong,FPT_2023_hop_nhat_bctc.pdf,12,0.0,True,"Tự động gộp chuỗi số bị dính dấu phân cách OCR; chuỗi số bị OCR dính dấu, không tin cậy nên không dùng"
+FPT,2022,hop_nhat,BS,421b,LNST chưa phân phối kỳ này,3.607.894.036.940,3607894036940.0,dong,FPT_2023_hop_nhat_bctc.pdf,12,0.812,False,
+FPT,2022,hop_nhat,BS,429,Lợi ích cổ đông không kiểm soát,4.309.656.273.198,4309656273198.0,dong,FPT_2023_hop_nhat_bctc.pdf,12,0.812,False,
+FPT,2022,hop_nhat,BS,430,Nguồn kinh phí và quỹ khác,2.750.000.000,2750000000.0,dong,FPT_2023_hop_nhat_bctc.pdf,12,0.812,False,
+FPT,2022,hop_nhat,BS,431,Nguồn kinh phí,2.750.000.000,2750000000.0,dong,FPT_2023_hop_nhat_bctc.pdf,12,0.812,False,
+FPT,2022,hop_nhat,BS,440,Tổng cộng nguồn vốn,51.650.403.735.130,51650403735130.0,dong,FPT_2023_hop_nhat_bctc.pdf,12,0.812,False,
+FPT,2023,hop_nhat,IS,01,Doanh thu bán hàng và cung cấp dịch vụ,?2.625.174.861.333,,dong,FPT_2023_hop_nhat_bctc.pdf,13,0.0,True,không phải số: '?2.625.174.861.333'
+FPT,2023,hop_nhat,IS,02,Các khoản giảm trừ doanh thu,7.274.033.948,7274033948.0,dong,FPT_2023_hop_nhat_bctc.pdf,13,0.831,False,
+FPT,2023,hop_nhat,IS,10,Doanh thu thuần về bán hàng và cung cấp dịch vụ,52.617.900.827.385,52617900827385.0,dong,FPT_2024_hop_nhat_bctc.pdf,13,0.867,False,
+FPT,2023,hop_nhat,IS,11,Giá vốn hàng bán,32.298.347.382.703,32298347382703.0,dong,FPT_2023_hop_nhat_bctc.pdf,13,0.831,False,
+FPT,2023,hop_nhat,IS,20,Lợi nhuận gộp về bán hàng và cung cấp dịch vụ,20.319.553.444.682,20319553444682.0,dong,FPT_2023_hop_nhat_bctc.pdf,13,0.831,False,
+FPT,2023,hop_nhat,IS,21,Doanh thu hoạt động tài chính,2.336.069.089.819,2336069089819.0,dong,FPT_2023_hop_nhat_bctc.pdf,13,0.831,False,
+FPT,2023,hop_nhat,IS,22,Chi phí tài chính,1.718.298.463.716,1718298463716.0,dong,FPT_2023_hop_nhat_bctc.pdf,13,0.6,False,"các nguồn lệch nhau [1718298463710.0, 1718298463716.0]; không phân định được bằng cân đối, giữ nguồn ưu tiên"
+FPT,2023,hop_nhat,IS,23,Trong đó: Chi phí lãi vay,832.648.611.261,832648611261.0,dong,FPT_2023_hop_nhat_bctc.pdf,13,0.831,False,
+FPT,2023,hop_nhat,IS,24,"Phần lãi hoặc lỗ trong công ty liên doanh, liên kết",42.347.008.961,42347008961.0,dong,FPT_2023_hop_nhat_bctc.pdf,13,0.831,False,
+FPT,2023,hop_nhat,IS,25,Chi phí bán hàng,5.242.551.806.980,5242551806980.0,dong,FPT_2023_hop_nhat_bctc.pdf,13,0.6,False,"các nguồn lệch nhau [5242551806980.0, 5242551906960.0]; không phân định được bằng cân đối, giữ nguồn ưu tiên"
+FPT,2023,hop_nhat,IS,26,Chi phí quản lý doanh nghiệp,6.625.373.638.359,6625373638359.0,dong,FPT_2023_hop_nhat_bctc.pdf,13,0.831,False,
+FPT,2023,hop_nhat,IS,30,Lợi nhuận thuần từ hoạt động kinh doanh,9.111.745.534.433,9111745534433.0,dong,FPT_2023_hop_nhat_bctc.pdf,13,0.831,False,
+FPT,2023,hop_nhat,IS,51,Chi phí thuế TNDN hiện hành,200.956.010.920,200956010920.0,dong,FPT_2023_hop_nhat_bctc.pdf,13,0.6,False,"các nguồn lệch nhau [200956010920.0, 1424017001796.0]; không phân định được bằng cân đối, giữ nguồn ưu tiên"
+FPT,2023,hop_nhat,IS,52,Chi phí thuế TNDN hoãn lại,109.695.446.783,109695446783.0,dong,FPT_2023_hop_nhat_bctc.pdf,13,0.6,False,"các nguồn lệch nhau [-9060642842.0, 109695446783.0]; không phân định được bằng cân đối, giữ nguồn ưu tiên"
+FPT,2023,hop_nhat,IS,40,Lợi nhuận khác,91.260.564.137,91260564137.0,dong,FPT_2023_hop_nhat_bctc.pdf,13,0.831,False,
+FPT,2023,hop_nhat,IS,50,Tổng lợi nhuận kế toán trước thuế,9.203.006.098.570,9203006098570.0,dong,FPT_2023_hop_nhat_bctc.pdf,13,0.831,False,
+FPT,2023,hop_nhat,IS,51,Chi phí thuế TNDN hiện hành #2,1.424.017.001.796,1424017001796.0,dong,FPT_2023_hop_nhat_bctc.pdf,13,0.831,False,Khớp Fuzzy tên (1.00) với mã 51
+FPT,2023,hop_nhat,IS,52,Chi phí thuế TNDN hoãn lại #2,(9.060.642.842),-9060642842.0,dong,FPT_2023_hop_nhat_bctc.pdf,13,0.831,False,Khớp Fuzzy tên (1.00) với mã 52
+FPT,2023,hop_nhat,IS,60,Lợi nhuận sau thuế thu nhập doanh nghiệp,7.788.049.739.616,7788049739616.0,dong,FPT_2023_hop_nhat_bctc.pdf,13,0.831,False,
+FPT,2023,hop_nhat,IS,61,LNST phân bổ cho chủ sở hữu công ty mẹ,6.465.190.432.622,6465190432622.0,dong,FPT_2023_hop_nhat_bctc.pdf,13,0.831,False,
+FPT,2023,hop_nhat,IS,62,LNST phân bổ cho cổ đông không kiểm soát,1.322.859.306.994,1322859306994.0,dong,FPT_2024_hop_nhat_bctc.pdf,13,0.8,False,"các nguồn lệch nhau [1322859306994.0, 1322869306994.0]; chọn giá trị thỏa cân đối kế toán"
+FPT,2023,hop_nhat,IS,70,Lãi cơ bản trên cổ phiếu,"4,661",4661.0,dong,FPT_2023_hop_nhat_bctc.pdf,13,0.6,False,"dấu ',' + 3 chữ số được coi là phân cách hàng nghìn; các nguồn lệch nhau [4052.0, 4661.0]; không phân định được bằng cân đối, giữ nguồn ưu tiên"
+FPT,2023,hop_nhat,IS,31,Thu nhập khác,200.956.010.920,200956010920.0,dong,FPT_2024_hop_nhat_bctc.pdf,13,0.867,False,
+FPT,2023,hop_nhat,IS,32,Chi phí khác,109.695.446.783,109695446783.0,dong,FPT_2024_hop_nhat_bctc.pdf,13,0.867,False,
+FPT,2022,hop_nhat,IS,01,Doanh thu bán hàng và cung cấp dịch vụ,44.023.010.881.275,44023010881275.0,dong,FPT_2023_hop_nhat_bctc.pdf,13,0.831,False,
+FPT,2022,hop_nhat,IS,02,Các khoản giảm trừ doanh thu,13.483.200.364,13483200364.0,dong,FPT_2023_hop_nhat_bctc.pdf,13,0.831,False,
+FPT,2022,hop_nhat,IS,10,Doanh thu thuần về bán hàng và cung cấp dịch vụ,44.009.527.680.911,44009527680911.0,dong,FPT_2023_hop_nhat_bctc.pdf,13,0.831,False,
+FPT,2022,hop_nhat,IS,11,Giá vốn hàng bán,26.842.249.039.713,26842249039713.0,dong,FPT_2023_hop_nhat_bctc.pdf,13,0.831,False,
+FPT,2022,hop_nhat,IS,20,Lợi nhuận gộp về bán hàng và cung cấp dịch vụ,17.167.278.641.198,17167278641198.0,dong,FPT_2023_hop_nhat_bctc.pdf,13,0.831,False,
+FPT,2022,hop_nhat,IS,21,Doanh thu hoạt động tài chính,1.998.503.979.865,1998503979865.0,dong,FPT_2023_hop_nhat_bctc.pdf,13,0.831,False,
+FPT,2022,hop_nhat,IS,22,Chi phí tài chính,1.687.369.701.824,1687369701824.0,dong,FPT_2023_hop_nhat_bctc.pdf,13,0.831,False,
+FPT,2022,hop_nhat,IS,23,Trong đó: Chi phí lãi vay,645.725.556.308,645725556308.0,dong,FPT_2023_hop_nhat_bctc.pdf,13,0.831,False,
+FPT,2022,hop_nhat,IS,24,"Phần lãi hoặc lỗ trong công ty liên doanh, liên kết",483.598.048.401,483598048401.0,dong,FPT_2023_hop_nhat_bctc.pdf,13,0.831,False,
+FPT,2022,hop_nhat,IS,25,Chi phí bán hàng,4.526.440.691.815,4526440691815.0,dong,FPT_2023_hop_nhat_bctc.pdf,13,0.831,False,
+FPT,2022,hop_nhat,IS,26,Chi phí quản lý doanh nghiệp,5.846.280.653.514,5846280653514.0,dong,FPT_2023_hop_nhat_bctc.pdf,13,0.831,False,
+FPT,2022,hop_nhat,IS,30,Lợi nhuận thuần từ hoạt động kinh doanh,7.589.289.622.311,7589289622311.0,dong,FPT_2023_hop_nhat_bctc.pdf,13,0.831,False,
+FPT,2022,hop_nhat,IS,51,Chi phí thuế TNDN hiện hành,184.323.926.142,184323926142.0,dong,FPT_2023_hop_nhat_bctc.pdf,13,0.831,False,
+FPT,2022,hop_nhat,IS,52,Chi phí thuế TNDN hoãn lại,111.330.588.573,111330588573.0,dong,FPT_2023_hop_nhat_bctc.pdf,13,0.831,False,
+FPT,2022,hop_nhat,IS,40,Lợi nhuận khác,72.993.337.569,72993337569.0,dong,FPT_2023_hop_nhat_bctc.pdf,13,0.831,False,
+FPT,2022,hop_nhat,IS,50,Tổng lợi nhuận kế toán trước thuế,7.662.282.959.880,7662282959880.0,dong,FPT_2023_hop_nhat_bctc.pdf,13,0.831,False,
+FPT,2022,hop_nhat,IS,51,Chi phí thuế TNDN hiện hành #2,1.193.613.667.231,1193613667231.0,dong,FPT_2023_hop_nhat_bctc.pdf,13,0.831,False,Khớp Fuzzy tên (1.00) với mã 51
+FPT,2022,hop_nhat,IS,52,Chi phí thuế TNDN hoãn lại #2,(22.674.161.820),-22674161820.0,dong,FPT_2023_hop_nhat_bctc.pdf,13,0.831,False,Khớp Fuzzy tên (1.00) với mã 52
+FPT,2022,hop_nhat,IS,60,Lợi nhuận sau thuế thu nhập doanh nghiệp,6.491.343.454.469,6491343454469.0,dong,FPT_2023_hop_nhat_bctc.pdf,13,0.831,False,
+FPT,2022,hop_nhat,IS,61,LNST phân bổ cho chủ sở hữu công ty mẹ,5.310.108.591.408,5310108591408.0,dong,FPT_2023_hop_nhat_bctc.pdf,13,0.831,False,
+FPT,2022,hop_nhat,IS,62,LNST phân bổ cho cổ đông không kiểm soát,1.181.234.863.061,1181234863061.0,dong,FPT_2023_hop_nhat_bctc.pdf,13,0.831,False,
+FPT,2022,hop_nhat,IS,70,Lãi cơ bản trên cổ phiếu,3.847,3847.0,dong,FPT_2023_hop_nhat_bctc.pdf,13,0.831,False,
+FPT,2023,hop_nhat,CF,01,Lợi nhuận trước thuế,9.203.006.098.570,9203006098570.0,dong,FPT_2023_hop_nhat_bctc.pdf,14,0.859,False,
+FPT,2023,hop_nhat,CF,02,Khấu hao TSCĐ và BĐS ĐT,2.286.514.158.688,2286514158688.0,dong,FPT_2023_hop_nhat_bctc.pdf,14,0.859,False,
+FPT,2023,hop_nhat,CF,03,Các khoản dự phòng,677.928.749.053,677928749053.0,dong,FPT_2023_hop_nhat_bctc.pdf,14,0.859,False,
+FPT,2023,hop_nhat,CF,04,"Lãi, lỗ chênh lệch tỷ giá hối đoái",(34.070.358.211),-34070358211.0,dong,FPT_2023_hop_nhat_bctc.pdf,14,0.859,False,
+FPT,2023,hop_nhat,CF,05,"Lãi, lỗ từ hoạt động đầu tư","(1.976.268,355.482)",-1976268355482.0,dong,FPT_2023_hop_nhat_bctc.pdf,14,0.6,False,"dấu phân cách lẫn lộn, coi tất cả là phân cách hàng nghìn"
+FPT,2023,hop_nhat,CF,06,Chi phí lãi vay,832.648.611.261,832648611261.0,dong,FPT_2023_hop_nhat_bctc.pdf,14,0.859,False,mã 08 đọc từ OCR không khớp tên; theo tên đổi sang mã 06
+FPT,2023,hop_nhat,CF,08,Lợi nhuận từ HĐKD trước thay đổi vốn lưu động,10.989.768.903.879,10989768903879.0,dong,FPT_2023_hop_nhat_bctc.pdf,14,0.6,False,"các nguồn lệch nhau [10989758903879.0, 10989768903879.0]; không phân định được bằng cân đối, giữ nguồn ưu tiên"
+FPT,2023,hop_nhat,CF,09,"Tăng, giảm các khoản phải thu",(1.163.209.212.196),-1163209212196.0,dong,FPT_2023_hop_nhat_bctc.pdf,14,0.859,False,
+FPT,2023,hop_nhat,CF,10,"Tăng, giảm hàng tồn kho",396.161.114.891,396161114891.0,dong,FPT_2023_hop_nhat_bctc.pdf,14,0.859,False,
+FPT,2023,hop_nhat,CF,11,"Tăng, giảm các khoản phải trả",1.380.255.770.889,1380255770889.0,dong,FPT_2023_hop_nhat_bctc.pdf,14,0.859,False,
+FPT,2023,hop_nhat,CF,12,"Tăng, giảm chi phí trả trước",685.247.409.505,685247409505.0,dong,FPT_2023_hop_nhat_bctc.pdf,14,0.6,False,"các nguồn lệch nhau [0.0, 685247409505.0]; không phân định được bằng cân đối, giữ nguồn ưu tiên"
+FPT,2023,hop_nhat,CF,14,Tiền lãi vay đã trả,(832.038.375.945),-832038375945.0,dong,FPT_2023_hop_nhat_bctc.pdf,14,0.859,False,
+FPT,2023,hop_nhat,CF,15,Thuế thu nhập doanh nghiệp đã nộp,(071.344.830.054),-71344830054.0,dong,FPT_2023_hop_nhat_bctc.pdf,14,0.6,False,"các nguồn lệch nhau [-971344830054.0, -71344830054.0]; không phân định được bằng cân đối, giữ nguồn ưu tiên"
+FPT,2023,hop_nhat,CF,17,Tiền chi khác cho hoạt động kinh doanh,(347.735.082.564),-347735082564.0,dong,FPT_2023_hop_nhat_bctc.pdf,14,0.859,False,
+FPT,2023,hop_nhat,CF,20,Lưu chuyển tiền thuần từ hoạt động kinh doanh,9.517.095.698.405,9517095698405.0,dong,FPT_2023_hop_nhat_bctc.pdf,14,0.859,False,
+FPT,2023,hop_nhat,CF,25,Tiền chi đầu tư góp vốn vào đơn vị khác,(1.753.619.182.518),-1753619182518.0,dong,FPT_2023_hop_nhat_bctc.pdf,14,0.859,False,
+FPT,2023,hop_nhat,CF,26,Tiền thu hồi đầu tư góp vốn vào đơn vị khác,94.939.906.000,94939906000.0,dong,FPT_2023_hop_nhat_bctc.pdf,14,0.859,False,
+FPT,2023,hop_nhat,CF,27,"Tiền thu lãi cho vay, cổ tức và lợi nhuận được chia",2.137.225.525.330,2137225525330.0,dong,FPT_2023_hop_nhat_bctc.pdf,14,0.859,False,
+FPT,2023,hop_nhat,CF,30,Lưu chuyển tiền thuần từ hoạt động đầu tư,(6.548.374.165.711),-6548374165711.0,dong,FPT_2023_hop_nhat_bctc.pdf,14,0.859,False,
+FPT,2023,hop_nhat,CF,31,"Tiền thu từ phát hành cổ phiếu, nhận vốn góp của chủ sở hữu",73.050.500.000,73050500000.0,dong,FPT_2023_hop_nhat_bctc.pdf,15,0.793,False,
+FPT,2023,hop_nhat,CF,33,Tiền thu từ đi vay,34.271.246.237.260,34271246237260.0,dong,FPT_2023_hop_nhat_bctc.pdf,15,0.793,False,
+FPT,2023,hop_nhat,CF,34,Tiền trả nợ gốc vay,(32.551.882.452.709),-32551882452709.0,dong,FPT_2023_hop_nhat_bctc.pdf,15,0.793,False,
+FPT,2023,hop_nhat,CF,35,Tiền trả nợ gốc thuê tài chính,(30.169.775.111),-30169775111.0,dong,FPT_2023_hop_nhat_bctc.pdf,15,0.793,False,
+FPT,2023,hop_nhat,CF,36,"Cổ tức, lợi nhuận đã trả cho chủ sở hữu",(2.930.628.448.135),-2930628448135.0,dong,FPT_2023_hop_nhat_bctc.pdf,15,0.6,False,"các nguồn lệch nhau [-2930828448135.0, -2930628448135.0]; không phân định được bằng cân đối, giữ nguồn ưu tiên"
+FPT,2023,hop_nhat,CF,40,Lưu chuyển tiền thuần từ hoạt động tài chính,(1.168.383.938.695),-1168383938695.0,dong,FPT_2023_hop_nhat_bctc.pdf,15,0.793,False,
+FPT,2023,hop_nhat,CF,50,Lưu chuyển tiền thuần trong năm,1.800.337.593.999,1800337593999.0,dong,FPT_2023_hop_nhat_bctc.pdf,15,0.793,False,
+FPT,2023,hop_nhat,CF,60,Tiền và tương đương tiền đầu kỳ,6.440.177.174.322,6440177174322.0,dong,FPT_2024_hop_nhat_bctc.pdf,15,0.846,False,
+FPT,2023,hop_nhat,CF,61,Ảnh hưởng của thay đổi tỷ giá hối đoái quy đổi ngoại tệ,38.641.914.900,38641914900.0,dong,FPT_2023_hop_nhat_bctc.pdf,15,0.793,False,
+FPT,2023,hop_nhat,CF,70,Tiền và tương đương tiền cuối năm,8.279.156.683.221,8279156683221.0,dong,FPT_2023_hop_nhat_bctc.pdf,15,0.793,False,
+FPT,2022,hop_nhat,CF,01,Lợi nhuận trước thuế,7.662.282.959.880,7662282959880.0,dong,FPT_2023_hop_nhat_bctc.pdf,14,0.859,False,
+FPT,2022,hop_nhat,CF,02,Khấu hao TSCĐ và BĐS ĐT,1.833.064.499.128,1833064499128.0,dong,FPT_2023_hop_nhat_bctc.pdf,14,0.859,False,
+FPT,2022,hop_nhat,CF,03,Các khoản dự phòng,880.253.740.252,880253740252.0,dong,FPT_2023_hop_nhat_bctc.pdf,14,0.859,False,
+FPT,2022,hop_nhat,CF,04,"Lãi, lỗ chênh lệch tỷ giá hối đoái",7.652.847.077,7652847077.0,dong,FPT_2023_hop_nhat_bctc.pdf,14,0.859,False,
+FPT,2022,hop_nhat,CF,05,"Lãi, lỗ từ hoạt động đầu tư",(1.986.715.685.147),-1986715685147.0,dong,FPT_2023_hop_nhat_bctc.pdf,14,0.859,False,
+FPT,2022,hop_nhat,CF,06,Chi phí lãi vay,645.725.556.308,645725556308.0,dong,FPT_2023_hop_nhat_bctc.pdf,14,0.859,False,mã 08 đọc từ OCR không khớp tên; theo tên đổi sang mã 06
+FPT,2022,hop_nhat,CF,08,Lợi nhuận từ HĐKD trước thay đổi vốn lưu động,9.042.263.917.498,9042263917498.0,dong,FPT_2023_hop_nhat_bctc.pdf,14,0.859,False,
+FPT,2022,hop_nhat,CF,09,"Tăng, giảm các khoản phải thu",(1.949.023.327.296),-1949023327296.0,dong,FPT_2023_hop_nhat_bctc.pdf,14,0.859,False,
+FPT,2022,hop_nhat,CF,10,"Tăng, giảm hàng tồn kho",(497.802.711.008),-497802711008.0,dong,FPT_2023_hop_nhat_bctc.pdf,14,0.859,False,
+FPT,2022,hop_nhat,CF,11,"Tăng, giảm các khoản phải trả",1.299.834.862.339,1299834862339.0,dong,FPT_2023_hop_nhat_bctc.pdf,14,0.859,False,
+FPT,2022,hop_nhat,CF,12,"Tăng, giảm chi phí trả trước",(633.951.413.583),-633951413583.0,dong,FPT_2023_hop_nhat_bctc.pdf,14,0.859,False,
+FPT,2022,hop_nhat,CF,14,Tiền lãi vay đã trả,(635.688.969.538),-635688969538.0,dong,FPT_2023_hop_nhat_bctc.pdf,14,0.859,False,
+FPT,2022,hop_nhat,CF,15,Thuế thu nhập doanh nghiệp đã nộp,(1.221.848.691.729),-1221848691729.0,dong,FPT_2023_hop_nhat_bctc.pdf,14,0.859,False,
+FPT,2022,hop_nhat,CF,17,Tiền chi khác cho hoạt động kinh doanh,(349.953.909.983),-349953909983.0,dong,FPT_2023_hop_nhat_bctc.pdf,14,0.859,False,
+FPT,2022,hop_nhat,CF,20,Lưu chuyển tiền thuần từ hoạt động kinh doanh,5.053.831.756.700,5053831756700.0,dong,FPT_2023_hop_nhat_bctc.pdf,14,0.859,False,
+FPT,2022,hop_nhat,CF,25,Tiền chi đầu tư góp vốn vào đơn vị khác,(557.291.900.594),-557291900594.0,dong,FPT_2023_hop_nhat_bctc.pdf,14,0.859,False,
+FPT,2022,hop_nhat,CF,26,Tiền thu hồi đầu tư góp vốn vào đơn vị khác,56.400.094.000,56400094000.0,dong,FPT_2023_hop_nhat_bctc.pdf,14,0.859,False,
+FPT,2022,hop_nhat,CF,27,"Tiền thu lãi cho vay, cổ tức và lợi nhuận được chia",1.793.624.815.520,1793624815520.0,dong,FPT_2023_hop_nhat_bctc.pdf,14,0.859,False,
+FPT,2022,hop_nhat,CF,30,Lưu chuyển tiền thuần từ hoạt động đầu tư,5.757.231.937.325,5757231937325.0,dong,FPT_2023_hop_nhat_bctc.pdf,14,0.859,False,
+FPT,2022,hop_nhat,CF,31,"Tiền thu từ phát hành cổ phiếu, nhận vốn góp của chủ sở hữu",77.028.689.275,77028689275.0,dong,FPT_2023_hop_nhat_bctc.pdf,15,0.793,False,
+FPT,2022,hop_nhat,CF,33,Tiền thu từ đi vay,"28,120.228.984.733",28120228984733.0,dong,FPT_2023_hop_nhat_bctc.pdf,15,0.6,False,"dấu phân cách lẫn lộn, coi tất cả là phân cách hàng nghìn"
+FPT,2022,hop_nhat,CF,34,Tiền trả nợ gốc vay,(35.740.054.948.912,-35740054948912.0,dong,FPT_2023_hop_nhat_bctc.pdf,15,0.793,False,
+FPT,2022,hop_nhat,CF,35,Tiền trả nợ gốc thuê tài chính,(8.376.145.424),-8376145424.0,dong,FPT_2023_hop_nhat_bctc.pdf,15,0.793,False,
+FPT,2022,hop_nhat,CF,36,"Cổ tức, lợi nhuận đã trả cho chủ sở hữu",(2.222.134.795.995),-2222134795995.0,dong,FPT_2023_hop_nhat_bctc.pdf,15,0.793,False,
+FPT,2022,hop_nhat,CF,40,Lưu chuyển tiền thuần từ hoạt động tài chính,(9.773.308.216.323),-9773308216323.0,dong,FPT_2023_hop_nhat_bctc.pdf,15,0.793,False,
+FPT,2022,hop_nhat,CF,50,Lưu chuyển tiền thuần trong năm,1.037.755.477.702,1037755477702.0,dong,FPT_2023_hop_nhat_bctc.pdf,15,0.793,False,
+FPT,2022,hop_nhat,CF,60,Tiền và tương đương tiền đầu kỳ,5.417.845.293.242,5417845293242.0,dong,FPT_2023_hop_nhat_bctc.pdf,15,0.793,False,
+FPT,2022,hop_nhat,CF,61,Ảnh hưởng của thay đổi tỷ giá hối đoái quy đổi ngoại tệ,(15.423.598.622),-15423598622.0,dong,FPT_2023_hop_nhat_bctc.pdf,15,0.793,False,
+FPT,2022,hop_nhat,CF,70,Tiền và tương đương tiền cuối năm,6.440.177.174.322,6440177174322.0,dong,FPT_2023_hop_nhat_bctc.pdf,15,0.793,False,
+FPT,2024,hop_nhat,BS,100,Tài sản ngắn hạn,45.535.942.846.453,45535942846453.0,dong,FPT_2024_hop_nhat_bctc.pdf,9,0.807,False,
+FPT,2024,hop_nhat,BS,111,Tiền,6.725.619.929.289,6725619929289.0,dong,FPT_2024_hop_nhat_bctc.pdf,9,0.807,False,
+FPT,2024,hop_nhat,BS,112,Các khoản tương đương tiền,"2.589.820,509.595",2589820509595.0,dong,FPT_2024_hop_nhat_bctc.pdf,9,0.6,False,"dấu phân cách lẫn lộn, coi tất cả là phân cách hàng nghìn; các nguồn lệch nhau [2589820509595.0, 25898205095895.0]; chọn giá trị thỏa cân đối kế toán"
+FPT,2024,hop_nhat,BS,120,Đầu tư tài chính ngắn hạn,"21.785.213.686,808",21785213686808.0,dong,FPT_2024_hop_nhat_bctc.pdf,9,0.6,False,"dấu phân cách lẫn lộn, coi tất cả là phân cách hàng nghìn"
+FPT,2024,hop_nhat,BS,123,Đầu tư nắm giữ đến ngày đáo hạn,21.785.213.686.808,21785213686808.0,dong,FPT_2024_hop_nhat_bctc.pdf,9,0.8,False,"các nguồn lệch nhau [21785213686808.0, 21785213886808.0]; chọn giá trị thỏa cân đối kế toán"
+FPT,2024,hop_nhat,BS,130,Các khoản phải thu ngắn hạn,11.381.523.992.803,11381523992803.0,dong,FPT_2024_hop_nhat_bctc.pdf,9,0.807,False,
+FPT,2024,hop_nhat,BS,132,Trả trước cho người bán ngắn hạn,610.379.845.664,610379845664.0,dong,FPT_2024_hop_nhat_bctc.pdf,9,0.807,False,
+FPT,2024,hop_nhat,BS,134,Phải thu theo tiến độ kế hoạch hợp đồng xây dựng,136.097.256.629,136097256629.0,dong,FPT_2024_hop_nhat_bctc.pdf,9,0.807,False,
+FPT,2024,hop_nhat,BS,135,Phải thu về cho vay ngắn hạn,9.808.117.590,9808117590.0,dong,FPT_2024_hop_nhat_bctc.pdf,9,0.807,False,
+FPT,2024,hop_nhat,BS,136,Phải thu ngắn hạn khác,707.751.585.399,707751585399.0,dong,FPT_2024_hop_nhat_bctc.pdf,9,0.807,False,Khớp Fuzzy tên (1.00) với mã 136
+FPT,2024,hop_nhat,BS,137,Dự phòng phải thu ngắn hạn khó đòi,(619.531.925.859),-619531925859.0,dong,FPT_2024_hop_nhat_bctc.pdf,9,0.807,False,
+FPT,2024,hop_nhat,BS,140,Hàng tồn kho,1.856.756.949.030,1856756949030.0,dong,FPT_2024_hop_nhat_bctc.pdf,9,0.807,False,
+FPT,2024,hop_nhat,BS,141,Hàng tồn kho,1.990.224.486.513,1990224486513.0,dong,FPT_2024_hop_nhat_bctc.pdf,9,0.807,False,
+FPT,2024,hop_nhat,BS,149,Dự phòng giảm giá hàng tồn kho,(133.467.537.483),-133467537483.0,dong,FPT_2024_hop_nhat_bctc.pdf,9,0.807,False,
+FPT,2024,hop_nhat,BS,150,Tài sản ngắn hạn khác,"1.197,007.778.928",1197007778928.0,dong,FPT_2024_hop_nhat_bctc.pdf,9,0.6,False,"dấu phân cách lẫn lộn, coi tất cả là phân cách hàng nghìn"
+FPT,2024,hop_nhat,BS,151,Chi phí trả trước ngắn hạn,479.707.218.558,479707218558.0,dong,FPT_2024_hop_nhat_bctc.pdf,9,0.807,False,
+FPT,2024,hop_nhat,BS,152,Thuế GTGT được khấu trừ,648.697.117.785,648697117785.0,dong,FPT_2024_hop_nhat_bctc.pdf,9,0.807,False,
+FPT,2024,hop_nhat,BS,200,Tài sản dài hạn,26.464.052.832.167,26464052832167.0,dong,FPT_2024_hop_nhat_bctc.pdf,10,0.852,False,
+FPT,2024,hop_nhat,BS,210,Các khoản phải thu dài hạn,331.646.166.008,331646166008.0,dong,FPT_2024_hop_nhat_bctc.pdf,10,0.852,False,
+FPT,2024,hop_nhat,BS,215,Phải thu dài hạn khác,2.509.722.3514,25097223514.0,dong,FPT_2024_hop_nhat_bctc.pdf,10,0.6,False,"các nguồn lệch nhau [2509722351.0, 25097223514.0]; không phân định được bằng cân đối, giữ nguồn ưu tiên"
+FPT,2024,hop_nhat,BS,216,Dự phòng phải thu dài hạn khó đòi,381.508.926.294,381508926294.0,dong,FPT_2024_hop_nhat_bctc.pdf,10,0.852,False,
+FPT,2024,hop_nhat,BS,216,Dự phòng phải thu dài hạn khó đòi #2,(52.372.482.637),-52372482637.0,dong,FPT_2024_hop_nhat_bctc.pdf,10,0.852,False,Khớp Fuzzy tên (0.97) với mã 216
+FPT,2024,hop_nhat,BS,220,Tài sản cố định,14.816.131.186.204,14816131186204.0,dong,FPT_2024_hop_nhat_bctc.pdf,10,0.852,False,
+FPT,2024,hop_nhat,BS,221,Tài sản cố định hữu hình,12.774.567.961.718,12774567961718.0,dong,FPT_2024_hop_nhat_bctc.pdf,10,0.852,False,
+FPT,2024,hop_nhat,BS,222,Nguyên giá TSCĐ hữu hình,24.457.733.666.511,24457733666511.0,dong,FPT_2024_hop_nhat_bctc.pdf,10,0.852,False,
+FPT,2024,hop_nhat,BS,223,Hao mòn lũy kế TSCĐ hữu hình,(11.683.165.704.793),-11683165704793.0,dong,FPT_2024_hop_nhat_bctc.pdf,10,0.852,False,
+FPT,2024,hop_nhat,BS,224,Tài sản cố định thuê tài chính,2.042.708.364,2042708364.0,dong,FPT_2024_hop_nhat_bctc.pdf,10,0.852,False,
+FPT,2024,hop_nhat,BS,226,Hao mòn lũy kế TSCĐ thuê tài chính,(3.673.326.424),-3673326424.0,dong,FPT_2024_hop_nhat_bctc.pdf,10,0.852,False,
+FPT,2024,hop_nhat,BS,227,Tài sản cố định vô hình,2.039.520.516.122,2039520516122.0,dong,FPT_2025_hop_nhat_bctc.pdf,9,0.8,False,"các nguồn lệch nhau [2039520516122.0, 2039520518122.0]; chọn giá trị thỏa cân đối kế toán"
+FPT,2024,hop_nhat,BS,228,Nguyên giá TSCĐ vô hình,3.656.302.027.788,3656302027788.0,dong,FPT_2024_hop_nhat_bctc.pdf,10,0.852,False,
+FPT,2024,hop_nhat,BS,229,Hao mòn lũy kế TSCĐ vô hình,(1.616.781.511.666),-1616781511666.0,dong,FPT_2024_hop_nhat_bctc.pdf,10,0.8,False,"các nguồn lệch nhau [-1616781511666.0, -1616761511666.0]; chọn giá trị thỏa cân đối kế toán"
+FPT,2024,hop_nhat,BS,240,Tài sản dở dang dài hạn,2.559.766.724.411,2559766724411.0,dong,FPT_2024_hop_nhat_bctc.pdf,10,0.852,False,
+FPT,2024,hop_nhat,BS,242,Chi phí xây dựng cơ bản dở dang,2.559.766.724.411,2559766724411.0,dong,FPT_2024_hop_nhat_bctc.pdf,10,0.852,False,
+FPT,2024,hop_nhat,BS,250,Đầu tư tài chính dài hạn,3.318.095.237.260,3318095237260.0,dong,FPT_2024_hop_nhat_bctc.pdf,10,0.852,False,
+FPT,2024,hop_nhat,BS,252,"Đầu tư vào công ty liên kết, liên doanh",2.281.222.436.752,2281222436752.0,dong,FPT_2024_hop_nhat_bctc.pdf,10,0.852,False,
+FPT,2024,hop_nhat,BS,253,Đầu tư góp vốn vào đơn vị khác,3.393.737.969.842,3393737969842.0,dong,FPT_2024_hop_nhat_bctc.pdf,10,0.852,False,
+FPT,2024,hop_nhat,BS,254,Đầu tư nắm giữ đến ngày đáo hạn dài hạn,(2.357.065.169.334),-2357065169334.0,dong,FPT_2024_hop_nhat_bctc.pdf,10,0.852,False,
+FPT,2024,hop_nhat,BS,255,Dự phòng tổn thất đầu tư tài chính dài hạn,200.000.000,200000000.0,dong,FPT_2024_hop_nhat_bctc.pdf,10,0.852,False,
+FPT,2024,hop_nhat,BS,262,Tài sản thuế thu nhập hoãn lại,575.767.686.189,575767686189.0,dong,FPT_2024_hop_nhat_bctc.pdf,10,0.852,False,
+FPT,2024,hop_nhat,BS,269,Lợi thế thương mại,1.097.458.206.678,1097458206678.0,dong,FPT_2024_hop_nhat_bctc.pdf,10,0.6,False,"các nguồn lệch nhau [1097458206678.0, 1097458206878.0]; không phân định được bằng cân đối, giữ nguồn ưu tiên"
+FPT,2024,hop_nhat,BS,270,Tổng cộng tài sản,71.999.995.678.620,71999995678620.0,dong,FPT_2024_hop_nhat_bctc.pdf,10,0.852,False,
+FPT,2024,hop_nhat,BS,300,Nợ phải trả,36.272.455.573.820,36272455573820.0,dong,FPT_2024_hop_nhat_bctc.pdf,11,0.878,False,
+FPT,2024,hop_nhat,BS,310,Nợ ngắn hạn,34.836.184.067.740,34836184067740.0,dong,FPT_2024_hop_nhat_bctc.pdf,11,0.878,False,
+FPT,2024,hop_nhat,BS,311,Phải trả người bán ngắn hạn,4.423.912.840.298,4423912840298.0,dong,FPT_2024_hop_nhat_bctc.pdf,11,0.878,False,
+FPT,2024,hop_nhat,BS,312,Người mua trả tiền trước ngắn hạn,562.066.755.666,562066755666.0,dong,FPT_2024_hop_nhat_bctc.pdf,11,0.878,False,
+FPT,2024,hop_nhat,BS,313,Thuế và các khoản phải nộp Nhà nước,2.298.821.801.748,2298821801748.0,dong,FPT_2024_hop_nhat_bctc.pdf,11,0.878,False,
+FPT,2024,hop_nhat,BS,314,Phải trả người lao động,4.341.013.546.853,4341013546853.0,dong,FPT_2024_hop_nhat_bctc.pdf,11,0.878,False,
+FPT,2024,hop_nhat,BS,315,Chi phí phải trả ngắn hạn,1.241.089.122.260,1241089122260.0,dong,FPT_2024_hop_nhat_bctc.pdf,11,0.878,False,
+FPT,2024,hop_nhat,BS,317,Phải trả theo tiến độ kế hoạch hợp đồng xây dựng,92.738.882.375,92738882375.0,dong,FPT_2024_hop_nhat_bctc.pdf,11,0.878,False,
+FPT,2024,hop_nhat,BS,318,Phải trả nội bộ ngắn hạn,4.224.649.366.399,4224649366399.0,dong,FPT_2024_hop_nhat_bctc.pdf,11,0.878,False,
+FPT,2024,hop_nhat,BS,319,Doanh thu chưa thực hiện ngắn hạn,874.015.837.328,874015837328.0,dong,FPT_2024_hop_nhat_bctc.pdf,11,0.878,False,
+FPT,2024,hop_nhat,BS,320,Vay và nợ thuê tài chính ngắn hạn,14.446.238.451.323,14446238451323.0,dong,FPT_2024_hop_nhat_bctc.pdf,11,0.878,False,
+FPT,2024,hop_nhat,BS,321,Phải trả ngắn hạn khác,496.600.145.127,496600145127.0,dong,FPT_2024_hop_nhat_bctc.pdf,11,0.878,False,
+FPT,2024,hop_nhat,BS,322,Dự phòng phải trả ngắn hạn,1.835.037.318.363,1835037318363.0,dong,FPT_2024_hop_nhat_bctc.pdf,11,0.878,False,
+FPT,2024,hop_nhat,BS,330,Nợ dài hạn,1.436.271.506.080,1436271506080.0,dong,FPT_2024_hop_nhat_bctc.pdf,11,0.878,False,
+FPT,2024,hop_nhat,BS,336,Doanh thu chưa thực hiện dài hạn,131.344.534.204,131344534204.0,dong,FPT_2024_hop_nhat_bctc.pdf,11,0.878,False,
+FPT,2024,hop_nhat,BS,337,Phải trả dài hạn khác,183.788.442.785,183788442785.0,dong,FPT_2024_hop_nhat_bctc.pdf,11,0.878,False,
+FPT,2024,hop_nhat,BS,338,Vay và nợ thuê tài chính dài hạn,501.115.537.075,501115537075.0,dong,FPT_2024_hop_nhat_bctc.pdf,11,0.878,False,
+FPT,2024,hop_nhat,BS,341,Trái phiếu phát hành dài hạn,356.966.680.614,356966680614.0,dong,FPT_2024_hop_nhat_bctc.pdf,11,0.878,False,
+FPT,2024,hop_nhat,BS,342,Dự phòng phải trả dài hạn,262.864.215.119,262864215119.0,dong,FPT_2024_hop_nhat_bctc.pdf,11,0.878,False,
+FPT,2024,hop_nhat,BS,343,Thuế thu nhập hoãn lại phải trả,192.096.283,192096283.0,dong,FPT_2024_hop_nhat_bctc.pdf,11,0.8,False,"các nguồn lệch nhau [192086283.0, 192096283.0]; chọn giá trị thỏa cân đối kế toán"
+FPT,2024,hop_nhat,BS,400,Vốn chủ sở hữu,35.727.540.104.800,35727540104800.0,dong,FPT_2024_hop_nhat_bctc.pdf,12,0.846,False,
+FPT,2024,hop_nhat,BS,410,Vốn chủ sở hữu,35.724.790.104.800,35724790104800.0,dong,FPT_2024_hop_nhat_bctc.pdf,12,0.846,False,
+FPT,2024,hop_nhat,BS,411,Vốn góp của chủ sở hữu,14.710.691.830.000,14710691830000.0,dong,FPT_2024_hop_nhat_bctc.pdf,12,0.846,False,
+FPT,2024,hop_nhat,BS,412,Thặng dư vốn cổ phần,49.713.213.411,49713213411.0,dong,FPT_2024_hop_nhat_bctc.pdf,12,0.846,False,
+FPT,2024,hop_nhat,BS,414,Cổ phiếu quỹ,1.929.012.703.454,1929012703454.0,dong,FPT_2025_hop_nhat_bctc.pdf,11,0.8,False,tên gốc khác từ điển (độ giống 0.29)
+FPT,2024,hop_nhat,BS,417,Quỹ khác thuộc vốn chủ sở hữu,(49.485.560.860),-49485560860.0,dong,FPT_2024_hop_nhat_bctc.pdf,12,0.846,False,
+FPT,2024,hop_nhat,BS,418,Lợi nhuận sau thuế chưa phân phối,2.033.289.141.535,2033289141535.0,dong,FPT_2024_hop_nhat_bctc.pdf,12,0.846,False,
+FPT,2024,hop_nhat,BS,417,Quỹ khác thuộc vốn chủ sở hữu #2,87.730.484.825,87730484825.0,dong,FPT_2024_hop_nhat_bctc.pdf,12,0.6,False,"Khớp Fuzzy tên (0.97) với mã 417; các nguồn lệch nhau [87730484825.0, 877730484825.0]; không phân định được bằng cân đối, giữ nguồn ưu tiên"
+FPT,2024,hop_nhat,BS,421,Lợi nhuận sau thuế chưa phân phối,11.030.528.671.431,11030528671431.0,dong,FPT_2024_hop_nhat_bctc.pdf,12,0.846,False,
+FPT,2024,hop_nhat,BS,421a,LNST chưa phân phối lũy kế đến cuối kỳ trước,5.458.228.109.134,5458228109134.0,dong,FPT_2024_hop_nhat_bctc.pdf,12,0.846,False,
+FPT,2024,hop_nhat,BS,430,Nguồn kinh phí và quỹ khác,2.750.000.000,2750000000.0,dong,FPT_2024_hop_nhat_bctc.pdf,12,0.846,False,
+FPT,2024,hop_nhat,BS,431,Nguồn kinh phí,2.750.000.000,2750000000.0,dong,FPT_2024_hop_nhat_bctc.pdf,12,0.846,False,
+FPT,2024,hop_nhat,BS,440,Tổng cộng nguồn vốn,71.999.995.678.620,71999995678620.0,dong,FPT_2024_hop_nhat_bctc.pdf,12,0.846,False,
+FPT,2024,hop_nhat,BS,110,Tiền và các khoản tương đương tiền,"9.315.440,.438.884",9315440438884.0,dong,FPT_2025_hop_nhat_bctc.pdf,8,0.6,False,"dấu phân cách lẫn lộn, coi tất cả là phân cách hàng nghìn"
+FPT,2024,hop_nhat,BS,131,Phải thu ngắn hạn của khách hàng,10.537.019.113.380,10537019113380.0,dong,FPT_2025_hop_nhat_bctc.pdf,8,0.796,False,
+FPT,2024,hop_nhat,BS,153,Thuế và các khoản khác phải thu Nhà nước,68.603.442.585,68603442585.0,dong,FPT_2025_hop_nhat_bctc.pdf,8,0.796,False,
+FPT,2024,hop_nhat,BS,225,Nguyên giá TSCĐ thuê tài chính,5.716.034.788,5716034788.0,dong,FPT_2025_hop_nhat_bctc.pdf,9,0.843,False,
+FPT,2024,hop_nhat,BS,260,Tài sản dài hạn khác,5.438.413.518.284,5438413518284.0,dong,FPT_2025_hop_nhat_bctc.pdf,9,0.843,False,
+FPT,2024,hop_nhat,BS,411a,Cổ phiếu phổ thông có quyền biểu quyết,14.710.691.830.000,14710691830000.0,dong,FPT_2025_hop_nhat_bctc.pdf,11,0.824,False,
+FPT,2024,hop_nhat,BS,421b,LNST chưa phân phối kỳ này,5.572.300.562.207,5572300562207.0,dong,FPT_2025_hop_nhat_bctc.pdf,11,0.824,False,
+FPT,2024,hop_nhat,BS,429,Lợi ích cổ đông không kiểm soát,5.933.309.621.004,5933309621004.0,dong,FPT_2025_hop_nhat_bctc.pdf,11,0.824,False,
+FPT,2024,hop_nhat,IS,02,Các khoản giảm trừ doanh thu,113.857.783.268,113857783268.0,dong,FPT_2024_hop_nhat_bctc.pdf,13,0.867,False,
+FPT,2024,hop_nhat,IS,10,Doanh thu thuần về bán hàng và cung cấp dịch vụ,62.848.794.351.367,62848794351367.0,dong,FPT_2024_hop_nhat_bctc.pdf,13,0.867,False,
+FPT,2024,hop_nhat,IS,11,Giá vốn hàng bán,39.150.445.981.451,39150445981451.0,dong,FPT_2024_hop_nhat_bctc.pdf,13,0.867,False,
+FPT,2024,hop_nhat,IS,21,Doanh thu hoạt động tài chính,1.935.749.115.305,1935749115305.0,dong,FPT_2024_hop_nhat_bctc.pdf,13,0.867,False,
+FPT,2024,hop_nhat,IS,22,Chi phí tài chính,1.811.547.381.981,1811547381981.0,dong,FPT_2024_hop_nhat_bctc.pdf,13,0.867,False,
+FPT,2024,hop_nhat,IS,23,Trong đó: Chi phí lãi vay,551.639.361.786,551639361786.0,dong,FPT_2024_hop_nhat_bctc.pdf,13,0.867,False,
+FPT,2024,hop_nhat,IS,24,"Phần lãi hoặc lỗ trong công ty liên doanh, liên kết",392.531.256.272,392531256272.0,dong,FPT_2024_hop_nhat_bctc.pdf,13,0.867,False,
+FPT,2024,hop_nhat,IS,25,Chi phí bán hàng,6.115.961.971.783,6115961971783.0,dong,FPT_2024_hop_nhat_bctc.pdf,13,0.867,False,
+FPT,2024,hop_nhat,IS,26,Chi phí quản lý doanh nghiệp,7.074.038.614.774,7074038614774.0,dong,FPT_2024_hop_nhat_bctc.pdf,13,0.867,False,
+FPT,2024,hop_nhat,IS,31,Thu nhập khác,175.450.599.740,175450599740.0,dong,FPT_2024_hop_nhat_bctc.pdf,13,0.867,False,
+FPT,2024,hop_nhat,IS,32,Chi phí khác,130.864.954.876,130864954876.0,dong,FPT_2024_hop_nhat_bctc.pdf,13,0.867,False,
+FPT,2024,hop_nhat,IS,40,Lợi nhuận khác,44.585.644.864,44585644864.0,dong,FPT_2024_hop_nhat_bctc.pdf,13,0.867,False,
+FPT,2024,hop_nhat,IS,50,Tổng lợi nhuận kế toán trước thuế,11.069.666.417.819,11069666417819.0,dong,FPT_2024_hop_nhat_bctc.pdf,13,0.867,False,
+FPT,2024,hop_nhat,IS,51,Chi phí thuế TNDN hiện hành,1.922.927.614.658,1922927614658.0,dong,FPT_2024_hop_nhat_bctc.pdf,13,0.867,False,
+FPT,2024,hop_nhat,IS,52,Chi phí thuế TNDN hoãn lại,(280.683.727.283),-280683727283.0,dong,FPT_2024_hop_nhat_bctc.pdf,13,0.867,False,
+FPT,2024,hop_nhat,IS,60,Lợi nhuận sau thuế thu nhập doanh nghiệp,9.427.422.530.444,9427422530444.0,dong,FPT_2024_hop_nhat_bctc.pdf,13,0.867,False,
+FPT,2024,hop_nhat,IS,61,LNST phân bổ cho chủ sở hữu công ty mẹ,7.856.767.812.178,7856767812178.0,dong,FPT_2024_hop_nhat_bctc.pdf,13,0.8,False,"các nguồn lệch nhau [7856767812178.0, 7886767812178.0]; chọn giá trị thỏa cân đối kế toán"
+FPT,2024,hop_nhat,IS,62,LNST phân bổ cho cổ đông không kiểm soát,1.570.654.718.266,1570654718266.0,dong,FPT_2024_hop_nhat_bctc.pdf,13,0.867,False,
+FPT,2024,hop_nhat,IS,70,Lãi cơ bản trên cổ phiếu,4.944,4944.0,dong,FPT_2024_hop_nhat_bctc.pdf,13,0.6,False,"các nguồn lệch nhau [4292.0, 4944.0]; không phân định được bằng cân đối, giữ nguồn ưu tiên"
+FPT,2024,hop_nhat,IS,01,Doanh thu bán hàng và cung cấp dịch vụ,62.962.652.134.635,62962652134635.0,dong,FPT_2025_hop_nhat_bctc.pdf,12,0.853,False,
+FPT,2024,hop_nhat,IS,20,Lợi nhuận gộp về bán hàng và cung cấp dịch vụ,23.698.348.369.916,23698348369916.0,dong,FPT_2025_hop_nhat_bctc.pdf,12,0.853,False,
+FPT,2024,hop_nhat,IS,30,Lợi nhuận thuần từ hoạt động kinh doanh,11.025.080.772.955,11025080772955.0,dong,FPT_2025_hop_nhat_bctc.pdf,12,0.853,False,
+FPT,2024,hop_nhat,IS,71,Lãi suy giảm trên cổ phiếu,4.292,4292.0,dong,FPT_2025_hop_nhat_bctc.pdf,12,0.853,False,
+FPT,2024,hop_nhat,CF,01,Lợi nhuận trước thuế,11.069.666.417.819,11069666417819.0,dong,FPT_2024_hop_nhat_bctc.pdf,14,0.857,False,
+FPT,2024,hop_nhat,CF,02,Khấu hao TSCĐ và BĐS ĐT,2.535.298.475.665,2535298475665.0,dong,FPT_2024_hop_nhat_bctc.pdf,14,0.6,False,"các nguồn lệch nhau [2535298475665.0, 2535298475865.0]; không phân định được bằng cân đối, giữ nguồn ưu tiên"
+FPT,2024,hop_nhat,CF,03,Các khoản dự phòng,1.148.951.390.915,1148951390915.0,dong,FPT_2024_hop_nhat_bctc.pdf,14,0.857,False,
+FPT,2024,hop_nhat,CF,04,"Lãi, lỗ chênh lệch tỷ giá hối đoái",46.311.803.197,46311803197.0,dong,FPT_2024_hop_nhat_bctc.pdf,14,0.6,False,"các nguồn lệch nhau [46311803197.0, 48311803197.0]; không phân định được bằng cân đối, giữ nguồn ưu tiên"
+FPT,2024,hop_nhat,CF,05,"Lãi, lỗ từ hoạt động đầu tư",(1.725.022.480.893),-1725022480893.0,dong,FPT_2024_hop_nhat_bctc.pdf,14,0.857,False,
+FPT,2024,hop_nhat,CF,06,Chi phí lãi vay,551.639.361.786,551639361786.0,dong,FPT_2024_hop_nhat_bctc.pdf,14,0.6,False,"các nguồn lệch nhau [0.0, 551639361786.0]; không phân định được bằng cân đối, giữ nguồn ưu tiên"
+FPT,2024,hop_nhat,CF,08,Lợi nhuận từ HĐKD trước thay đổi vốn lưu động,13.626.844.968.489,13626844968489.0,dong,FPT_2024_hop_nhat_bctc.pdf,14,0.857,False,
+FPT,2024,hop_nhat,CF,09,"Tăng, giảm các khoản phải thu",(1.913.883.012.505),-1913883012505.0,dong,FPT_2024_hop_nhat_bctc.pdf,14,0.6,False,"các nguồn lệch nhau [-1913883012505.0, -1913663012505.0]; không phân định được bằng cân đối, giữ nguồn ưu tiên"
+FPT,2024,hop_nhat,CF,10,"Tăng, giảm hàng tồn kho",(265.267.561.842),-265267561842.0,dong,FPT_2024_hop_nhat_bctc.pdf,14,0.857,False,
+FPT,2024,hop_nhat,CF,11,"Tăng, giảm các khoản phải trả",2.875.571.263.689,2875571263689.0,dong,FPT_2024_hop_nhat_bctc.pdf,14,0.857,False,
+FPT,2024,hop_nhat,CF,12,"Tăng, giảm chi phí trả trước",65.247.409.505,65247409505.0,dong,FPT_2024_hop_nhat_bctc.pdf,14,0.6,False,"các nguồn lệch nhau [-393964502357.0, 65247409505.0]; không phân định được bằng cân đối, giữ nguồn ưu tiên"
+FPT,2024,hop_nhat,CF,14,Tiền lãi vay đã trả,(607.154.747.076),-607154747076.0,dong,FPT_2024_hop_nhat_bctc.pdf,14,0.857,False,
+FPT,2024,hop_nhat,CF,15,Thuế thu nhập doanh nghiệp đã nộp,(1.209.921.507.569),-1209921507569.0,dong,FPT_2024_hop_nhat_bctc.pdf,14,0.857,False,
+FPT,2024,hop_nhat,CF,17,Tiền chi khác cho hoạt động kinh doanh,(408.667.711.961),-408667711961.0,dong,FPT_2024_hop_nhat_bctc.pdf,14,0.857,False,
+FPT,2024,hop_nhat,CF,20,Lưu chuyển tiền thuần từ hoạt động kinh doanh,11.703.777.188.868,11703777188868.0,dong,FPT_2024_hop_nhat_bctc.pdf,14,0.857,False,Khớp Fuzzy tên (0.97) với mã 20
+FPT,2024,hop_nhat,CF,25,Tiền chi đầu tư góp vốn vào đơn vị khác,(1.106.193.484.800),-1106193484800.0,dong,FPT_2024_hop_nhat_bctc.pdf,14,0.857,False,
+FPT,2024,hop_nhat,CF,26,Tiền thu hồi đầu tư góp vốn vào đơn vị khác,48.102.486.048,48102486048.0,dong,FPT_2024_hop_nhat_bctc.pdf,14,0.857,False,
+FPT,2024,hop_nhat,CF,27,"Tiền thu lãi cho vay, cổ tức và lợi nhuận được chia",1.530.174.506.877,1530174506877.0,dong,FPT_2024_hop_nhat_bctc.pdf,14,0.857,False,Khớp Fuzzy tên (0.98) với mã 27
+FPT,2024,hop_nhat,CF,30,Lưu chuyển tiền thuần từ hoạt động đầu tư,(8.461.812.173.101),-8461812173101.0,dong,FPT_2024_hop_nhat_bctc.pdf,14,0.857,False,
+FPT,2024,hop_nhat,CF,31,"Tiền thu từ phát hành cổ phiếu, nhận vốn góp của chủ sở hữu",163.342.989.874,163342989874.0,dong,FPT_2024_hop_nhat_bctc.pdf,15,0.846,False,
+FPT,2024,hop_nhat,CF,33,Tiền thu từ đi vay,"30.946.282.706,.201",30946282706201.0,dong,FPT_2024_hop_nhat_bctc.pdf,15,0.6,False,"dấu phân cách lẫn lộn, coi tất cả là phân cách hàng nghìn"
+FPT,2024,hop_nhat,CF,34,Tiền trả nợ gốc vay,(30.013.226.682.923),-30013226682923.0,dong,FPT_2024_hop_nhat_bctc.pdf,15,0.6,False,"các nguồn lệch nhau [-30013226682923.0, 0.0]; không phân định được bằng cân đối, giữ nguồn ưu tiên"
+FPT,2024,hop_nhat,CF,35,Tiền trả nợ gốc thuê tài chính,(2.305.346.865),-2305346865.0,dong,FPT_2024_hop_nhat_bctc.pdf,15,0.846,False,
+FPT,2024,hop_nhat,CF,36,"Cổ tức, lợi nhuận đã trả cho chủ sở hữu",(3.291.859.792.121),-3291859792121.0,dong,FPT_2024_hop_nhat_bctc.pdf,15,0.846,False,
+FPT,2024,hop_nhat,CF,40,Lưu chuyển tiền thuần từ hoạt động tài chính,(2.197.766.125.834),-2197766125834.0,dong,FPT_2024_hop_nhat_bctc.pdf,15,0.846,False,
+FPT,2024,hop_nhat,CF,50,Lưu chuyển tiền thuần trong năm,1.044.198.889.933,1044198889933.0,dong,FPT_2024_hop_nhat_bctc.pdf,15,0.846,False,
+FPT,2024,hop_nhat,CF,60,Tiền và tương đương tiền đầu kỳ,8.279.156.683.221,8279156683221.0,dong,FPT_2024_hop_nhat_bctc.pdf,15,0.846,False,
+FPT,2024,hop_nhat,CF,61,Ảnh hưởng của thay đổi tỷ giá hối đoái quy đổi ngoại tệ,(7.915.134.270),-7915134270.0,dong,FPT_2024_hop_nhat_bctc.pdf,15,0.8,False,"các nguồn lệch nhau [-7915134270.0, 0.0]; chọn giá trị thỏa cân đối kế toán"
+FPT,2024,hop_nhat,CF,70,Tiền và tương đương tiền cuối năm,9.315.440.438.884,9315440438884.0,dong,FPT_2024_hop_nhat_bctc.pdf,15,0.846,False,
+FPT,2025,hop_nhat,BS,100,Tài sản ngắn hạn,58.137.438.254.908,58137438254908.0,dong,FPT_2025_hop_nhat_bctc.pdf,8,0.796,False,
+FPT,2025,hop_nhat,BS,110,Tiền và các khoản tương đương tiền,10.522.105.729.992,10522105729992.0,dong,FPT_2025_hop_nhat_bctc.pdf,8,0.796,False,
+FPT,2025,hop_nhat,BS,111,Tiền,8.084.751.080.186,8084751080186.0,dong,FPT_2025_hop_nhat_bctc.pdf,8,0.796,False,
+FPT,2025,hop_nhat,BS,112,Các khoản tương đương tiền,2.437.354.649.806,2437354649806.0,dong,FPT_2025_hop_nhat_bctc.pdf,8,0.796,False,
+FPT,2025,hop_nhat,BS,120,Đầu tư tài chính ngắn hạn,29.630.986.737.440,29630986737440.0,dong,FPT_2025_hop_nhat_bctc.pdf,8,0.796,False,
+FPT,2025,hop_nhat,BS,123,Đầu tư nắm giữ đến ngày đáo hạn,29.630.986.737.440,29630986737440.0,dong,FPT_2025_hop_nhat_bctc.pdf,8,0.796,False,
+FPT,2025,hop_nhat,BS,130,Các khoản phải thu ngắn hạn,14.402.017.450.105,14402017450105.0,dong,FPT_2025_hop_nhat_bctc.pdf,8,0.796,False,
+FPT,2025,hop_nhat,BS,131,Phải thu ngắn hạn của khách hàng,"12.734,600.596.550",12734600596550.0,dong,FPT_2025_hop_nhat_bctc.pdf,8,0.6,False,"dấu phân cách lẫn lộn, coi tất cả là phân cách hàng nghìn"
+FPT,2025,hop_nhat,BS,132,Trả trước cho người bán ngắn hạn,952.737.932.722,952737932722.0,dong,FPT_2025_hop_nhat_bctc.pdf,8,0.796,False,
+FPT,2025,hop_nhat,BS,134,Phải thu theo tiến độ kế hoạch hợp đồng xây dựng,200.405.269.967,200405269967.0,dong,FPT_2025_hop_nhat_bctc.pdf,8,0.796,False,
+FPT,2025,hop_nhat,BS,135,Phải thu về cho vay ngắn hạn,9.195.910.819,9195910819.0,dong,FPT_2025_hop_nhat_bctc.pdf,8,0.796,False,
+FPT,2025,hop_nhat,BS,136,Phải thu ngắn hạn khác,1.091.244.484.321,1091244484321.0,dong,FPT_2025_hop_nhat_bctc.pdf,8,0.796,False,Khớp Fuzzy tên (0.90) với mã 136
+FPT,2025,hop_nhat,BS,137,Dự phòng phải thu ngắn hạn khó đòi,(586.166.744.274),-586166744274.0,dong,FPT_2025_hop_nhat_bctc.pdf,8,0.796,False,
+FPT,2025,hop_nhat,BS,140,Hàng tồn kho,2.193.769.802.339,2193769802339.0,dong,FPT_2025_hop_nhat_bctc.pdf,8,0.796,False,
+FPT,2025,hop_nhat,BS,141,Hàng tồn kho,2.277.393.610.177,2277393610177.0,dong,FPT_2025_hop_nhat_bctc.pdf,8,0.796,False,
+FPT,2025,hop_nhat,BS,149,Dự phòng giảm giá hàng tồn kho,(83.623.807.838),-83623807838.0,dong,FPT_2025_hop_nhat_bctc.pdf,8,0.796,False,
+FPT,2025,hop_nhat,BS,150,Tài sản ngắn hạn khác,1.388.558.535.032,1388558535032.0,dong,FPT_2025_hop_nhat_bctc.pdf,8,0.796,False,
+FPT,2025,hop_nhat,BS,151,Chi phí trả trước ngắn hạn,641.974.035.769,641974035769.0,dong,FPT_2025_hop_nhat_bctc.pdf,8,0.796,False,
+FPT,2025,hop_nhat,BS,152,Thuế GTGT được khấu trừ,609.517.465.104,609517465104.0,dong,FPT_2025_hop_nhat_bctc.pdf,8,0.796,False,
+FPT,2025,hop_nhat,BS,153,Thuế và các khoản khác phải thu Nhà nước,137.067.034.159,137067034159.0,dong,FPT_2025_hop_nhat_bctc.pdf,8,0.796,False,
+FPT,2025,hop_nhat,BS,200,Tài sản dài hạn,30.004.553.379.717,30004553379717.0,dong,FPT_2025_hop_nhat_bctc.pdf,9,0.843,False,
+FPT,2025,hop_nhat,BS,210,Các khoản phải thu dài hạn,564.342.065.270,564342065270.0,dong,FPT_2025_hop_nhat_bctc.pdf,9,0.843,False,
+FPT,2025,hop_nhat,BS,215,Phải thu dài hạn khác,5.278.733.014,5278733014.0,dong,FPT_2025_hop_nhat_bctc.pdf,9,0.843,False,
+FPT,2025,hop_nhat,BS,216,Dự phòng phải thu dài hạn khó đòi,611.435.814.893,611435814893.0,dong,FPT_2025_hop_nhat_bctc.pdf,9,0.843,False,
+FPT,2025,hop_nhat,BS,216,Dự phòng phải thu dài hạn khó đòi #2,(52.372.482.637),-52372482637.0,dong,FPT_2025_hop_nhat_bctc.pdf,9,0.843,False,Khớp Fuzzy tên (0.97) với mã 216
+FPT,2025,hop_nhat,BS,220,Tài sản cố định,"17.288.541,.848.861",17288541848861.0,dong,FPT_2025_hop_nhat_bctc.pdf,9,0.6,False,"dấu phân cách lẫn lộn, coi tất cả là phân cách hàng nghìn"
+FPT,2025,hop_nhat,BS,221,Tài sản cố định hữu hình,15.359.168.484.059,15359168484059.0,dong,FPT_2025_hop_nhat_bctc.pdf,9,0.843,False,
+FPT,2025,hop_nhat,BS,222,Nguyên giá TSCĐ hữu hình,29.122.042.372.002,29122042372002.0,dong,FPT_2025_hop_nhat_bctc.pdf,9,0.843,False,
+FPT,2025,hop_nhat,BS,223,Hao mòn lũy kế TSCĐ hữu hình,(13.762.873.887.943),-13762873887943.0,dong,FPT_2025_hop_nhat_bctc.pdf,9,0.843,False,
+FPT,2025,hop_nhat,BS,224,Tài sản cố định thuê tài chính,1.277.212.606,1277212606.0,dong,FPT_2025_hop_nhat_bctc.pdf,9,0.843,False,
+FPT,2025,hop_nhat,BS,225,Nguyên giá TSCĐ thuê tài chính,"5.871.006,196",5871006196.0,dong,FPT_2025_hop_nhat_bctc.pdf,9,0.6,False,"dấu phân cách lẫn lộn, coi tất cả là phân cách hàng nghìn"
+FPT,2025,hop_nhat,BS,226,Hao mòn lũy kế TSCĐ thuê tài chính,(4.593.793.590),-4593793590.0,dong,FPT_2025_hop_nhat_bctc.pdf,9,0.843,False,
+FPT,2025,hop_nhat,BS,227,Tài sản cố định vô hình,1.928.096.152.196,1928096152196.0,dong,FPT_2025_hop_nhat_bctc.pdf,9,0.843,False,
+FPT,2025,hop_nhat,BS,228,Nguyên giá TSCĐ vô hình,"3.868,883.110.367",3868883110367.0,dong,FPT_2025_hop_nhat_bctc.pdf,9,0.6,False,"dấu phân cách lẫn lộn, coi tất cả là phân cách hàng nghìn"
+FPT,2025,hop_nhat,BS,229,Hao mòn lũy kế TSCĐ vô hình,(1.940.786.958.171),-1940786958171.0,dong,FPT_2025_hop_nhat_bctc.pdf,9,0.843,False,
+FPT,2025,hop_nhat,BS,240,Tài sản dở dang dài hạn,1.605.078.004.898,1605078004898.0,dong,FPT_2025_hop_nhat_bctc.pdf,9,0.843,False,
+FPT,2025,hop_nhat,BS,242,Chi phí xây dựng cơ bản dở dang,1.805.078.004.898,1805078004898.0,dong,FPT_2025_hop_nhat_bctc.pdf,9,0.843,False,
+FPT,2025,hop_nhat,BS,250,Đầu tư tài chính dài hạn,4.737.863.994.182,4737863994182.0,dong,FPT_2025_hop_nhat_bctc.pdf,9,0.843,False,
+FPT,2025,hop_nhat,BS,252,"Đầu tư vào công ty liên kết, liên doanh",3.581.128.517.425,3581128517425.0,dong,FPT_2025_hop_nhat_bctc.pdf,9,0.843,False,
+FPT,2025,hop_nhat,BS,253,Đầu tư góp vốn vào đơn vị khác,3.823.762.975.906,3823762975906.0,dong,FPT_2025_hop_nhat_bctc.pdf,9,0.843,False,
+FPT,2025,hop_nhat,BS,254,Đầu tư nắm giữ đến ngày đáo hạn dài hạn,(2.6667.027.499.149),-26667027499149.0,dong,FPT_2025_hop_nhat_bctc.pdf,9,0.843,False,
+FPT,2025,hop_nhat,BS,255,Dự phòng tổn thất đầu tư tài chính dài hạn,-,0.0,dong,FPT_2025_hop_nhat_bctc.pdf,9,0.843,False,dấu gạch được hiểu là 0
+FPT,2025,hop_nhat,BS,260,Tài sản dài hạn khác,5.808.727.466.506,5808727466506.0,dong,FPT_2025_hop_nhat_bctc.pdf,9,0.843,False,
+FPT,2025,hop_nhat,BS,262,Tài sản thuế thu nhập hoãn lại,592.766.817.279,592766817279.0,dong,FPT_2025_hop_nhat_bctc.pdf,9,0.843,False,
+FPT,2025,hop_nhat,BS,269,Lợi thế thương mại,1.015.730.266.161,1015730266161.0,dong,FPT_2025_hop_nhat_bctc.pdf,9,0.843,False,
+FPT,2025,hop_nhat,BS,270,Tổng cộng tài sản,?8.141.991.634.625,,dong,FPT_2025_hop_nhat_bctc.pdf,9,0.0,True,không phải số: '?8.141.991.634.625'
+FPT,2025,hop_nhat,BS,300,Nợ phải trả,44.393.950.887.086,44393950887086.0,dong,FPT_2025_hop_nhat_bctc.pdf,10,0.834,False,
+FPT,2025,hop_nhat,BS,310,Nợ ngắn hạn,41.524.928.721.230,41524928721230.0,dong,FPT_2025_hop_nhat_bctc.pdf,10,0.834,False,
+FPT,2025,hop_nhat,BS,311,Phải trả người bán ngắn hạn,3.837.081.314.767,3837081314767.0,dong,FPT_2025_hop_nhat_bctc.pdf,10,0.834,False,
+FPT,2025,hop_nhat,BS,312,Người mua trả tiền trước ngắn hạn,734.726.007.595,734726007595.0,dong,FPT_2025_hop_nhat_bctc.pdf,10,0.834,False,
+FPT,2025,hop_nhat,BS,313,Thuế và các khoản phải nộp Nhà nước,2.199.487.107.880,2199487107880.0,dong,FPT_2025_hop_nhat_bctc.pdf,10,0.834,False,
+FPT,2025,hop_nhat,BS,314,Phải trả người lao động,5.724.811.1726.353,57248111726353.0,dong,FPT_2025_hop_nhat_bctc.pdf,10,0.834,False,
+FPT,2025,hop_nhat,BS,315,Chi phí phải trả ngắn hạn,1.765.446.702.057,1765446702057.0,dong,FPT_2025_hop_nhat_bctc.pdf,10,0.834,False,
+FPT,2025,hop_nhat,BS,317,Phải trả theo tiến độ kế hoạch hợp đồng xây dựng,109.236,109236.0,dong,FPT_2025_hop_nhat_bctc.pdf,10,0.834,False,
+FPT,2025,hop_nhat,BS,318,Phải trả nội bộ ngắn hạn,4.233.698.718.701,4233698718701.0,dong,FPT_2025_hop_nhat_bctc.pdf,10,0.834,False,
+FPT,2025,hop_nhat,BS,319,Doanh thu chưa thực hiện ngắn hạn,1.014.754.880.832,1014754880832.0,dong,FPT_2025_hop_nhat_bctc.pdf,10,0.834,False,
+FPT,2025,hop_nhat,BS,320,Vay và nợ thuê tài chính ngắn hạn,19.169.697.497.955,19169697497955.0,dong,FPT_2025_hop_nhat_bctc.pdf,10,0.834,False,
+FPT,2025,hop_nhat,BS,321,Phải trả ngắn hạn khác,599.498.384.069,599498384069.0,dong,FPT_2025_hop_nhat_bctc.pdf,10,0.834,False,
+FPT,2025,hop_nhat,BS,322,Dự phòng phải trả ngắn hạn,2.160.076.871.985,2160076871985.0,dong,FPT_2025_hop_nhat_bctc.pdf,10,0.834,False,
+FPT,2025,hop_nhat,BS,330,Nợ dài hạn,2.869.022.165.856,2869022165856.0,dong,FPT_2025_hop_nhat_bctc.pdf,10,0.834,False,
+FPT,2025,hop_nhat,BS,336,Doanh thu chưa thực hiện dài hạn,152.241.175.129,152241175129.0,dong,FPT_2025_hop_nhat_bctc.pdf,10,0.834,False,
+FPT,2025,hop_nhat,BS,337,Phải trả dài hạn khác,149.213.186.822,149213186822.0,dong,FPT_2025_hop_nhat_bctc.pdf,10,0.834,False,
+FPT,2025,hop_nhat,BS,338,Vay và nợ thuê tài chính dài hạn,1.903.789.988.184,1903789988184.0,dong,FPT_2025_hop_nhat_bctc.pdf,10,0.834,False,
+FPT,2025,hop_nhat,BS,341,Trái phiếu phát hành dài hạn,"257.727.308,967",257727308967.0,dong,FPT_2025_hop_nhat_bctc.pdf,10,0.6,False,"dấu phân cách lẫn lộn, coi tất cả là phân cách hàng nghìn"
+FPT,2025,hop_nhat,BS,342,Dự phòng phải trả dài hạn,405.858.410.471,405858410471.0,dong,FPT_2025_hop_nhat_bctc.pdf,10,0.834,False,
+FPT,2025,hop_nhat,BS,343,Thuế thu nhập hoãn lại phải trả,132.086.283,132086283.0,dong,FPT_2025_hop_nhat_bctc.pdf,10,0.834,False,
+FPT,2025,hop_nhat,BS,400,Vốn chủ sở hữu,43.748.040.747.539,43748040747539.0,dong,FPT_2025_hop_nhat_bctc.pdf,11,0.824,False,
+FPT,2025,hop_nhat,BS,410,Vốn chủ sở hữu,43.745.290.747.539,43745290747539.0,dong,FPT_2025_hop_nhat_bctc.pdf,11,0.824,False,
+FPT,2025,hop_nhat,BS,411,Vốn góp của chủ sở hữu,17.035.071.210.000,17035071210000.0,dong,FPT_2025_hop_nhat_bctc.pdf,11,0.824,False,
+FPT,2025,hop_nhat,BS,411a,Cổ phiếu phổ thông có quyền biểu quyết,17.035.071.210.000,17035071210000.0,dong,FPT_2025_hop_nhat_bctc.pdf,11,0.824,False,
+FPT,2025,hop_nhat,BS,412,Thặng dư vốn cổ phần,49.713.213.411,49713213411.0,dong,FPT_2025_hop_nhat_bctc.pdf,11,0.824,False,
+FPT,2025,hop_nhat,BS,414,Cổ phiếu quỹ,"3,499.547.369.952",3499547369952.0,dong,FPT_2025_hop_nhat_bctc.pdf,11,0.6,False,"dấu phân cách lẫn lộn, coi tất cả là phân cách hàng nghìn; tên gốc khác từ điển (độ giống 0.29)"
+FPT,2025,hop_nhat,BS,417,Quỹ khác thuộc vốn chủ sở hữu,(70.185.856.586),-70185856586.0,dong,FPT_2025_hop_nhat_bctc.pdf,11,0.824,False,
+FPT,2025,hop_nhat,BS,418,Lợi nhuận sau thuế chưa phân phối,"1,575.367.587.172",1575367587172.0,dong,FPT_2025_hop_nhat_bctc.pdf,11,0.6,False,"dấu phân cách lẫn lộn, coi tất cả là phân cách hàng nghìn"
+FPT,2025,hop_nhat,BS,417,Quỹ khác thuộc vốn chủ sở hữu #2,263.628.887,263628887.0,dong,FPT_2025_hop_nhat_bctc.pdf,11,0.824,False,Khớp Fuzzy tên (0.93) với mã 417
+FPT,2025,hop_nhat,BS,421,Lợi nhuận sau thuế chưa phân phối,14.302.416.791.936,14302416791936.0,dong,FPT_2025_hop_nhat_bctc.pdf,11,0.824,False,
+FPT,2025,hop_nhat,BS,421b,LNST chưa phân phối kỳ này,6935.634.576.758,6935634576758.0,dong,FPT_2025_hop_nhat_bctc.pdf,11,0.824,False,
+FPT,2025,hop_nhat,BS,429,Lợi ích cổ đông không kiểm soát,7.265.096.802.767,7265096802767.0,dong,FPT_2025_hop_nhat_bctc.pdf,11,0.824,False,
+FPT,2025,hop_nhat,BS,430,Nguồn kinh phí và quỹ khác,2.750.000.000,2750000000.0,dong,FPT_2025_hop_nhat_bctc.pdf,11,0.824,False,
+FPT,2025,hop_nhat,BS,431,Nguồn kinh phí,2.750.000.000,2750000000.0,dong,FPT_2025_hop_nhat_bctc.pdf,11,0.824,False,
+FPT,2025,hop_nhat,BS,440,Tổng cộng nguồn vốn,88.141.991.634.625,88141991634625.0,dong,FPT_2025_hop_nhat_bctc.pdf,11,0.824,False,
+FPT,2025,hop_nhat,IS,01,Doanh thu bán hàng và cung cấp dịch vụ,70.207.688.944.553,70207688944553.0,dong,FPT_2025_hop_nhat_bctc.pdf,12,0.853,False,
+FPT,2025,hop_nhat,IS,02,Các khoản giảm trừ doanh thu,94.863.843.843,94863843843.0,dong,FPT_2025_hop_nhat_bctc.pdf,12,0.853,False,
+FPT,2025,hop_nhat,IS,10,Doanh thu thuần về bán hàng và cung cấp dịch vụ,70.112.825.100.710,70112825100710.0,dong,FPT_2025_hop_nhat_bctc.pdf,12,0.853,False,
+FPT,2025,hop_nhat,IS,11,Giá vốn hàng bán,44.224.295.588.297,44224295588297.0,dong,FPT_2025_hop_nhat_bctc.pdf,12,0.853,False,
+FPT,2025,hop_nhat,IS,20,Lợi nhuận gộp về bán hàng và cung cấp dịch vụ,25.888.529.512.413,25888529512413.0,dong,FPT_2025_hop_nhat_bctc.pdf,12,0.853,False,
+FPT,2025,hop_nhat,IS,21,Doanh thu hoạt động tài chính,2.977.156.356.773,2977156356773.0,dong,FPT_2025_hop_nhat_bctc.pdf,12,0.853,False,
+FPT,2025,hop_nhat,IS,22,Chi phí tài chính,1.672.048.701.466,1672048701466.0,dong,FPT_2025_hop_nhat_bctc.pdf,12,0.853,False,
+FPT,2025,hop_nhat,IS,23,Trong đó: Chi phí lãi vay,809.759.601.156,809759601156.0,dong,FPT_2025_hop_nhat_bctc.pdf,12,0.853,False,
+FPT,2025,hop_nhat,IS,24,"Phần lãi hoặc lỗ trong công ty liên doanh, liên kết",658.024.835.314,658024835314.0,dong,FPT_2025_hop_nhat_bctc.pdf,12,0.853,False,
+FPT,2025,hop_nhat,IS,25,Chi phí bán hàng,7.562.660.640.454,7562660640454.0,dong,FPT_2025_hop_nhat_bctc.pdf,12,0.853,False,
+FPT,2025,hop_nhat,IS,26,Chi phí quản lý doanh nghiệp,"7.337.325,397.804",7337325397804.0,dong,FPT_2025_hop_nhat_bctc.pdf,12,0.6,False,"dấu phân cách lẫn lộn, coi tất cả là phân cách hàng nghìn"
+FPT,2025,hop_nhat,IS,30,Lợi nhuận thuần từ hoạt động kinh doanh,12.951.675.964.776,12951675964776.0,dong,FPT_2025_hop_nhat_bctc.pdf,12,0.853,False,
+FPT,2025,hop_nhat,IS,31,Thu nhập khác,142.892.570.480,142892570480.0,dong,FPT_2025_hop_nhat_bctc.pdf,12,0.853,False,
+FPT,2025,hop_nhat,IS,32,Chi phí khác,50.935.701.459,50935701459.0,dong,FPT_2025_hop_nhat_bctc.pdf,12,0.853,False,
+FPT,2025,hop_nhat,IS,40,Lợi nhuận khác,91.956.869.021,91956869021.0,dong,FPT_2025_hop_nhat_bctc.pdf,12,0.853,False,
+FPT,2025,hop_nhat,IS,50,Tổng lợi nhuận kế toán trước thuế,13.043.632.833.797,13043632833797.0,dong,FPT_2025_hop_nhat_bctc.pdf,12,0.853,False,
+FPT,2025,hop_nhat,IS,51,Chi phí thuế TNDN hiện hành,1.916.998.192.442,1916998192442.0,dong,FPT_2025_hop_nhat_bctc.pdf,12,0.853,False,
+FPT,2025,hop_nhat,IS,52,Chi phí thuế TNDN hoãn lại,(105.704.809.379),-105704809379.0,dong,FPT_2025_hop_nhat_bctc.pdf,12,0.853,False,
+FPT,2025,hop_nhat,IS,61,LNST phân bổ cho chủ sở hữu công ty mẹ,9.376.127.629.501,9376127629501.0,dong,FPT_2025_hop_nhat_bctc.pdf,12,0.853,False,
+FPT,2025,hop_nhat,IS,62,LNST phân bổ cho cổ đông không kiểm soát,1.856.211.821.233,1856211821233.0,dong,FPT_2025_hop_nhat_bctc.pdf,12,0.853,False,
+FPT,2025,hop_nhat,IS,70,Lãi cơ bản trên cổ phiếu,5.216,5216.0,dong,FPT_2025_hop_nhat_bctc.pdf,12,0.853,False,
+FPT,2025,hop_nhat,IS,71,Lãi suy giảm trên cổ phiếu,5.216,5216.0,dong,FPT_2025_hop_nhat_bctc.pdf,12,0.853,False,
+FPT,2025,hop_nhat,CF,01,Lợi nhuận trước thuế,13.043.632.833.797,13043632833797.0,dong,FPT_2025_hop_nhat_bctc.pdf,13,0.848,False,
+FPT,2025,hop_nhat,CF,02,Khấu hao TSCĐ và BĐS ĐT,2.914.178.360.732,2914178360732.0,dong,FPT_2025_hop_nhat_bctc.pdf,13,0.848,False,
+FPT,2025,hop_nhat,CF,03,Các khoản dự phòng,651.406.282.654,651406282654.0,dong,FPT_2025_hop_nhat_bctc.pdf,13,0.848,False,
+FPT,2025,hop_nhat,CF,04,"Lãi, lỗ chênh lệch tỷ giá hối đoái",(27.776.460.391),-27776460391.0,dong,FPT_2025_hop_nhat_bctc.pdf,13,0.848,False,
+FPT,2025,hop_nhat,CF,05,"Lãi, lỗ từ hoạt động đầu tư",(2.575.840.046.010),-2575840046010.0,dong,FPT_2025_hop_nhat_bctc.pdf,13,0.848,False,
+FPT,2025,hop_nhat,CF,06,Chi phí lãi vay,551.639.361.786,551639361786.0,dong,FPT_2025_hop_nhat_bctc.pdf,13,0.848,False,
+FPT,2025,hop_nhat,CF,08,Lợi nhuận từ HĐKD trước thay đổi vốn lưu động,14.815.360.571.938,14815360571938.0,dong,FPT_2025_hop_nhat_bctc.pdf,13,0.848,False,
+FPT,2025,hop_nhat,CF,09,"Tăng, giảm các khoản phải thu",(2.874.821.969.471),-2874821969471.0,dong,FPT_2025_hop_nhat_bctc.pdf,13,0.848,False,
+FPT,2025,hop_nhat,CF,10,"Tăng, giảm hàng tồn kho",(335.071.616.492),-335071616492.0,dong,FPT_2025_hop_nhat_bctc.pdf,13,0.848,False,
+FPT,2025,hop_nhat,CF,11,"Tăng, giảm các khoản phải trả",2.556.427.255.416,2556427255416.0,dong,FPT_2025_hop_nhat_bctc.pdf,13,0.848,False,
+FPT,2025,hop_nhat,CF,12,"Tăng, giảm chi phí trả trước",(595.604.484.389),-595604484389.0,dong,FPT_2025_hop_nhat_bctc.pdf,13,0.848,False,
+FPT,2025,hop_nhat,CF,14,Tiền lãi vay đã trả,(812.474.254.533),-812474254533.0,dong,FPT_2025_hop_nhat_bctc.pdf,13,0.848,False,
+FPT,2025,hop_nhat,CF,15,Thuế thu nhập doanh nghiệp đã nộp,(2.238.070.257.305),-2238070257305.0,dong,FPT_2025_hop_nhat_bctc.pdf,13,0.848,False,
+FPT,2025,hop_nhat,CF,17,Tiền chi khác cho hoạt động kinh doanh,(379.701.329.253),-379701329253.0,dong,FPT_2025_hop_nhat_bctc.pdf,13,0.848,False,Khớp Fuzzy tên (0.95) với mã 17
+FPT,2025,hop_nhat,CF,20,Lưu chuyển tiền thuần từ hoạt động kinh doanh,10.136.043.915.911,10136043915911.0,dong,FPT_2025_hop_nhat_bctc.pdf,13,0.848,False,
+FPT,2025,hop_nhat,CF,25,Tiền chi đầu tư góp vốn vào đơn vị khác,(710.700.052.777),-710700052777.0,dong,FPT_2025_hop_nhat_bctc.pdf,13,0.848,False,
+FPT,2025,hop_nhat,CF,26,Tiền thu hồi đầu tư góp vốn vào đơn vị khác,23.532.256.656,23532256656.0,dong,FPT_2025_hop_nhat_bctc.pdf,13,0.848,False,
+FPT,2025,hop_nhat,CF,27,"Tiền thu lãi cho vay, cổ tức và lợi nhuận được chia",2.000.759.192.153,2000759192153.0,dong,FPT_2025_hop_nhat_bctc.pdf,13,0.848,False,
+FPT,2025,hop_nhat,CF,30,Lưu chuyển tiền thuần từ hoạt động đầu tư,(11.624.743.591.629),-11624743591629.0,dong,FPT_2025_hop_nhat_bctc.pdf,13,0.848,False,
+FPT,2025,hop_nhat,CF,31,"Tiền thu từ phát hành cổ phiếu, nhận vốn góp của chủ sở hữu",1.196.235.184.778,1196235184778.0,dong,FPT_2025_hop_nhat_bctc.pdf,14,0.82,False,
+FPT,2025,hop_nhat,CF,33,Tiền thu từ đi vay,43.070.812.885.074,43070812885074.0,dong,FPT_2025_hop_nhat_bctc.pdf,14,0.82,False,
+FPT,2025,hop_nhat,CF,34,Tiền trả nợ gốc vay,(30.013.226.682.923),-30013226682923.0,dong,FPT_2025_hop_nhat_bctc.pdf,14,0.82,False,
+FPT,2025,hop_nhat,CF,35,Tiền trả nợ gốc thuê tài chính,(986.795.056),-986795056.0,dong,FPT_2025_hop_nhat_bctc.pdf,14,0.82,False,
+FPT,2025,hop_nhat,CF,36,"Cổ tức, lợi nhuận đã trả cho chủ sở hữu","(4.573.753,577,.663)",-4573753577663.0,dong,FPT_2025_hop_nhat_bctc.pdf,14,0.6,False,"dấu phân cách lẫn lộn, coi tất cả là phân cách hàng nghìn"
+FPT,2025,hop_nhat,CF,40,Lưu chuyển tiền thuần từ hoạt động tài chính,2.801.322.869.532,2801322869532.0,dong,FPT_2025_hop_nhat_bctc.pdf,14,0.82,False,
+FPT,2025,hop_nhat,CF,50,Lưu chuyển tiền thuần trong năm,1.312.623.193.814,1312623193814.0,dong,FPT_2025_hop_nhat_bctc.pdf,14,0.82,False,
+FPT,2025,hop_nhat,CF,60,Tiền và tương đương tiền đầu kỳ,9.315.440.438.884,9315440438884.0,dong,FPT_2025_hop_nhat_bctc.pdf,14,0.82,False,
+FPT,2025,hop_nhat,CF,61,Ảnh hưởng của thay đổi tỷ giá hối đoái quy đổi ngoại tệ,(7.915.134.270),-7915134270.0,dong,FPT_2025_hop_nhat_bctc.pdf,14,0.82,False,
+FPT,2025,hop_nhat,CF,70,Tiền và tương đương tiền cuối năm,10.522.105.729.992,10522105729992.0,dong,FPT_2025_hop_nhat_bctc.pdf,14,0.82,False,
+VNM,2023,hop_nhat,BS,100,Tài sản ngắn hạn,35.935.879.621.477,35935879621477.0,dong,VNM_2023_hop_nhat_bctc.pdf,7,0.84,False,
+VNM,2023,hop_nhat,BS,110,Tiền và các khoản tương đương tiền,2.912.027.359.925,2912027359925.0,dong,VNM_2023_hop_nhat_bctc.pdf,7,0.84,False,Khớp Fuzzy tên (0.88) với mã 110
+VNM,2023,hop_nhat,BS,111,Tiền,1.025.487.470.250,1025487470250.0,dong,VNM_2023_hop_nhat_bctc.pdf,7,0.84,False,
+VNM,2023,hop_nhat,BS,112,Các khoản tương đương tiền,1.886.539.889.675,1886539889675.0,dong,VNM_2023_hop_nhat_bctc.pdf,7,0.84,False,
+VNM,2023,hop_nhat,BS,120,Đầu tư tài chính ngắn hạn,20.137.243.800.460,20137243800460.0,dong,VNM_2023_hop_nhat_bctc.pdf,7,0.84,False,
+VNM,2023,hop_nhat,BS,121,Chứng khoán kinh doanh,1.193.065.962,1193065962.0,dong,VNM_2023_hop_nhat_bctc.pdf,7,0.84,False,
+VNM,2023,hop_nhat,BS,130,Các khoản phải thu ngắn hạn,6.529.705.184.034,6529705184034.0,dong,VNM_2023_hop_nhat_bctc.pdf,7,0.84,False,
+VNM,2023,hop_nhat,BS,131,Phải thu ngắn hạn của khách hàng,4.808.183.557.645,4808183557645.0,dong,VNM_2024_hop_nhat_bctc.pdf,7,0.8,False,"các nguồn lệch nhau [0.0, 4808183557645.0]; chọn giá trị thỏa cân đối kế toán"
+VNM,2023,hop_nhat,BS,132,Trả trước cho người bán ngắn hạn,655.619.313.409,655619313409.0,dong,VNM_2023_hop_nhat_bctc.pdf,7,0.84,False,
+VNM,2023,hop_nhat,BS,136,Phải thu ngắn hạn khác,1.080.803.411.003,1080803411003.0,dong,VNM_2023_hop_nhat_bctc.pdf,7,0.84,False,
+VNM,2023,hop_nhat,BS,137,Dự phòng phải thu ngắn hạn khó đòi,(14.901.098.023),-14901098023.0,dong,VNM_2023_hop_nhat_bctc.pdf,7,0.84,False,
+VNM,2023,hop_nhat,BS,140,Hàng tồn kho,6.128.081.805.088,6128081805088.0,dong,VNM_2023_hop_nhat_bctc.pdf,7,0.84,False,
+VNM,2023,hop_nhat,BS,141,Hàng tồn kho,6.165.935.204.543,6165935204543.0,dong,VNM_2024_hop_nhat_bctc.pdf,7,0.847,False,
+VNM,2023,hop_nhat,BS,149,Dự phòng giảm giá hàng tồn kho,(37.853.489.455),-37853489455.0,dong,VNM_2023_hop_nhat_bctc.pdf,7,0.84,False,
+VNM,2023,hop_nhat,BS,151,Chi phí trả trước ngắn hạn,82.860.441.483,82860441483.0,dong,VNM_2024_hop_nhat_bctc.pdf,7,0.8,False,"các nguồn lệch nhau [82860441483.0, 827860441483.0]; chọn giá trị thỏa cân đối kế toán"
+VNM,2023,hop_nhat,BS,153,Thuế và các khoản khác phải thu Nhà nước,46.532.076.031,46532076031.0,dong,VNM_2023_hop_nhat_bctc.pdf,7,0.84,False,
+VNM,2023,hop_nhat,BS,200,Tài sản dài hạn,16.737.491.482.983,16737491482983.0,dong,VNM_2023_hop_nhat_bctc.pdf,8,0.8,False,"các nguồn lệch nhau [16737491482083.0, 16737491482983.0]; chọn giá trị thỏa cân đối kế toán"
+VNM,2023,hop_nhat,BS,210,Các khoản phải thu dài hạn,16.131.990.975,16131990975.0,dong,VNM_2023_hop_nhat_bctc.pdf,8,0.855,False,
+VNM,2023,hop_nhat,BS,216,Dự phòng phải thu dài hạn khó đòi,16.131.990.975,16131990975.0,dong,VNM_2023_hop_nhat_bctc.pdf,8,0.8,False,"các nguồn lệch nhau [16131990975.0, 161319900975.0]; chọn giá trị thỏa cân đối kế toán"
+VNM,2023,hop_nhat,BS,220,Tài sản cố định,"12.689,652.377.511",12689652377511.0,dong,VNM_2023_hop_nhat_bctc.pdf,8,0.6,False,"dấu phân cách lẫn lộn, coi tất cả là phân cách hàng nghìn"
+VNM,2023,hop_nhat,BS,221,Tài sản cố định hữu hình,"11.688.520,305,045",11688520305045.0,dong,VNM_2023_hop_nhat_bctc.pdf,8,0.6,False,"dấu phân cách lẫn lộn, coi tất cả là phân cách hàng nghìn"
+VNM,2023,hop_nhat,BS,227,Tài sản cố định vô hình,1.001.132.072.466,1001132072466.0,dong,VNM_2023_hop_nhat_bctc.pdf,8,0.855,False,
+VNM,2023,hop_nhat,BS,229,Hao mòn lũy kế TSCĐ vô hình,(365.273.830.993),-365273830993.0,dong,VNM_2023_hop_nhat_bctc.pdf,8,0.855,False,
+VNM,2023,hop_nhat,BS,230,Bất động sản đầu tư,"55,594,154,394",55594154394.0,dong,VNM_2023_hop_nhat_bctc.pdf,8,0.6,False,"dấu ',' dùng làm phân cách hàng nghìn (chuẩn VN là '.')"
+VNM,2023,hop_nhat,BS,240,Tài sản dở dang dài hạn,936.923.649.898,936923649898.0,dong,VNM_2023_hop_nhat_bctc.pdf,8,0.855,False,
+VNM,2023,hop_nhat,BS,241,"Chi phí sản xuất, kinh doanh dở dang dài hạn",381.979.710.802,381979710802.0,dong,VNM_2023_hop_nhat_bctc.pdf,8,0.8,False,tên gốc khác từ điển (độ giống 0.28)
+VNM,2023,hop_nhat,BS,242,Chi phí xây dựng cơ bản dở dang,554.943.939.096,554943939096.0,dong,VNM_2023_hop_nhat_bctc.pdf,8,0.855,False,
+VNM,2023,hop_nhat,BS,250,Đầu tư tài chính dài hạn,831.227.597.345,831227597345.0,dong,VNM_2023_hop_nhat_bctc.pdf,8,0.855,False,
+VNM,2023,hop_nhat,BS,252,"Đầu tư vào công ty liên kết, liên doanh",602.591.028.932,602591028932.0,dong,VNM_2023_hop_nhat_bctc.pdf,8,0.855,False,
+VNM,2023,hop_nhat,BS,253,Đầu tư góp vốn vào đơn vị khác,101.975.059.081,101975059081.0,dong,VNM_2023_hop_nhat_bctc.pdf,8,0.855,False,
+VNM,2023,hop_nhat,BS,254,Đầu tư nắm giữ đến ngày đáo hạn dài hạn,(23.582.690.668),-23582690668.0,dong,VNM_2023_hop_nhat_bctc.pdf,8,0.8,False,tên gốc khác từ điển (độ giống 0.30)
+VNM,2023,hop_nhat,BS,255,Dự phòng tổn thất đầu tư tài chính dài hạn,150.244.200.000,150244200000.0,dong,VNM_2023_hop_nhat_bctc.pdf,8,0.855,False,
+VNM,2023,hop_nhat,BS,260,Tài sản dài hạn khác,2.207.961.712.860,2207961712860.0,dong,VNM_2023_hop_nhat_bctc.pdf,8,0.855,False,
+VNM,2023,hop_nhat,BS,261,Chi phí trả trước dài hạn,871.585.543.337,871585543337.0,dong,VNM_2023_hop_nhat_bctc.pdf,8,0.855,False,
+VNM,2023,hop_nhat,BS,262,Tài sản thuế thu nhập hoãn lại,14.448.509.586,14448509586.0,dong,VNM_2023_hop_nhat_bctc.pdf,8,0.855,False,
+VNM,2023,hop_nhat,BS,269,Lợi thế thương mại,1.321.927.659.937,1321927659937.0,dong,VNM_2023_hop_nhat_bctc.pdf,8,0.6,False,"các nguồn lệch nhau [1321927659037.0, 1321927659937.0]; không phân định được bằng cân đối, giữ nguồn ưu tiên"
+VNM,2023,hop_nhat,BS,270,Tổng cộng tài sản,52.673.371.104.460,52673371104460.0,dong,VNM_2024_hop_nhat_bctc.pdf,8,0.836,False,
+VNM,2023,hop_nhat,BS,300,Nợ phải trả,17.647.627.338.990,17647627338990.0,dong,VNM_2023_hop_nhat_bctc.pdf,9,0.812,False,
+VNM,2023,hop_nhat,BS,310,Nợ ngắn hạn,17.138.689.974.862,17138689974862.0,dong,VNM_2023_hop_nhat_bctc.pdf,9,0.812,False,
+VNM,2023,hop_nhat,BS,312,Người mua trả tiền trước ngắn hạn,164.712.782.108,164712782108.0,dong,VNM_2023_hop_nhat_bctc.pdf,9,0.812,False,
+VNM,2023,hop_nhat,BS,313,Thuế và các khoản phải nộp Nhà nước,967.878.916.785,967878916785.0,dong,VNM_2023_hop_nhat_bctc.pdf,9,0.812,False,
+VNM,2023,hop_nhat,BS,314,Phải trả người lao động,289.224.237.367,289224237367.0,dong,VNM_2023_hop_nhat_bctc.pdf,9,0.812,False,
+VNM,2023,hop_nhat,BS,315,Chi phí phải trả ngắn hạn,1.910.204.625.860,1910204625860.0,dong,VNM_2023_hop_nhat_bctc.pdf,9,0.812,False,
+VNM,2023,hop_nhat,BS,318,Phải trả nội bộ ngắn hạn,263.912.729,263912729.0,dong,VNM_2023_hop_nhat_bctc.pdf,9,0.6,False,"các nguồn lệch nhau [263012720.0, 263912729.0]; không phân định được bằng cân đối, giữ nguồn ưu tiên"
+VNM,2023,hop_nhat,BS,319,Doanh thu chưa thực hiện ngắn hạn,1.193.900.858.465,1193900858465.0,dong,VNM_2023_hop_nhat_bctc.pdf,9,0.812,False,
+VNM,2023,hop_nhat,BS,320,Vay và nợ thuê tài chính ngắn hạn,8.217.757.172267,,dong,VNM_2023_hop_nhat_bctc.pdf,9,0.0,True,"Tự động gộp chuỗi số bị dính dấu phân cách OCR; chuỗi số bị OCR dính dấu, không tin cậy nên không dùng"
+VNM,2023,hop_nhat,BS,321,Phải trả ngắn hạn khác,16.770.514.285,16770514285.0,dong,VNM_2023_hop_nhat_bctc.pdf,9,0.6,False,"các nguồn lệch nhau [16770514285.0, 116770514285.0]; không phân định được bằng cân đối, giữ nguồn ưu tiên"
+VNM,2023,hop_nhat,BS,322,Dự phòng phải trả ngắn hạn,572.091.525.798,572091525798.0,dong,VNM_2023_hop_nhat_bctc.pdf,9,0.812,False,
+VNM,2023,hop_nhat,BS,330,Nợ dài hạn,508.937.364.128,508937364128.0,dong,VNM_2023_hop_nhat_bctc.pdf,9,0.812,False,
+VNM,2023,hop_nhat,BS,337,Phải trả dài hạn khác,1.063.378.252,1063378252.0,dong,VNM_2023_hop_nhat_bctc.pdf,9,0.812,False,
+VNM,2023,hop_nhat,BS,338,Vay và nợ thuê tài chính dài hạn,238.476.074.100,238476074100.0,dong,VNM_2023_hop_nhat_bctc.pdf,9,0.812,False,
+VNM,2023,hop_nhat,BS,341,Trái phiếu phát hành dài hạn,269.397.911.776,269397911776.0,dong,VNM_2023_hop_nhat_bctc.pdf,9,0.812,False,
+VNM,2023,hop_nhat,BS,400,Vốn chủ sở hữu,35.025.743.765.470,35025743765470.0,dong,VNM_2023_hop_nhat_bctc.pdf,9,0.812,False,
+VNM,2023,hop_nhat,BS,410,Vốn chủ sở hữu,"35,025.743.765.470",35025743765470.0,dong,VNM_2023_hop_nhat_bctc.pdf,9,0.6,False,"dấu phân cách lẫn lộn, coi tất cả là phân cách hàng nghìn"
+VNM,2023,hop_nhat,BS,411,Vốn góp của chủ sở hữu,20.899.554.450.000,20899554450000.0,dong,VNM_2023_hop_nhat_bctc.pdf,9,0.812,False,
+VNM,2023,hop_nhat,BS,412,Thặng dư vốn cổ phần,34.110.709.700,34110709700.0,dong,VNM_2023_hop_nhat_bctc.pdf,9,0.812,False,
+VNM,2023,hop_nhat,BS,418,Lợi nhuận sau thuế chưa phân phối,6.163.736.586.996,6163736586996.0,dong,VNM_2024_hop_nhat_bctc.pdf,9,0.795,False,
+VNM,2023,hop_nhat,BS,421,Lợi nhuận sau thuế chưa phân phối,"3.926.232,003.987",3926232003987.0,dong,VNM_2023_hop_nhat_bctc.pdf,9,0.6,False,"dấu phân cách lẫn lộn, coi tất cả là phân cách hàng nghìn"
+VNM,2023,hop_nhat,BS,421a,LNST chưa phân phối lũy kế đến cuối kỳ trước,1.068.453.760.015,1068453760015.0,dong,VNM_2023_hop_nhat_bctc.pdf,9,0.812,False,
+VNM,2023,hop_nhat,BS,421b,LNST chưa phân phối kỳ này,2.857.778.243.972,2857778243972.0,dong,VNM_2023_hop_nhat_bctc.pdf,9,0.812,False,
+VNM,2023,hop_nhat,BS,440,Tổng cộng nguồn vốn,52.673.371.104.460,52673371104460.0,dong,VNM_2023_hop_nhat_bctc.pdf,9,0.812,False,
+VNM,2023,hop_nhat,BS,122,Dự phòng giảm giá chứng khoán kinh doanh,(822.663.402),-822663402.0,dong,VNM_2024_hop_nhat_bctc.pdf,7,0.847,False,
+VNM,2023,hop_nhat,BS,123,Đầu tư nắm giữ đến ngày đáo hạn,20.136.873.397.900,20136873397900.0,dong,VNM_2024_hop_nhat_bctc.pdf,7,0.847,False,
+VNM,2023,hop_nhat,BS,150,Tài sản ngắn hạn khác,228.821.471.970,228821471970.0,dong,VNM_2024_hop_nhat_bctc.pdf,7,0.847,False,
+VNM,2023,hop_nhat,BS,152,Thuế GTGT được khấu trừ,99.428.954.456,99428954456.0,dong,VNM_2024_hop_nhat_bctc.pdf,7,0.847,False,
+VNM,2023,hop_nhat,BS,222,Nguyên giá TSCĐ hữu hình,31.709.1774.369.693,317091774369693.0,dong,VNM_2024_hop_nhat_bctc.pdf,8,0.836,False,
+VNM,2023,hop_nhat,BS,223,Hao mòn lũy kế TSCĐ hữu hình,(19.420.654.064.648),-19420654064648.0,dong,VNM_2024_hop_nhat_bctc.pdf,8,0.836,False,
+VNM,2023,hop_nhat,BS,228,Nguyên giá TSCĐ vô hình,1.366.405.903.450,1366405903450.0,dong,VNM_2024_hop_nhat_bctc.pdf,8,0.836,False,
+VNM,2023,hop_nhat,BS,311,Phải trả người bán ngắn hạn,3.805.885.429.198,3805885429198.0,dong,VNM_2024_hop_nhat_bctc.pdf,9,0.795,False,Khớp Fuzzy tên (0.84) với mã 311
+VNM,2023,hop_nhat,BS,400,Vốn chủ sở hữu #2,"35.025.743.765,470",35025743765470.0,dong,VNM_2024_hop_nhat_bctc.pdf,9,0.6,False,"dấu phân cách lẫn lộn, coi tất cả là phân cách hàng nghìn; Khớp Fuzzy tên (0.81) với mã 400"
+VNM,2023,hop_nhat,BS,414,Cổ phiếu quỹ,499.080.803.215,499080803215.0,dong,VNM_2024_hop_nhat_bctc.pdf,9,0.795,False,tên gốc khác từ điển (độ giống 0.29)
+VNM,2023,hop_nhat,BS,417,Quỹ khác thuộc vốn chủ sở hữu,174.100.152.253,174100152253.0,dong,VNM_2024_hop_nhat_bctc.pdf,9,0.795,False,
+VNM,2022,hop_nhat,BS,100,Tài sản ngắn hạn,31.560.382.174.201,31560382174201.0,dong,VNM_2023_hop_nhat_bctc.pdf,7,0.84,False,
+VNM,2022,hop_nhat,BS,110,Tiền và các khoản tương đương tiền,2.299.943.527.624,2299943527624.0,dong,VNM_2023_hop_nhat_bctc.pdf,7,0.84,False,Khớp Fuzzy tên (0.88) với mã 110
+VNM,2022,hop_nhat,BS,111,Tiền,1327.429.518.437,1327429518437.0,dong,VNM_2023_hop_nhat_bctc.pdf,7,0.84,False,
+VNM,2022,hop_nhat,BS,112,Các khoản tương đương tiền,972.514.009.187,972514009187.0,dong,VNM_2023_hop_nhat_bctc.pdf,7,0.84,False,
+VNM,2022,hop_nhat,BS,120,Đầu tư tài chính ngắn hạn,17.414.055.328.683,17414055328683.0,dong,VNM_2023_hop_nhat_bctc.pdf,7,0.84,False,
+VNM,2022,hop_nhat,BS,121,Chứng khoán kinh doanh,1.159.355.253,1159355253.0,dong,VNM_2023_hop_nhat_bctc.pdf,7,0.84,False,
+VNM,2022,hop_nhat,BS,130,Các khoản phải thu ngắn hạn,6.100.402.870.854,6100402870854.0,dong,VNM_2023_hop_nhat_bctc.pdf,7,0.84,False,
+VNM,2022,hop_nhat,BS,131,Phải thu ngắn hạn của khách hàng,4.633.942.510.271,4633942510271.0,dong,VNM_2023_hop_nhat_bctc.pdf,7,0.84,False,
+VNM,2022,hop_nhat,BS,132,Trả trước cho người bán ngắn hạn,589.439.884.812,589439884812.0,dong,VNM_2023_hop_nhat_bctc.pdf,7,0.84,False,
+VNM,2022,hop_nhat,BS,136,Phải thu ngắn hạn khác,890.466.200.571,890466200571.0,dong,VNM_2023_hop_nhat_bctc.pdf,7,0.84,False,
+VNM,2022,hop_nhat,BS,137,Dự phòng phải thu ngắn hạn khó đòi,(13.445.724.800),-13445724800.0,dong,VNM_2023_hop_nhat_bctc.pdf,7,0.84,False,
+VNM,2022,hop_nhat,BS,140,Hàng tồn kho,5.537.563.396.117,5537563396117.0,dong,VNM_2023_hop_nhat_bctc.pdf,7,0.84,False,
+VNM,2022,hop_nhat,BS,141,Hàng tồn kho,5.560.169.453.504,5560169453504.0,dong,VNM_2023_hop_nhat_bctc.pdf,7,0.84,False,
+VNM,2022,hop_nhat,BS,149,Dự phòng giảm giá hàng tồn kho,(22.606.057.387),-22606057387.0,dong,VNM_2023_hop_nhat_bctc.pdf,7,0.84,False,
+VNM,2022,hop_nhat,BS,151,Chi phí trả trước ngắn hạn,97.570.693.043,97570693043.0,dong,VNM_2023_hop_nhat_bctc.pdf,7,0.84,False,
+VNM,2022,hop_nhat,BS,153,Thuế và các khoản khác phải thu Nhà nước,21.642.258.341,21642258341.0,dong,VNM_2023_hop_nhat_bctc.pdf,7,0.84,False,
+VNM,2022,hop_nhat,BS,200,Tài sản dài hạn,16.922.282.062.019,16922282062019.0,dong,VNM_2023_hop_nhat_bctc.pdf,8,0.855,False,
+VNM,2022,hop_nhat,BS,210,Các khoản phải thu dài hạn,38.422.722.715,38422722715.0,dong,VNM_2023_hop_nhat_bctc.pdf,8,0.855,False,
+VNM,2022,hop_nhat,BS,216,Dự phòng phải thu dài hạn khó đòi,38.422.722.715,38422722715.0,dong,VNM_2023_hop_nhat_bctc.pdf,8,0.855,False,
+VNM,2022,hop_nhat,BS,220,Tài sản cố định,11.903.207.642.940,11903207642940.0,dong,VNM_2023_hop_nhat_bctc.pdf,8,0.855,False,
+VNM,2022,hop_nhat,BS,221,Tài sản cố định hữu hình,10.860.366.507.422,10860366507422.0,dong,VNM_2023_hop_nhat_bctc.pdf,8,0.855,False,
+VNM,2022,hop_nhat,BS,227,Tài sản cố định vô hình,1.042.841.135.518,1042841135518.0,dong,VNM_2023_hop_nhat_bctc.pdf,8,0.855,False,
+VNM,2022,hop_nhat,BS,229,Hao mòn lũy kế TSCĐ vô hình,(310.582.479.387),-310582479387.0,dong,VNM_2023_hop_nhat_bctc.pdf,8,0.855,False,
+VNM,2022,hop_nhat,BS,230,Bất động sản đầu tư,57.593.807.783,57593807783.0,dong,VNM_2023_hop_nhat_bctc.pdf,8,0.855,False,
+VNM,2022,hop_nhat,BS,240,Tài sản dở dang dài hạn,1.805.129.940.386,1805129940386.0,dong,VNM_2023_hop_nhat_bctc.pdf,8,0.855,False,
+VNM,2022,hop_nhat,BS,241,"Chi phí sản xuất, kinh doanh dở dang dài hạn",334.547.387.349,334547387349.0,dong,VNM_2023_hop_nhat_bctc.pdf,8,0.8,False,tên gốc khác từ điển (độ giống 0.28)
+VNM,2022,hop_nhat,BS,242,Chi phí xây dựng cơ bản dở dang,1.470.582.553.037,1470582553037.0,dong,VNM_2023_hop_nhat_bctc.pdf,8,0.855,False,
+VNM,2022,hop_nhat,BS,250,Đầu tư tài chính dài hạn,742.670.306.431,742670306431.0,dong,VNM_2023_hop_nhat_bctc.pdf,8,0.855,False,
+VNM,2022,hop_nhat,BS,252,"Đầu tư vào công ty liên kết, liên doanh",664.302.778.018,664302778018.0,dong,VNM_2023_hop_nhat_bctc.pdf,8,0.855,False,
+VNM,2022,hop_nhat,BS,253,Đầu tư góp vốn vào đơn vị khác,101.950.219.081,101950219081.0,dong,VNM_2023_hop_nhat_bctc.pdf,8,0.855,False,
+VNM,2022,hop_nhat,BS,254,Đầu tư nắm giữ đến ngày đáo hạn dài hạn,(23.582.690.668),-23582690668.0,dong,VNM_2023_hop_nhat_bctc.pdf,8,0.8,False,tên gốc khác từ điển (độ giống 0.30)
+VNM,2022,hop_nhat,BS,255,Dự phòng tổn thất đầu tư tài chính dài hạn,-,0.0,dong,VNM_2023_hop_nhat_bctc.pdf,8,0.855,False,dấu gạch được hiểu là 0
+VNM,2022,hop_nhat,BS,260,Tài sản dài hạn khác,2.375.257.641.764,2375257641764.0,dong,VNM_2023_hop_nhat_bctc.pdf,8,0.855,False,
+VNM,2022,hop_nhat,BS,261,Chi phí trả trước dài hạn,772.804.663.141,772804663141.0,dong,VNM_2023_hop_nhat_bctc.pdf,8,0.855,False,
+VNM,2022,hop_nhat,BS,262,Tài sản thuế thu nhập hoãn lại,34.985.203.461,34985203461.0,dong,VNM_2023_hop_nhat_bctc.pdf,8,0.855,False,
+VNM,2022,hop_nhat,BS,269,Lợi thế thương mại,1.567.467.775.162,1567467775162.0,dong,VNM_2023_hop_nhat_bctc.pdf,8,0.855,False,
+VNM,2022,hop_nhat,BS,270,Tổng cộng tài sản,48.482.664.236.220,48482664236220.0,dong,VNM_2023_hop_nhat_bctc.pdf,8,0.855,False,
+VNM,2022,hop_nhat,BS,300,Nợ phải trả,15.666.145.881.135,15666145881135.0,dong,VNM_2023_hop_nhat_bctc.pdf,9,0.812,False,
+VNM,2022,hop_nhat,BS,310,Nợ ngắn hạn,15.308.423.081.524,15308423081524.0,dong,VNM_2023_hop_nhat_bctc.pdf,9,0.812,False,
+VNM,2022,hop_nhat,BS,312,Người mua trả tiền trước ngắn hạn,161.708.567.120,161708567120.0,dong,VNM_2023_hop_nhat_bctc.pdf,9,0.812,False,
+VNM,2022,hop_nhat,BS,313,Thuế và các khoản phải nộp Nhà nước,598.135.128.295,598135128295.0,dong,VNM_2023_hop_nhat_bctc.pdf,9,0.812,False,
+VNM,2022,hop_nhat,BS,314,Phải trả người lao động,287.914.221.269,287914221269.0,dong,VNM_2023_hop_nhat_bctc.pdf,9,0.812,False,
+VNM,2022,hop_nhat,BS,315,Chi phí phải trả ngắn hạn,1.620.874.538.443,1620874538443.0,dong,VNM_2023_hop_nhat_bctc.pdf,9,0.812,False,
+VNM,2022,hop_nhat,BS,318,Phải trả nội bộ ngắn hạn,4.161.405.120,4161405120.0,dong,VNM_2023_hop_nhat_bctc.pdf,9,0.812,False,
+VNM,2022,hop_nhat,BS,319,Doanh thu chưa thực hiện ngắn hạn,3055.541.590.234,3055541590234.0,dong,VNM_2023_hop_nhat_bctc.pdf,9,0.812,False,
+VNM,2022,hop_nhat,BS,320,Vay và nợ thuê tài chính ngắn hạn,4.867.129.839.103,4867129839103.0,dong,VNM_2023_hop_nhat_bctc.pdf,9,0.812,False,
+VNM,2022,hop_nhat,BS,321,Phải trả ngắn hạn khác,26.635.759.312,26635759312.0,dong,VNM_2023_hop_nhat_bctc.pdf,9,0.812,False,
+VNM,2022,hop_nhat,BS,322,Dự phòng phải trả ngắn hạn,402.163.642.465,402163642465.0,dong,VNM_2023_hop_nhat_bctc.pdf,9,0.812,False,
+VNM,2022,hop_nhat,BS,330,Nợ dài hạn,357.722.799.611,357722799611.0,dong,VNM_2023_hop_nhat_bctc.pdf,9,0.812,False,
+VNM,2022,hop_nhat,BS,337,Phải trả dài hạn khác,3.711.780.002,3711780002.0,dong,VNM_2023_hop_nhat_bctc.pdf,9,0.812,False,
+VNM,2022,hop_nhat,BS,338,Vay và nợ thuê tài chính dài hạn,66.028.725.000,66028725000.0,dong,VNM_2023_hop_nhat_bctc.pdf,9,0.812,False,
+VNM,2022,hop_nhat,BS,341,Trái phiếu phát hành dài hạn,287.982.294.609,287982294609.0,dong,VNM_2023_hop_nhat_bctc.pdf,9,0.812,False,
+VNM,2022,hop_nhat,BS,400,Vốn chủ sở hữu,32.816.518.355.085,32816518355085.0,dong,VNM_2023_hop_nhat_bctc.pdf,9,0.812,False,
+VNM,2022,hop_nhat,BS,410,Vốn chủ sở hữu,32.816.518.355.085,32816518355085.0,dong,VNM_2023_hop_nhat_bctc.pdf,9,0.812,False,
+VNM,2022,hop_nhat,BS,411,Vốn góp của chủ sở hữu,20899.554.450.000,,dong,VNM_2023_hop_nhat_bctc.pdf,9,0.0,True,"Tự động gộp chuỗi số bị dính dấu phân cách OCR; chuỗi số bị OCR dính dấu, không tin cậy nên không dùng"
+VNM,2022,hop_nhat,BS,412,Thặng dư vốn cổ phần,34.110.709.700,34110709700.0,dong,VNM_2023_hop_nhat_bctc.pdf,9,0.812,False,
+VNM,2022,hop_nhat,BS,418,Lợi nhuận sau thuế chưa phân phối,5.266.761.584.973,5266761584973.0,dong,VNM_2023_hop_nhat_bctc.pdf,9,0.812,False,
+VNM,2022,hop_nhat,BS,421,Lợi nhuận sau thuế chưa phân phối,3.353.468.092.666,3353468092666.0,dong,VNM_2023_hop_nhat_bctc.pdf,9,0.812,False,
+VNM,2022,hop_nhat,BS,421a,LNST chưa phân phối lũy kế đến cuối kỳ trước,2682.865.082.625,2682865082625.0,dong,VNM_2023_hop_nhat_bctc.pdf,9,0.812,False,
+VNM,2022,hop_nhat,BS,421b,LNST chưa phân phối kỳ này,670.603.010.041,670603010041.0,dong,VNM_2023_hop_nhat_bctc.pdf,9,0.812,False,
+VNM,2022,hop_nhat,BS,440,Tổng cộng nguồn vốn,48.482.664.236.220,48482664236220.0,dong,VNM_2023_hop_nhat_bctc.pdf,9,0.812,False,
+VNM,2023,hop_nhat,IS,01,Doanh thu bán hàng và cung cấp dịch vụ,60.478.912.566.740,60478912566740.0,dong,VNM_2023_hop_nhat_bctc.pdf,10,0.796,False,"các nguồn lệch nhau [60478012566740.0, 60478912566740.0]; chọn giá trị thỏa cân đối kế toán"
+VNM,2023,hop_nhat,IS,02,Các khoản giảm trừ doanh thu,109.997.055.235,109997055235.0,dong,VNM_2023_hop_nhat_bctc.pdf,10,0.796,False,
+VNM,2023,hop_nhat,IS,10,Doanh thu thuần về bán hàng và cung cấp dịch vụ,60.368.915.511.505,60368915511505.0,dong,VNM_2023_hop_nhat_bctc.pdf,10,0.796,False,
+VNM,2023,hop_nhat,IS,11,Giá vốn hàng bán,"35.824,183.896.095",35824183896095.0,dong,VNM_2023_hop_nhat_bctc.pdf,10,0.6,False,"dấu phân cách lẫn lộn, coi tất cả là phân cách hàng nghìn"
+VNM,2023,hop_nhat,IS,20,Lợi nhuận gộp về bán hàng và cung cấp dịch vụ,24.544.731.615.410,24544731615410.0,dong,VNM_2023_hop_nhat_bctc.pdf,10,0.796,False,tên gốc khác từ điển (độ giống 0.30)
+VNM,2023,hop_nhat,IS,22,Chi phí tài chính,303.122.771.214,303122771214.0,dong,VNM_2023_hop_nhat_bctc.pdf,10,0.6,False,"các nguồn lệch nhau [303122771214.0, 503122771214.0]; không phân định được bằng cân đối, giữ nguồn ưu tiên"
+VNM,2023,hop_nhat,IS,23,Trong đó: Chi phí lãi vay,354.094.837.253,354094837253.0,dong,VNM_2023_hop_nhat_bctc.pdf,10,0.796,False,
+VNM,2023,hop_nhat,IS,26,Chi phí quản lý doanh nghiệp,1.755.619.128.197,1755619128197.0,dong,VNM_2023_hop_nhat_bctc.pdf,10,0.796,False,
+VNM,2023,hop_nhat,IS,30,Lợi nhuận thuần từ hoạt động kinh doanh,10.903.632.881.807,10903632881807.0,dong,VNM_2023_hop_nhat_bctc.pdf,10,0.796,False,tên gốc khác từ điển (độ giống 0.00)
+VNM,2023,hop_nhat,IS,32,Chi phí khác,289.142.381.872,289142381872.0,dong,VNM_2023_hop_nhat_bctc.pdf,10,0.796,False,"các nguồn lệch nhau [280142381872.0, 289142381872.0]; chọn giá trị thỏa cân đối kế toán"
+VNM,2023,hop_nhat,IS,40,Lợi nhuận khác,64.266.509.679,64266509679.0,dong,VNM_2023_hop_nhat_bctc.pdf,10,0.796,False,
+VNM,2023,hop_nhat,IS,50,Tổng lợi nhuận kế toán trước thuế,10.967.899.391.486,10967899391486.0,dong,VNM_2023_hop_nhat_bctc.pdf,10,0.796,False,
+VNM,2023,hop_nhat,IS,51,Chi phí thuế TNDN hiện hành,1.948.363.404.628,1948363404628.0,dong,VNM_2023_hop_nhat_bctc.pdf,10,0.796,False,Khớp Fuzzy tên (0.87) với mã 51
+VNM,2023,hop_nhat,IS,52,Chi phí thuế TNDN hoãn lại,181.821.807,181821807.0,dong,VNM_2023_hop_nhat_bctc.pdf,10,0.796,False,
+VNM,2023,hop_nhat,IS,62,LNST phân bổ cho cổ đông không kiểm soát,145.541.748.187,145541748187.0,dong,VNM_2023_hop_nhat_bctc.pdf,11,0.762,False,
+VNM,2023,hop_nhat,IS,70,Lãi cơ bản trên cổ phiếu,3.796,3796.0,dong,VNM_2023_hop_nhat_bctc.pdf,11,0.762,False,Khớp Fuzzy tên (1.00) với mã 70
+VNM,2023,hop_nhat,IS,01,Doanh thu bán hàng và cung cấp dịch vụ #2,35.824.183.806.095,35824183806095.0,dong,VNM_2024_hop_nhat_bctc.pdf,10,0.81,False,Khớp Fuzzy tên (0.81) với mã 01
+VNM,2023,hop_nhat,IS,21,Doanh thu hoạt động tài chính,1.716.367.576.333,1716367576333.0,dong,VNM_2024_hop_nhat_bctc.pdf,10,0.849,False,
+VNM,2023,hop_nhat,IS,25,Chi phí bán hàng,13.018.093.111.879,13018093111879.0,dong,VNM_2024_hop_nhat_bctc.pdf,10,0.849,False,
+VNM,2023,hop_nhat,IS,31,Thu nhập khác,353.408.891.551,353408891551.0,dong,VNM_2024_hop_nhat_bctc.pdf,10,0.849,False,
+VNM,2023,hop_nhat,IS,60,Lợi nhuận sau thuế thu nhập doanh nghiệp,"9,019.354.165.051",9019354165051.0,dong,VNM_2024_hop_nhat_bctc.pdf,10,0.6,False,"dấu phân cách lẫn lộn, coi tất cả là phân cách hàng nghìn; tên gốc khác từ điển (độ giống 0.00)"
+VNM,2023,hop_nhat,IS,61,LNST phân bổ cho chủ sở hữu công ty mẹ,8.873.812.416.864,8873812416864.0,dong,VNM_2024_hop_nhat_bctc.pdf,11,0.826,False,
+VNM,2022,hop_nhat,IS,01,Doanh thu bán hàng và cung cấp dịch vụ,60.074.730.223.299,60074730223299.0,dong,VNM_2023_hop_nhat_bctc.pdf,10,0.796,False,
+VNM,2022,hop_nhat,IS,02,Các khoản giảm trừ doanh thu,118.483.025.881,118483025881.0,dong,VNM_2023_hop_nhat_bctc.pdf,10,0.796,False,
+VNM,2022,hop_nhat,IS,10,Doanh thu thuần về bán hàng và cung cấp dịch vụ,59.956.247.197.418,59956247197418.0,dong,VNM_2023_hop_nhat_bctc.pdf,10,0.796,False,
+VNM,2022,hop_nhat,IS,11,Giá vốn hàng bán,36.059.015.690.711,36059015690711.0,dong,VNM_2023_hop_nhat_bctc.pdf,10,0.796,False,
+VNM,2022,hop_nhat,IS,20,Lợi nhuận gộp về bán hàng và cung cấp dịch vụ,23.897.231.506.707,23897231506707.0,dong,VNM_2023_hop_nhat_bctc.pdf,10,0.796,False,tên gốc khác từ điển (độ giống 0.30)
+VNM,2022,hop_nhat,IS,22,Chi phí tài chính,617.537.182.995,617537182995.0,dong,VNM_2023_hop_nhat_bctc.pdf,10,0.796,False,
+VNM,2022,hop_nhat,IS,23,Trong đó: Chi phí lãi vay,166.039.091.744,166039091744.0,dong,VNM_2023_hop_nhat_bctc.pdf,10,0.796,False,
+VNM,2022,hop_nhat,IS,26,Chi phí quản lý doanh nghiệp,"1.595,845.681.073",1595845681073.0,dong,VNM_2023_hop_nhat_bctc.pdf,10,0.6,False,"dấu phân cách lẫn lộn, coi tất cả là phân cách hàng nghìn"
+VNM,2022,hop_nhat,IS,30,Lợi nhuận thuần từ hoạt động kinh doanh,10.491.064.827.100,10491064827100.0,dong,VNM_2023_hop_nhat_bctc.pdf,10,0.796,False,tên gốc khác từ điển (độ giống 0.00)
+VNM,2022,hop_nhat,IS,32,Chi phí khác,284.551.949.482,284551949482.0,dong,VNM_2023_hop_nhat_bctc.pdf,10,0.796,False,
+VNM,2022,hop_nhat,IS,40,Lợi nhuận khác,4.469.849.645,4469849645.0,dong,VNM_2023_hop_nhat_bctc.pdf,10,0.796,False,
+VNM,2022,hop_nhat,IS,50,Tổng lợi nhuận kế toán trước thuế,10.495.534.676.745,10495534676745.0,dong,VNM_2023_hop_nhat_bctc.pdf,10,0.796,False,
+VNM,2022,hop_nhat,IS,51,Chi phí thuế TNDN hiện hành,1.956.248.296.285,1956248296285.0,dong,VNM_2023_hop_nhat_bctc.pdf,10,0.796,False,Khớp Fuzzy tên (0.87) với mã 51
+VNM,2022,hop_nhat,IS,52,Chi phí thuế TNDN hoãn lại,(38.285.939.248),-38285939248.0,dong,VNM_2023_hop_nhat_bctc.pdf,10,0.796,False,
+VNM,2022,hop_nhat,IS,62,LNST phân bổ cho cổ đông không kiểm soát,61.551.625.366,61551625366.0,dong,VNM_2023_hop_nhat_bctc.pdf,11,0.762,False,
+VNM,2022,hop_nhat,IS,70,Lãi cơ bản trên cổ phiếu,3.632,3632.0,dong,VNM_2023_hop_nhat_bctc.pdf,11,0.762,False,Khớp Fuzzy tên (1.00) với mã 70
+VNM,2023,hop_nhat,CF,01,Lợi nhuận trước thuế,"10,967.899.391.486",10967899391486.0,dong,VNM_2023_hop_nhat_bctc.pdf,12,0.6,False,"dấu phân cách lẫn lộn, coi tất cả là phân cách hàng nghìn"
+VNM,2023,hop_nhat,CF,02,Khấu hao TSCĐ và BĐS ĐT,2.054.586.864.472,2054586864472.0,dong,VNM_2023_hop_nhat_bctc.pdf,12,0.847,False,
+VNM,2023,hop_nhat,CF,02,Khấu hao TSCĐ và BĐS ĐT #2,245.540.115.225,245540115225.0,dong,VNM_2023_hop_nhat_bctc.pdf,12,0.847,False,
+VNM,2023,hop_nhat,CF,03,Các khoản dự phòng,26.862.358.183,26862358183.0,dong,VNM_2023_hop_nhat_bctc.pdf,12,0.847,False,
+VNM,2023,hop_nhat,CF,04,"Lãi, lỗ chênh lệch tỷ giá hối đoái",7.448.121.735,7448121735.0,dong,VNM_2023_hop_nhat_bctc.pdf,12,0.847,False,
+VNM,2023,hop_nhat,CF,05,"Lãi, lỗ từ hoạt động đầu tư",65.791.983.817,65791983817.0,dong,VNM_2023_hop_nhat_bctc.pdf,12,0.847,False,
+VNM,2023,hop_nhat,CF,05,"Lãi, lỗ từ hoạt động đầu tư #2",(1.543.397.439.960),-1543397439960.0,dong,VNM_2024_hop_nhat_bctc.pdf,12,0.87,False,
+VNM,2023,hop_nhat,CF,05,"Lãi, lỗ từ hoạt động đầu tư #3",80.631.298.646,80631298646.0,dong,VNM_2023_hop_nhat_bctc.pdf,12,0.847,False,
+VNM,2023,hop_nhat,CF,06,Chi phí lãi vay,354.094.837.255,354094837255.0,dong,VNM_2023_hop_nhat_bctc.pdf,12,0.847,False,
+VNM,2023,hop_nhat,CF,08,Lợi nhuận từ HĐKD trước thay đổi vốn lưu động,"12.259,457,530.859",12259457530859.0,dong,VNM_2023_hop_nhat_bctc.pdf,12,0.6,False,"dấu phân cách lẫn lộn, coi tất cả là phân cách hàng nghìn"
+VNM,2023,hop_nhat,CF,09,"Tăng, giảm các khoản phải thu",(244.987.138.316),-244987138316.0,dong,VNM_2023_hop_nhat_bctc.pdf,12,0.847,False,
+VNM,2023,hop_nhat,CF,10,"Tăng, giảm hàng tồn kho",(1.021.313.389.573),-1021313389573.0,dong,VNM_2023_hop_nhat_bctc.pdf,12,0.847,False,
+VNM,2023,hop_nhat,CF,12,"Tăng, giảm chi phí trả trước",7.868.182.212,7868182212.0,dong,VNM_2023_hop_nhat_bctc.pdf,12,0.847,False,
+VNM,2023,hop_nhat,CF,14,Tiền lãi vay đã trả,(302.707.839.570),-302707839570.0,dong,VNM_2023_hop_nhat_bctc.pdf,12,0.847,False,
+VNM,2023,hop_nhat,CF,15,Thuế thu nhập doanh nghiệp đã nộp,(1.564.073.949.237),-1564073949237.0,dong,VNM_2024_hop_nhat_bctc.pdf,12,0.87,False,
+VNM,2023,hop_nhat,CF,17,Tiền chi khác cho hoạt động kinh doanh,(803.441.702.254),-803441702254.0,dong,VNM_2023_hop_nhat_bctc.pdf,12,0.847,False,
+VNM,2023,hop_nhat,CF,20,Lưu chuyển tiền thuần từ hoạt động kinh doanh,7.887.423.562.363,7887423562363.0,dong,VNM_2023_hop_nhat_bctc.pdf,12,0.8,False,tên gốc khác từ điển (độ giống 0.34)
+VNM,2023,hop_nhat,CF,25,Tiền chi đầu tư góp vốn vào đơn vị khác,(35.769.832.735),-35769832735.0,dong,VNM_2023_hop_nhat_bctc.pdf,13,0.848,False,
+VNM,2023,hop_nhat,CF,26,Tiền thu hồi đầu tư góp vốn vào đơn vị khác,10.570.000.000,10570000000.0,dong,VNM_2023_hop_nhat_bctc.pdf,13,0.848,False,
+VNM,2023,hop_nhat,CF,27,"Tiền thu lãi cho vay, cổ tức và lợi nhuận được chia",1.367.711.469.062,1367711469062.0,dong,VNM_2023_hop_nhat_bctc.pdf,13,0.848,False,
+VNM,2023,hop_nhat,CF,30,Lưu chuyển tiền thuần từ hoạt động đầu tư,(2.988.548.510.501),-2988548510501.0,dong,VNM_2023_hop_nhat_bctc.pdf,13,0.8,False,"tên gốc khác từ điển (độ giống 0.13); các nguồn lệch nhau [-4292773661270.0, -2988548510501.0]; chọn giá trị thỏa cân đối kế toán"
+VNM,2023,hop_nhat,CF,31,"Tiền thu từ phát hành cổ phiếu, nhận vốn góp của chủ sở hữu",489.787.009.008,489787009008.0,dong,VNM_2023_hop_nhat_bctc.pdf,13,0.848,False,
+VNM,2023,hop_nhat,CF,33,Tiền thu từ đi vay,11.788.416.965.803,11788416965803.0,dong,VNM_2023_hop_nhat_bctc.pdf,13,0.848,False,
+VNM,2023,hop_nhat,CF,34,Tiền trả nợ gốc vay,(8.276.832.556.495),-8276832556495.0,dong,VNM_2023_hop_nhat_bctc.pdf,13,0.848,False,
+VNM,2023,hop_nhat,CF,36,"Cổ tức, lợi nhuận đã trả cho chủ sở hữu",(8.046.328.463.250),-8046328463250.0,dong,VNM_2023_hop_nhat_bctc.pdf,13,0.848,False,
+VNM,2023,hop_nhat,CF,40,Lưu chuyển tiền thuần từ hoạt động tài chính,(4.292.773.661.270),-4292773661270.0,dong,VNM_2023_hop_nhat_bctc.pdf,13,0.848,False,
+VNM,2023,hop_nhat,CF,50,Lưu chuyển tiền thuần trong năm,606.101.390.592,606101390592.0,dong,VNM_2023_hop_nhat_bctc.pdf,14,0.798,False,
+VNM,2023,hop_nhat,CF,60,Tiền và tương đương tiền đầu kỳ,"2,299.943.527.624",2299943527624.0,dong,VNM_2023_hop_nhat_bctc.pdf,14,0.6,False,"dấu phân cách lẫn lộn, coi tất cả là phân cách hàng nghìn"
+VNM,2023,hop_nhat,CF,62,Tiền và tương đương tiền đầu kỳ,6.655.512.674,6655512674.0,dong,VNM_2023_hop_nhat_bctc.pdf,14,0.798,False,
+VNM,2023,hop_nhat,CF,36,"Cổ tức, lợi nhuận đã trả cho chủ sở hữu #2",(105.267.788.700),-105267788700.0,dong,VNM_2024_hop_nhat_bctc.pdf,13,0.866,False,
+VNM,2023,hop_nhat,CF,61,Ảnh hưởng của thay đổi tỷ giá hối đoái quy đổi ngoại tệ,(673.070.965),-673070965.0,dong,VNM_2024_hop_nhat_bctc.pdf,14,0.832,False,
+VNM,2023,hop_nhat,CF,70,Tiền và tương đương tiền cuối năm,2.912.027.359.925,2912027359925.0,dong,VNM_2024_hop_nhat_bctc.pdf,14,0.832,False,
+VNM,2022,hop_nhat,CF,01,Lợi nhuận trước thuế,10.495.534.676.745,10495534676745.0,dong,VNM_2023_hop_nhat_bctc.pdf,12,0.847,False,
+VNM,2022,hop_nhat,CF,02,Khấu hao TSCĐ và BĐS ĐT,2.095.449.858.677,2095449858677.0,dong,VNM_2023_hop_nhat_bctc.pdf,12,0.847,False,
+VNM,2022,hop_nhat,CF,02,Khấu hao TSCĐ và BĐS ĐT #2,245540.115225,,dong,VNM_2023_hop_nhat_bctc.pdf,12,0.0,True,"Tự động gộp chuỗi số bị dính dấu phân cách OCR; chuỗi số bị OCR dính dấu, không tin cậy nên không dùng"
+VNM,2022,hop_nhat,CF,03,Các khoản dự phòng,(4.572.925.078),-4572925078.0,dong,VNM_2023_hop_nhat_bctc.pdf,12,0.847,False,
+VNM,2022,hop_nhat,CF,04,"Lãi, lỗ chênh lệch tỷ giá hối đoái",3.222.766.873,3222766873.0,dong,VNM_2023_hop_nhat_bctc.pdf,12,0.847,False,
+VNM,2022,hop_nhat,CF,05,"Lãi, lỗ từ hoạt động đầu tư",88.472.438.570,88472438570.0,dong,VNM_2023_hop_nhat_bctc.pdf,12,0.847,False,
+VNM,2022,hop_nhat,CF,05,"Lãi, lỗ từ hoạt động đầu tư #2",(1.210.689.718.561),-1210689718561.0,dong,VNM_2023_hop_nhat_bctc.pdf,12,0.847,False,
+VNM,2022,hop_nhat,CF,05,"Lãi, lỗ từ hoạt động đầu tư #3",24.475.976.403,24475976403.0,dong,VNM_2023_hop_nhat_bctc.pdf,12,0.847,False,
+VNM,2022,hop_nhat,CF,06,Chi phí lãi vay,166.039.091.744,166039091744.0,dong,VNM_2023_hop_nhat_bctc.pdf,12,0.847,False,
+VNM,2022,hop_nhat,CF,08,Lợi nhuận từ HĐKD trước thay đổi vốn lưu động,11.903.472.280.607,11903472280607.0,dong,VNM_2023_hop_nhat_bctc.pdf,12,0.847,False,
+VNM,2022,hop_nhat,CF,09,"Tăng, giảm các khoản phải thu",(288.077.307.677),-288077307677.0,dong,VNM_2023_hop_nhat_bctc.pdf,12,0.847,False,
+VNM,2022,hop_nhat,CF,10,"Tăng, giảm hàng tồn kho",851.263.069.739,851263069739.0,dong,VNM_2023_hop_nhat_bctc.pdf,12,0.847,False,
+VNM,2022,hop_nhat,CF,12,"Tăng, giảm chi phí trả trước",(73.120.062.114),-73120062114.0,dong,VNM_2023_hop_nhat_bctc.pdf,12,0.847,False,
+VNM,2022,hop_nhat,CF,14,Tiền lãi vay đã trả,(141.304.083.849),-141304083849.0,dong,VNM_2023_hop_nhat_bctc.pdf,12,0.847,False,
+VNM,2022,hop_nhat,CF,15,Thuế thu nhập doanh nghiệp đã nộp,(1.975.289.763.439),-1975289763439.0,dong,VNM_2023_hop_nhat_bctc.pdf,12,0.847,False,
+VNM,2022,hop_nhat,CF,17,Tiền chi khác cho hoạt động kinh doanh,(1.063.638.382.197),-1063638382197.0,dong,VNM_2023_hop_nhat_bctc.pdf,12,0.847,False,
+VNM,2022,hop_nhat,CF,20,Lưu chuyển tiền thuần từ hoạt động kinh doanh,8.827273.176.516,,dong,VNM_2023_hop_nhat_bctc.pdf,12,0.0,True,"Tự động gộp chuỗi số bị dính dấu phân cách OCR; tên gốc khác từ điển (độ giống 0.34); chuỗi số bị OCR dính dấu, không tin cậy nên không dùng"
+VNM,2022,hop_nhat,CF,25,Tiền chi đầu tư góp vốn vào đơn vị khác,"(43.175,000.000)",-43175000000.0,dong,VNM_2023_hop_nhat_bctc.pdf,13,0.6,False,"dấu phân cách lẫn lộn, coi tất cả là phân cách hàng nghìn"
+VNM,2022,hop_nhat,CF,26,Tiền thu hồi đầu tư góp vốn vào đơn vị khác,-,0.0,dong,VNM_2023_hop_nhat_bctc.pdf,13,0.848,False,dấu gạch được hiểu là 0
+VNM,2022,hop_nhat,CF,27,"Tiền thu lãi cho vay, cổ tức và lợi nhuận được chia",1.201.019.963.250,1201019963250.0,dong,VNM_2023_hop_nhat_bctc.pdf,13,0.848,False,
+VNM,2022,hop_nhat,CF,30,Lưu chuyển tiền thuần từ hoạt động đầu tư,3.472.771.515.098,3472771515098.0,dong,VNM_2023_hop_nhat_bctc.pdf,13,0.8,False,tên gốc khác từ điển (độ giống 0.13)
+VNM,2022,hop_nhat,CF,31,"Tiền thu từ phát hành cổ phiếu, nhận vốn góp của chủ sở hữu",338.100.000.000,338100000000.0,dong,VNM_2023_hop_nhat_bctc.pdf,13,0.848,False,
+VNM,2022,hop_nhat,CF,33,Tiền thu từ đi vay,6.257.530.054.586,6257530054586.0,dong,VNM_2023_hop_nhat_bctc.pdf,13,0.848,False,
+VNM,2022,hop_nhat,CF,34,Tiền trả nợ gốc vay,(10.789.019.801.789),-10789019801789.0,dong,VNM_2023_hop_nhat_bctc.pdf,13,0.848,False,
+VNM,2022,hop_nhat,CF,36,"Cổ tức, lợi nhuận đã trả cho chủ sở hữu",(8.046.328.463.250),-8046328463250.0,dong,VNM_2023_hop_nhat_bctc.pdf,13,0.848,False,
+VNM,2022,hop_nhat,CF,40,Lưu chuyển tiền thuần từ hoạt động tài chính,(12.360.289.365.923),-12360289365923.0,dong,VNM_2023_hop_nhat_bctc.pdf,13,0.848,False,
+VNM,2022,hop_nhat,CF,50,Lưu chuyển tiền thuần trong năm,(60.244.674.309),-60244674309.0,dong,VNM_2023_hop_nhat_bctc.pdf,14,0.798,False,
+VNM,2022,hop_nhat,CF,60,Tiền và tương đương tiền đầu kỳ,2.348.551.874.348,2348551874348.0,dong,VNM_2023_hop_nhat_bctc.pdf,14,0.798,False,
+VNM,2022,hop_nhat,CF,62,Tiền và tương đương tiền đầu kỳ,13.365.482.464,13365482464.0,dong,VNM_2023_hop_nhat_bctc.pdf,14,0.798,False,
+VNM,2024,hop_nhat,BS,100,Tài sản ngắn hạn,37.553.650.065.098,37553650065098.0,dong,VNM_2025_hop_nhat_bctc.pdf,7,0.8,False,"các nguồn lệch nhau [37553650065008.0, 37553650065098.0]; chọn giá trị thỏa cân đối kế toán"
+VNM,2024,hop_nhat,BS,110,Tiền và các khoản tương đương tiền,2.225.943.732.075,2225943732075.0,dong,VNM_2024_hop_nhat_bctc.pdf,7,0.847,False,
+VNM,2024,hop_nhat,BS,111,Tiền,1.877.943.732.075,1877943732075.0,dong,VNM_2024_hop_nhat_bctc.pdf,7,0.847,False,
+VNM,2024,hop_nhat,BS,112,Các khoản tương đương tiền,348.000.000.000,348000000000.0,dong,VNM_2024_hop_nhat_bctc.pdf,7,0.847,False,
+VNM,2024,hop_nhat,BS,120,Đầu tư tài chính ngắn hạn,23.260.088.671.767,23260088671767.0,dong,VNM_2024_hop_nhat_bctc.pdf,7,0.847,False,
+VNM,2024,hop_nhat,BS,122,Dự phòng giảm giá chứng khoán kinh doanh,(920.681.738),-920681738.0,dong,VNM_2024_hop_nhat_bctc.pdf,7,0.847,False,
+VNM,2024,hop_nhat,BS,123,Đầu tư nắm giữ đến ngày đáo hạn,"23.259,761.031.294",23259761031294.0,dong,VNM_2025_hop_nhat_bctc.pdf,7,0.6,False,"dấu phân cách lẫn lộn, coi tất cả là phân cách hàng nghìn; Khớp Fuzzy tên (0.85) với mã 123"
+VNM,2024,hop_nhat,BS,130,Các khoản phải thu ngắn hạn,6.233.758.612.009,6233758612009.0,dong,VNM_2024_hop_nhat_bctc.pdf,7,0.847,False,
+VNM,2024,hop_nhat,BS,131,Phải thu ngắn hạn của khách hàng,"4,793.132.726.166",4793132726166.0,dong,VNM_2024_hop_nhat_bctc.pdf,7,0.6,False,"dấu phân cách lẫn lộn, coi tất cả là phân cách hàng nghìn; các nguồn lệch nhau [393152069.0, 4793132726166.0]; chọn giá trị thỏa cân đối kế toán"
+VNM,2024,hop_nhat,BS,132,Trả trước cho người bán ngắn hạn,566.479.222.775,566479222775.0,dong,VNM_2024_hop_nhat_bctc.pdf,7,0.847,False,
+VNM,2024,hop_nhat,BS,136,Phải thu ngắn hạn khác,896.479.529.747,896479529747.0,dong,VNM_2024_hop_nhat_bctc.pdf,7,0.847,False,
+VNM,2024,hop_nhat,BS,137,Dự phòng phải thu ngắn hạn khó đòi,(22.332.866.679),-22332866679.0,dong,VNM_2024_hop_nhat_bctc.pdf,7,0.847,False,
+VNM,2024,hop_nhat,BS,140,Hàng tồn kho,5.686.840.161.996,5686840161996.0,dong,VNM_2024_hop_nhat_bctc.pdf,7,0.847,False,
+VNM,2024,hop_nhat,BS,141,Hàng tồn kho,5.723.932.310.689,5723932310689.0,dong,VNM_2024_hop_nhat_bctc.pdf,7,0.8,False,"các nguồn lệch nhau [5723032310689.0, 5723932310689.0]; chọn giá trị thỏa cân đối kế toán"
+VNM,2024,hop_nhat,BS,149,Dự phòng giảm giá hàng tồn kho,(37.092.148.693),-37092148693.0,dong,VNM_2024_hop_nhat_bctc.pdf,7,0.847,False,
+VNM,2024,hop_nhat,BS,150,Tài sản ngắn hạn khác,147.018.887.251,147018887251.0,dong,VNM_2024_hop_nhat_bctc.pdf,7,0.847,False,
+VNM,2024,hop_nhat,BS,151,Chi phí trả trước ngắn hạn,89.544.473.336,89544473336.0,dong,VNM_2024_hop_nhat_bctc.pdf,7,0.847,False,
+VNM,2024,hop_nhat,BS,152,Thuế GTGT được khấu trừ,33.580.977.723,33580977723.0,dong,VNM_2024_hop_nhat_bctc.pdf,7,0.847,False,
+VNM,2024,hop_nhat,BS,153,Thuế và các khoản khác phải thu Nhà nước,23.893.436.192,23893436192.0,dong,VNM_2024_hop_nhat_bctc.pdf,7,0.847,False,
+VNM,2024,hop_nhat,BS,200,Tài sản dài hạn,17.495.411.471.963,17495411471963.0,dong,VNM_2024_hop_nhat_bctc.pdf,8,0.836,False,
+VNM,2024,hop_nhat,BS,210,Các khoản phải thu dài hạn,17.592.137.763,17592137763.0,dong,VNM_2024_hop_nhat_bctc.pdf,8,0.836,False,
+VNM,2024,hop_nhat,BS,216,Dự phòng phải thu dài hạn khó đòi,17.193.985.604,17193985604.0,dong,VNM_2024_hop_nhat_bctc.pdf,8,0.6,False,"các nguồn lệch nhau [-22332866679.0, 17193985604.0, 17193985694.0]; không phân định được bằng cân đối, giữ nguồn ưu tiên"
+VNM,2024,hop_nhat,BS,220,Tài sản cố định,12.550.564.799.221,12550564799221.0,dong,VNM_2024_hop_nhat_bctc.pdf,8,0.836,False,
+VNM,2024,hop_nhat,BS,221,Tài sản cố định hữu hình,11.520.200.967.499,11520200967499.0,dong,VNM_2024_hop_nhat_bctc.pdf,8,0.8,False,"các nguồn lệch nhau [11520200067499.0, 11520200967499.0]; chọn giá trị thỏa cân đối kế toán"
+VNM,2024,hop_nhat,BS,222,Nguyên giá TSCĐ hữu hình,32.713.051.932.999,32713051932999.0,dong,VNM_2024_hop_nhat_bctc.pdf,8,0.836,False,
+VNM,2024,hop_nhat,BS,223,Hao mòn lũy kế TSCĐ hữu hình,(21.192.850.965.500),-21192850965500.0,dong,VNM_2024_hop_nhat_bctc.pdf,8,0.836,False,
+VNM,2024,hop_nhat,BS,227,Tài sản cố định vô hình,1.030.363.831.722,1030363831722.0,dong,VNM_2024_hop_nhat_bctc.pdf,8,0.836,False,
+VNM,2024,hop_nhat,BS,228,Nguyên giá TSCĐ vô hình,1.466.192.051.516,1466192051516.0,dong,VNM_2024_hop_nhat_bctc.pdf,8,0.836,False,
+VNM,2024,hop_nhat,BS,229,Hao mòn lũy kế TSCĐ vô hình,(435.828.219.794),-435828219794.0,dong,VNM_2024_hop_nhat_bctc.pdf,8,0.836,False,
+VNM,2024,hop_nhat,BS,230,Bất động sản đầu tư,53.617.793.172,53617793172.0,dong,VNM_2024_hop_nhat_bctc.pdf,8,0.836,False,
+VNM,2024,hop_nhat,BS,240,Tài sản dở dang dài hạn,1.539.776.005.637,1539776005637.0,dong,VNM_2024_hop_nhat_bctc.pdf,8,0.836,False,
+VNM,2024,hop_nhat,BS,241,"Chi phí sản xuất, kinh doanh dở dang dài hạn",404.666.242.750,404666242750.0,dong,VNM_2024_hop_nhat_bctc.pdf,8,0.8,False,tên gốc khác từ điển (độ giống 0.28)
+VNM,2024,hop_nhat,BS,242,Chi phí xây dựng cơ bản dở dang,"1.135,109.762.887",1135109762887.0,dong,VNM_2024_hop_nhat_bctc.pdf,8,0.6,False,"dấu phân cách lẫn lộn, coi tất cả là phân cách hàng nghìn"
+VNM,2024,hop_nhat,BS,250,Đầu tư tài chính dài hạn,1.373.189.677.193,1373189677193.0,dong,VNM_2024_hop_nhat_bctc.pdf,8,0.836,False,
+VNM,2024,hop_nhat,BS,252,"Đầu tư vào công ty liên kết, liên doanh",622.223.692.780,622223692780.0,dong,VNM_2024_hop_nhat_bctc.pdf,8,0.8,False,tên gốc khác từ điển (độ giống 0.29)
+VNM,2024,hop_nhat,BS,253,Đầu tư góp vốn vào đơn vị khác,994.548.675.081,994548675081.0,dong,VNM_2024_hop_nhat_bctc.pdf,8,0.836,False,
+VNM,2024,hop_nhat,BS,255,Dự phòng tổn thất đầu tư tài chính dài hạn,680.000.000.000,680000000000.0,dong,VNM_2024_hop_nhat_bctc.pdf,8,0.836,False,
+VNM,2024,hop_nhat,BS,260,Tài sản dài hạn khác,1.960.671.058.977,1960671058977.0,dong,VNM_2024_hop_nhat_bctc.pdf,8,0.836,False,
+VNM,2024,hop_nhat,BS,261,Chi phí trả trước dài hạn,792.476.015.491,792476015491.0,dong,VNM_2024_hop_nhat_bctc.pdf,8,0.836,False,
+VNM,2024,hop_nhat,BS,262,Tài sản thuế thu nhập hoãn lại,92.172.946.105,92172946105.0,dong,VNM_2024_hop_nhat_bctc.pdf,8,0.836,False,
+VNM,2024,hop_nhat,BS,269,Lợi thế thương mại,1.076.022.097.381,1076022097381.0,dong,VNM_2024_hop_nhat_bctc.pdf,8,0.836,False,Khớp Fuzzy tên (0.92) với mã 269
+VNM,2024,hop_nhat,BS,270,Tổng cộng tài sản,55.049.061.537.061,55049061537061.0,dong,VNM_2024_hop_nhat_bctc.pdf,8,0.836,False,
+VNM,2024,hop_nhat,BS,300,Nợ phải trả,18.874.658.707.398,18874658707398.0,dong,VNM_2024_hop_nhat_bctc.pdf,9,0.795,False,
+VNM,2024,hop_nhat,BS,310,Nợ ngắn hạn,18.459.546.837.640,18459546837640.0,dong,VNM_2024_hop_nhat_bctc.pdf,9,0.795,False,
+VNM,2024,hop_nhat,BS,311,Phải trả người bán ngắn hạn,3.874.064.349.587,3874064349587.0,dong,VNM_2024_hop_nhat_bctc.pdf,9,0.795,False,Khớp Fuzzy tên (0.84) với mã 311
+VNM,2024,hop_nhat,BS,312,Người mua trả tiền trước ngắn hạn,191.336.029.327,191336029327.0,dong,VNM_2024_hop_nhat_bctc.pdf,9,0.795,False,
+VNM,2024,hop_nhat,BS,313,Thuế và các khoản phải nộp Nhà nước,1.014.478.141.379,1014478141379.0,dong,VNM_2024_hop_nhat_bctc.pdf,9,0.795,False,
+VNM,2024,hop_nhat,BS,314,Phải trả người lao động,307.904.216.360,307904216360.0,dong,VNM_2024_hop_nhat_bctc.pdf,9,0.795,False,
+VNM,2024,hop_nhat,BS,315,Chi phí phải trả ngắn hạn,2.115.775.261.996,2115775261996.0,dong,VNM_2024_hop_nhat_bctc.pdf,9,0.795,False,
+VNM,2024,hop_nhat,BS,318,Phải trả nội bộ ngắn hạn,263.912.732,263912732.0,dong,VNM_2024_hop_nhat_bctc.pdf,9,0.795,False,
+VNM,2024,hop_nhat,BS,319,Doanh thu chưa thực hiện ngắn hạn,1.148.532.208.981,1148532208981.0,dong,VNM_2024_hop_nhat_bctc.pdf,9,0.795,False,
+VNM,2024,hop_nhat,BS,321,Phải trả ngắn hạn khác,11.775.786.301,11775786301.0,dong,VNM_2024_hop_nhat_bctc.pdf,9,0.795,False,
+VNM,2024,hop_nhat,BS,322,Dự phòng phải trả ngắn hạn,679.981.823.727,679981823727.0,dong,VNM_2024_hop_nhat_bctc.pdf,9,0.795,False,
+VNM,2024,hop_nhat,BS,330,Nợ dài hạn,415.111.869.758,415111869758.0,dong,VNM_2024_hop_nhat_bctc.pdf,9,0.795,False,
+VNM,2024,hop_nhat,BS,337,Phải trả dài hạn khác,"722,927,552",722927552.0,dong,VNM_2025_hop_nhat_bctc.pdf,9,0.6,False,"dấu ',' dùng làm phân cách hàng nghìn (chuẩn VN là '.'); các nguồn lệch nhau [722927552.0, 7229273552.0]; chọn giá trị thỏa cân đối kế toán"
+VNM,2024,hop_nhat,BS,338,Vay và nợ thuê tài chính dài hạn,157.903.902.450,157903902450.0,dong,VNM_2024_hop_nhat_bctc.pdf,9,0.795,False,
+VNM,2024,hop_nhat,BS,341,Trái phiếu phát hành dài hạn,256.485.039.756,256485039756.0,dong,VNM_2024_hop_nhat_bctc.pdf,9,0.795,False,"các nguồn lệch nhau [236485039756.0, 256485039756.0]; chọn giá trị thỏa cân đối kế toán"
+VNM,2024,hop_nhat,BS,400,Vốn chủ sở hữu,36.174.402.829.663,36174402829663.0,dong,VNM_2024_hop_nhat_bctc.pdf,9,0.795,False,
+VNM,2024,hop_nhat,BS,400,Vốn chủ sở hữu #2,36.174.402.829.663,36174402829663.0,dong,VNM_2024_hop_nhat_bctc.pdf,9,0.795,False,Khớp Fuzzy tên (0.81) với mã 400
+VNM,2024,hop_nhat,BS,414,Cổ phiếu quỹ,499.080.803.215,499080803215.0,dong,VNM_2024_hop_nhat_bctc.pdf,9,0.795,False,tên gốc khác từ điển (độ giống 0.29)
+VNM,2024,hop_nhat,BS,417,Quỹ khác thuộc vốn chủ sở hữu,295.734.210.956,295734210956.0,dong,VNM_2024_hop_nhat_bctc.pdf,9,0.795,False,
+VNM,2024,hop_nhat,BS,418,Lợi nhuận sau thuế chưa phân phối,7.079.114.621.362,7079114621362.0,dong,VNM_2024_hop_nhat_bctc.pdf,9,0.795,False,
+VNM,2024,hop_nhat,BS,421b,LNST chưa phân phối kỳ này,"3.421,924.631.987",3421924631987.0,dong,VNM_2024_hop_nhat_bctc.pdf,9,0.6,False,"dấu phân cách lẫn lộn, coi tất cả là phân cách hàng nghìn; Khớp Fuzzy tên (0.86) với mã 421b"
+VNM,2024,hop_nhat,BS,121,Chứng khoán kinh doanh,1.248.322.211,1248322211.0,dong,VNM_2025_hop_nhat_bctc.pdf,7,0.854,False,
+VNM,2024,hop_nhat,BS,254,Đầu tư nắm giữ đến ngày đáo hạn dài hạn,(23.582.690.668),-23582690668.0,dong,VNM_2025_hop_nhat_bctc.pdf,8,0.8,False,tên gốc khác từ điển (độ giống 0.30)
+VNM,2024,hop_nhat,BS,410,Vốn chủ sở hữu,36.174.402.829.663,36174402829663.0,dong,VNM_2025_hop_nhat_bctc.pdf,9,0.799,False,
+VNM,2024,hop_nhat,BS,412,Thặng dư vốn cổ phần,34.110.709.700,34110709700.0,dong,VNM_2025_hop_nhat_bctc.pdf,9,0.799,False,
+VNM,2024,hop_nhat,BS,418,Lợi nhuận sau thuế chưa phân phối #2,"3.47,.224.745.772",,dong,VNM_2025_hop_nhat_bctc.pdf,9,0.0,True,"Tự động gộp chuỗi số bị dính dấu phân cách OCR; Khớp Fuzzy tên (1.00) với mã 418; chuỗi số bị OCR dính dấu, không tin cậy nên không dùng"
+VNM,2024,hop_nhat,BS,429,Lợi ích cổ đông không kiểm soát,3.895.583.288.658,3895583288658.0,dong,VNM_2025_hop_nhat_bctc.pdf,9,0.799,False,
+VNM,2024,hop_nhat,BS,440,Tổng cộng nguồn vốn,"55.049.061,537.061",55049061537061.0,dong,VNM_2025_hop_nhat_bctc.pdf,9,0.6,False,"dấu phân cách lẫn lộn, coi tất cả là phân cách hàng nghìn"
+VNM,2024,hop_nhat,IS,01,Doanh thu bán hàng và cung cấp dịch vụ,61.823.889.921.880,61823889921880.0,dong,VNM_2024_hop_nhat_bctc.pdf,10,0.849,False,
+VNM,2024,hop_nhat,IS,02,Các khoản giảm trừ doanh thu,41.280.393.435,41280393435.0,dong,VNM_2024_hop_nhat_bctc.pdf,10,0.849,False,
+VNM,2024,hop_nhat,IS,10,Doanh thu thuần về bán hàng và cung cấp dịch vụ,61.782.609.528.445,61782609528445.0,dong,VNM_2024_hop_nhat_bctc.pdf,10,0.8,False,"các nguồn lệch nhau [61782009528445.0, 61782609528445.0]; chọn giá trị thỏa cân đối kế toán"
+VNM,2024,hop_nhat,IS,01,Doanh thu bán hàng và cung cấp dịch vụ #2,36.192.433205.321,,dong,VNM_2024_hop_nhat_bctc.pdf,10,0.0,True,"Tự động gộp chuỗi số bị dính dấu phân cách OCR; Khớp Fuzzy tên (0.81) với mã 01; chuỗi số bị OCR dính dấu, không tin cậy nên không dùng"
+VNM,2024,hop_nhat,IS,20,Lợi nhuận gộp về bán hàng và cung cấp dịch vụ,25.590.176.323.124,25590176323124.0,dong,VNM_2024_hop_nhat_bctc.pdf,10,0.8,False,"tên gốc khác từ điển (độ giống 0.30); các nguồn lệch nhau [25590176323124.0, 36192433205321.0]; chọn giá trị thỏa cân đối kế toán"
+VNM,2024,hop_nhat,IS,21,Doanh thu hoạt động tài chính,1.585.660.836.067,1585660836067.0,dong,VNM_2024_hop_nhat_bctc.pdf,10,0.849,False,
+VNM,2024,hop_nhat,IS,22,Chi phí tài chính,428.238.548.859,428238548859.0,dong,VNM_2024_hop_nhat_bctc.pdf,10,0.849,False,
+VNM,2024,hop_nhat,IS,25,Chi phí bán hàng,13.357.706.796.806,13357706796806.0,dong,VNM_2024_hop_nhat_bctc.pdf,10,0.849,False,
+VNM,2024,hop_nhat,IS,26,Chi phí quản lý doanh nghiệp,1.827.916.838.987,1827916838987.0,dong,VNM_2024_hop_nhat_bctc.pdf,10,0.8,False,"các nguồn lệch nhau [1827916838087.0, 1827916838987.0]; chọn giá trị thỏa cân đối kế toán"
+VNM,2024,hop_nhat,IS,30,Lợi nhuận thuần từ hoạt động kinh doanh,11.593.977.638.387,11593977638387.0,dong,VNM_2024_hop_nhat_bctc.pdf,10,0.8,False,tên gốc khác từ điển (độ giống 0.00)
+VNM,2024,hop_nhat,IS,31,Thu nhập khác,230.631.678.594,230631678594.0,dong,VNM_2024_hop_nhat_bctc.pdf,10,0.849,False,
+VNM,2024,hop_nhat,IS,32,Chi phí khác,224.955.575.646,224955575646.0,dong,VNM_2024_hop_nhat_bctc.pdf,10,0.849,False,Khớp Fuzzy tên (1.00) với mã 32
+VNM,2024,hop_nhat,IS,40,Lợi nhuận khác,5.676.102.948,5676102948.0,dong,VNM_2024_hop_nhat_bctc.pdf,10,0.849,False,
+VNM,2024,hop_nhat,IS,50,Tổng lợi nhuận kế toán trước thuế,11.599.653.741.335,11599653741335.0,dong,VNM_2024_hop_nhat_bctc.pdf,10,0.849,False,
+VNM,2024,hop_nhat,IS,51,Chi phí thuế TNDN hiện hành,2.240.859.169.951,2240859169951.0,dong,VNM_2024_hop_nhat_bctc.pdf,10,0.849,False,
+VNM,2024,hop_nhat,IS,52,Chi phí thuế TNDN hoãn lại,(94.098.418.564),-94098418564.0,dong,VNM_2024_hop_nhat_bctc.pdf,10,0.849,False,
+VNM,2024,hop_nhat,IS,60,Lợi nhuận sau thuế thu nhập doanh nghiệp,9.452.892.989.948,9452892989948.0,dong,VNM_2024_hop_nhat_bctc.pdf,10,0.8,False,"tên gốc khác từ điển (độ giống 0.00); các nguồn lệch nhau [9452892089048.0, 9452892989948.0]; chọn giá trị thỏa cân đối kế toán"
+VNM,2024,hop_nhat,IS,61,LNST phân bổ cho chủ sở hữu công ty mẹ,9.392.310.356.250,9392310356250.0,dong,VNM_2024_hop_nhat_bctc.pdf,11,0.826,False,
+VNM,2024,hop_nhat,IS,62,LNST phân bổ cho cổ đông không kiểm soát,60.582.633.698,60582633698.0,dong,VNM_2024_hop_nhat_bctc.pdf,11,0.826,False,
+VNM,2024,hop_nhat,IS,70,Lãi cơ bản trên cổ phiếu,4.022,4022.0,dong,VNM_2024_hop_nhat_bctc.pdf,11,0.826,False,Khớp Fuzzy tên (0.96) với mã 70
+VNM,2024,hop_nhat,IS,20,Lợi nhuận gộp về bán hàng và cung cấp dịch vụ #2,25.590.176.323.124,25590176323124.0,dong,VNM_2025_hop_nhat_bctc.pdf,10,0.8,False,tên gốc khác từ điển (độ giống 0.30)
+VNM,2024,hop_nhat,IS,24,"Phần lãi hoặc lỗ trong công ty liên doanh, liên kết",32.002.663.848,32002663848.0,dong,VNM_2025_hop_nhat_bctc.pdf,10,0.837,False,
+VNM,2024,hop_nhat,CF,01,Lợi nhuận trước thuế,11.599.653.741.335,11599653741335.0,dong,VNM_2024_hop_nhat_bctc.pdf,12,0.87,False,
+VNM,2024,hop_nhat,CF,02,Khấu hao TSCĐ và BĐS ĐT,2.095.159.644.941,2095159644941.0,dong,VNM_2024_hop_nhat_bctc.pdf,12,0.87,False,
+VNM,2024,hop_nhat,CF,02,Khấu hao TSCĐ và BĐS ĐT #2,245.905.562.556,245905562556.0,dong,VNM_2024_hop_nhat_bctc.pdf,12,0.87,False,
+VNM,2024,hop_nhat,CF,03,Các khoản dự phòng,27.455.919.490,27455919490.0,dong,VNM_2024_hop_nhat_bctc.pdf,12,0.87,False,
+VNM,2024,hop_nhat,CF,05,"Lãi, lỗ từ hoạt động đầu tư",79.410.837.608,79410837608.0,dong,VNM_2024_hop_nhat_bctc.pdf,12,0.6,False,"các nguồn lệch nhau [-1335482745471.0, 79410837608.0]; không phân định được bằng cân đối, giữ nguồn ưu tiên"
+VNM,2024,hop_nhat,CF,05,"Lãi, lỗ từ hoạt động đầu tư #2",(1.414.893.583.079),-1414893583079.0,dong,VNM_2024_hop_nhat_bctc.pdf,12,0.6,False,"các nguồn lệch nhau [-1414893583079.0, -32002663848.0]; không phân định được bằng cân đối, giữ nguồn ưu tiên"
+VNM,2024,hop_nhat,CF,05,"Lãi, lỗ từ hoạt động đầu tư #3",(32.002.663.848),-32002663848.0,dong,VNM_2024_hop_nhat_bctc.pdf,12,0.87,False,
+VNM,2024,hop_nhat,CF,06,Chi phí lãi vay,279.424.561.295,279424561295.0,dong,VNM_2024_hop_nhat_bctc.pdf,12,0.87,False,
+VNM,2024,hop_nhat,CF,08,Lợi nhuận từ HĐKD trước thay đổi vốn lưu động,12.866.765.388.841,12866765388841.0,dong,VNM_2024_hop_nhat_bctc.pdf,12,0.87,False,
+VNM,2024,hop_nhat,CF,09,"Tăng, giảm các khoản phải thu",332.752.274.996,332752274996.0,dong,VNM_2024_hop_nhat_bctc.pdf,12,0.87,False,
+VNM,2024,hop_nhat,CF,10,"Tăng, giảm hàng tồn kho",(53.951.137.836),-53951137836.0,dong,VNM_2024_hop_nhat_bctc.pdf,12,0.87,False,
+VNM,2024,hop_nhat,CF,12,"Tăng, giảm chi phí trả trước",91.247.100.626,91247100626.0,dong,VNM_2024_hop_nhat_bctc.pdf,12,0.87,False,
+VNM,2024,hop_nhat,CF,14,Tiền lãi vay đã trả,(336.687.661.456),-336687661456.0,dong,VNM_2024_hop_nhat_bctc.pdf,12,0.87,False,
+VNM,2024,hop_nhat,CF,15,Thuế thu nhập doanh nghiệp đã nộp,(2.127.692.482.916),-2127692482916.0,dong,VNM_2024_hop_nhat_bctc.pdf,12,0.87,False,
+VNM,2024,hop_nhat,CF,17,Tiền chi khác cho hoạt động kinh doanh,(898.375.565.361),-898375565361.0,dong,VNM_2025_hop_nhat_bctc.pdf,12,0.849,False,
+VNM,2024,hop_nhat,CF,20,Lưu chuyển tiền thuần từ hoạt động kinh doanh,9.685.937.539.346,9685937539346.0,dong,VNM_2025_hop_nhat_bctc.pdf,12,0.8,False,"các nguồn lệch nhau [9685037539346.0, 9685937539346.0]; chọn giá trị thỏa cân đối kế toán"
+VNM,2024,hop_nhat,CF,25,Tiền chi đầu tư góp vốn vào đơn vị khác,-,0.0,dong,VNM_2024_hop_nhat_bctc.pdf,13,0.866,False,dấu gạch được hiểu là 0
+VNM,2024,hop_nhat,CF,26,Tiền thu hồi đầu tư góp vốn vào đơn vị khác,35.704.764.000,35704764000.0,dong,VNM_2024_hop_nhat_bctc.pdf,13,0.866,False,
+VNM,2024,hop_nhat,CF,27,"Tiền thu lãi cho vay, cổ tức và lợi nhuận được chia",1.473.078.193.247,1473078193247.0,dong,VNM_2024_hop_nhat_bctc.pdf,13,0.866,False,
+VNM,2024,hop_nhat,CF,31,"Tiền thu từ phát hành cổ phiếu, nhận vốn góp của chủ sở hữu",722.407.000.000,722407000000.0,dong,VNM_2024_hop_nhat_bctc.pdf,13,0.866,False,
+VNM,2024,hop_nhat,CF,33,Tiền thu từ đi vay,17.420.429.433.188,17420429433188.0,dong,VNM_2024_hop_nhat_bctc.pdf,13,0.866,False,
+VNM,2024,hop_nhat,CF,34,Tiền trả nợ gốc vay,(16.624.469.998.466),-16624469998466.0,dong,VNM_2024_hop_nhat_bctc.pdf,13,0.866,False,
+VNM,2024,hop_nhat,CF,36,"Cổ tức, lợi nhuận đã trả cho chủ sở hữu",(8.046.328.463.250),-8046328463250.0,dong,VNM_2024_hop_nhat_bctc.pdf,13,0.6,False,"các nguồn lệch nhau [-8159626672950.0, -8046328463250.0]; không phân định được bằng cân đối, giữ nguồn ưu tiên"
+VNM,2024,hop_nhat,CF,36,"Cổ tức, lợi nhuận đã trả cho chủ sở hữu #2",(113.298.209.700),-113298209700.0,dong,VNM_2024_hop_nhat_bctc.pdf,13,0.866,False,
+VNM,2024,hop_nhat,CF,30,Lưu chuyển tiền thuần từ hoạt động đầu tư,(6.641.260.238.228),-6641260238228.0,dong,VNM_2024_hop_nhat_bctc.pdf,13,0.6,False,"Khớp Fuzzy tên (0.88) với mã 30; các nguồn lệch nhau [-6641260238228.0, -3739092638543.0]; không phân định được bằng cân đối, giữ nguồn ưu tiên"
+VNM,2024,hop_nhat,CF,50,Lưu chuyển tiền thuần trong năm,(694.415.337.425),-694415337425.0,dong,VNM_2024_hop_nhat_bctc.pdf,14,0.832,False,
+VNM,2024,hop_nhat,CF,61,Ảnh hưởng của thay đổi tỷ giá hối đoái quy đổi ngoại tệ,672.483.875,672483875.0,dong,VNM_2024_hop_nhat_bctc.pdf,14,0.832,False,
+VNM,2024,hop_nhat,CF,62,Tiền và tương đương tiền đầu kỳ,7.659.225.700,7659225700.0,dong,VNM_2024_hop_nhat_bctc.pdf,14,0.832,False,
+VNM,2024,hop_nhat,CF,70,Tiền và tương đương tiền cuối năm,2225943732.075,,dong,VNM_2024_hop_nhat_bctc.pdf,14,0.0,True,"ngoài quy tắc nhóm 3 chữ số, coi là thập phân; số thập phân bất thường trong BCTC tính bằng đồng, coi là lỗi OCR"
+VNM,2024,hop_nhat,CF,11,"Tăng, giảm các khoản phải trả",(188.120.377.548),-188120377548.0,dong,VNM_2025_hop_nhat_bctc.pdf,12,0.849,False,
+VNM,2024,hop_nhat,CF,30,Lưu chuyển tiền thuần từ hoạt động đầu tư #2,(6.641.260.238.228),-6641260238228.0,dong,VNM_2025_hop_nhat_bctc.pdf,13,0.822,False,Khớp Fuzzy tên (0.84) với mã 30
+VNM,2024,hop_nhat,CF,60,Tiền và tương đương tiền đầu kỳ,2.912.027.359.925,2912027359925.0,dong,VNM_2025_hop_nhat_bctc.pdf,14,0.8,False,
+VNM,2025,hop_nhat,BS,100,Tài sản ngắn hạn,36.261.180.908.033,36261180908033.0,dong,VNM_2025_hop_nhat_bctc.pdf,7,0.854,False,
+VNM,2025,hop_nhat,BS,110,Tiền và các khoản tương đương tiền,"1,794,879.718.871",1794879718871.0,dong,VNM_2025_hop_nhat_bctc.pdf,7,0.6,False,"dấu phân cách lẫn lộn, coi tất cả là phân cách hàng nghìn; Khớp Fuzzy tên (0.88) với mã 110"
+VNM,2025,hop_nhat,BS,111,Tiền,1.630.8709.718.871,16308709718871.0,dong,VNM_2025_hop_nhat_bctc.pdf,7,0.854,False,
+VNM,2025,hop_nhat,BS,112,Các khoản tương đương tiền,164.000.000.000,164000000000.0,dong,VNM_2025_hop_nhat_bctc.pdf,7,0.854,False,
+VNM,2025,hop_nhat,BS,120,Đầu tư tài chính ngắn hạn,"21,334.863.600.460",21334863600460.0,dong,VNM_2025_hop_nhat_bctc.pdf,7,0.6,False,"dấu phân cách lẫn lộn, coi tất cả là phân cách hàng nghìn"
+VNM,2025,hop_nhat,BS,121,Chứng khoán kinh doanh,1.288.677.349,1288677349.0,dong,VNM_2025_hop_nhat_bctc.pdf,7,0.854,False,
+VNM,2025,hop_nhat,BS,123,Đầu tư nắm giữ đến ngày đáo hạn,21354.423.944.404,,dong,VNM_2025_hop_nhat_bctc.pdf,7,0.0,True,"Tự động gộp chuỗi số bị dính dấu phân cách OCR; Khớp Fuzzy tên (0.85) với mã 123; chuỗi số bị OCR dính dấu, không tin cậy nên không dùng"
+VNM,2025,hop_nhat,BS,130,Các khoản phải thu ngắn hạn,6.027.719.081.073,6027719081073.0,dong,VNM_2025_hop_nhat_bctc.pdf,7,0.854,False,
+VNM,2025,hop_nhat,BS,131,Phải thu ngắn hạn của khách hàng,4.701.653.413.423,4701653413423.0,dong,VNM_2025_hop_nhat_bctc.pdf,7,0.854,False,
+VNM,2025,hop_nhat,BS,132,Trả trước cho người bán ngắn hạn,443.955.080.617,443955080617.0,dong,VNM_2025_hop_nhat_bctc.pdf,7,0.854,False,
+VNM,2025,hop_nhat,BS,136,Phải thu ngắn hạn khác,915.887.527.352,915887527352.0,dong,VNM_2025_hop_nhat_bctc.pdf,7,0.854,False,
+VNM,2025,hop_nhat,BS,216,Dự phòng phải thu dài hạn khó đòi,23.255.275.322,23255275322.0,dong,VNM_2025_hop_nhat_bctc.pdf,8,0.8,False,"các nguồn lệch nhau [-33776940319.0, 23255275322.0]; chọn giá trị thỏa cân đối kế toán"
+VNM,2025,hop_nhat,BS,140,Hàng tồn kho,6.839.279.842.936,6839279842936.0,dong,VNM_2025_hop_nhat_bctc.pdf,7,0.854,False,
+VNM,2025,hop_nhat,BS,141,Hàng tồn kho,6.897.878.201.557,6897878201557.0,dong,VNM_2025_hop_nhat_bctc.pdf,7,0.854,False,
+VNM,2025,hop_nhat,BS,149,Dự phòng giảm giá hàng tồn kho,(58.598.358.621),-58598358621.0,dong,VNM_2025_hop_nhat_bctc.pdf,7,0.854,False,
+VNM,2025,hop_nhat,BS,150,Tài sản ngắn hạn khác,244.438.664.693,244438664693.0,dong,VNM_2025_hop_nhat_bctc.pdf,7,0.854,False,
+VNM,2025,hop_nhat,BS,151,Chi phí trả trước ngắn hạn,150.006.422.830,150006422830.0,dong,VNM_2025_hop_nhat_bctc.pdf,7,0.854,False,
+VNM,2025,hop_nhat,BS,152,Thuế GTGT được khấu trừ,64.351.825.929,64351825929.0,dong,VNM_2025_hop_nhat_bctc.pdf,7,0.854,False,
+VNM,2025,hop_nhat,BS,200,Tài sản dài hạn,17.051.189.809.268,17051189809268.0,dong,VNM_2025_hop_nhat_bctc.pdf,8,0.846,False,
+VNM,2025,hop_nhat,BS,210,Các khoản phải thu dài hạn,23.255.275.322,23255275322.0,dong,VNM_2025_hop_nhat_bctc.pdf,8,0.846,False,
+VNM,2025,hop_nhat,BS,220,Tài sản cố định,12.648.916.412.221,12648916412221.0,dong,VNM_2025_hop_nhat_bctc.pdf,8,0.846,False,
+VNM,2025,hop_nhat,BS,221,Tài sản cố định hữu hình,11.618.118.961.976,11618118961976.0,dong,VNM_2025_hop_nhat_bctc.pdf,8,0.846,False,
+VNM,2025,hop_nhat,BS,222,Nguyên giá TSCĐ hữu hình,34.581.520.458.638,34581520458638.0,dong,VNM_2025_hop_nhat_bctc.pdf,8,0.846,False,
+VNM,2025,hop_nhat,BS,223,Hao mòn lũy kế TSCĐ hữu hình,(22.963.401.496.662),-22963401496662.0,dong,VNM_2025_hop_nhat_bctc.pdf,8,0.846,False,
+VNM,2025,hop_nhat,BS,227,Tài sản cố định vô hình,1.030.797.450.245,1030797450245.0,dong,VNM_2025_hop_nhat_bctc.pdf,8,0.846,False,
+VNM,2025,hop_nhat,BS,228,Nguyên giá TSCĐ vô hình,1.545.930.249.660,1545930249660.0,dong,VNM_2025_hop_nhat_bctc.pdf,8,0.846,False,
+VNM,2025,hop_nhat,BS,229,Hao mòn lũy kế TSCĐ vô hình,(315.132.799.415),-315132799415.0,dong,VNM_2025_hop_nhat_bctc.pdf,8,0.846,False,
+VNM,2025,hop_nhat,BS,230,Bất động sản đầu tư,51.780.183.216,51780183216.0,dong,VNM_2025_hop_nhat_bctc.pdf,8,0.84,False,Khớp Fuzzy tên (0.84) với mã 230
+VNM,2025,hop_nhat,BS,240,Tài sản dở dang dài hạn,1.320.803.519.138,1320803519138.0,dong,VNM_2025_hop_nhat_bctc.pdf,8,0.846,False,
+VNM,2025,hop_nhat,BS,241,"Chi phí sản xuất, kinh doanh dở dang dài hạn",449.020.626.377,449020626377.0,dong,VNM_2025_hop_nhat_bctc.pdf,8,0.8,False,tên gốc khác từ điển (độ giống 0.28)
+VNM,2025,hop_nhat,BS,242,Chi phí xây dựng cơ bản dở dang,871.782.892.761,871782892761.0,dong,VNM_2025_hop_nhat_bctc.pdf,8,0.846,False,
+VNM,2025,hop_nhat,BS,250,Đầu tư tài chính dài hạn,957.072.946.110,957072946110.0,dong,VNM_2025_hop_nhat_bctc.pdf,8,0.846,False,
+VNM,2025,hop_nhat,BS,253,Đầu tư góp vốn vào đơn vị khác,94.578.411.081,94578411081.0,dong,VNM_2025_hop_nhat_bctc.pdf,8,0.846,False,Khớp Fuzzy tên (0.85) với mã 253
+VNM,2025,hop_nhat,BS,254,Đầu tư nắm giữ đến ngày đáo hạn dài hạn,(23.983.512.327),-23983512327.0,dong,VNM_2025_hop_nhat_bctc.pdf,8,0.8,False,tên gốc khác từ điển (độ giống 0.30)
+VNM,2025,hop_nhat,BS,255,Dự phòng tổn thất đầu tư tài chính dài hạn,375.293.977.732,375293977732.0,dong,VNM_2025_hop_nhat_bctc.pdf,8,0.846,False,
+VNM,2025,hop_nhat,BS,260,Tài sản dài hạn khác,2.049.361.473.261,2049361473261.0,dong,VNM_2025_hop_nhat_bctc.pdf,8,0.846,False,
+VNM,2025,hop_nhat,BS,261,Chi phí trả trước dài hạn,1.104.735.884.690,1104735884690.0,dong,VNM_2025_hop_nhat_bctc.pdf,8,0.846,False,Khớp Fuzzy tên (0.85) với mã 261
+VNM,2025,hop_nhat,BS,262,Tài sản thuế thu nhập hoãn lại,115.261.492.741,115261492741.0,dong,VNM_2025_hop_nhat_bctc.pdf,8,0.846,False,
+VNM,2025,hop_nhat,BS,270,Tổng cộng tài sản,53.312.370.717.301,53312370717301.0,dong,VNM_2025_hop_nhat_bctc.pdf,8,0.846,False,
+VNM,2025,hop_nhat,BS,300,Nợ phải trả,18.829.355.431.194,18829355431194.0,dong,VNM_2025_hop_nhat_bctc.pdf,9,0.799,False,
+VNM,2025,hop_nhat,BS,310,Nợ ngắn hạn,18.520.286.019.795,18520286019795.0,dong,VNM_2025_hop_nhat_bctc.pdf,9,0.799,False,
+VNM,2025,hop_nhat,BS,312,Người mua trả tiền trước ngắn hạn,253.080.586.375,253080586375.0,dong,VNM_2025_hop_nhat_bctc.pdf,9,0.799,False,
+VNM,2025,hop_nhat,BS,313,Thuế và các khoản phải nộp Nhà nước,1.803.999.103453,,dong,VNM_2025_hop_nhat_bctc.pdf,9,0.0,True,"Tự động gộp chuỗi số bị dính dấu phân cách OCR; chuỗi số bị OCR dính dấu, không tin cậy nên không dùng"
+VNM,2025,hop_nhat,BS,314,Phải trả người lao động,321.578.564.134,321578564134.0,dong,VNM_2025_hop_nhat_bctc.pdf,9,0.799,False,
+VNM,2025,hop_nhat,BS,318,Phải trả nội bộ ngắn hạn,-,0.0,dong,VNM_2025_hop_nhat_bctc.pdf,9,0.799,False,dấu gạch được hiểu là 0
+VNM,2025,hop_nhat,BS,321,Phải trả ngắn hạn khác,15.062.839.525,15062839525.0,dong,VNM_2025_hop_nhat_bctc.pdf,9,0.799,False,
+VNM,2025,hop_nhat,BS,322,Dự phòng phải trả ngắn hạn,953.046.624.309,953046624309.0,dong,VNM_2025_hop_nhat_bctc.pdf,9,0.799,False,
+VNM,2025,hop_nhat,BS,330,Nợ dài hạn,309.069.411.399,309069411399.0,dong,VNM_2025_hop_nhat_bctc.pdf,9,0.799,False,
+VNM,2025,hop_nhat,BS,337,Phải trả dài hạn khác,614.465.489,614465489.0,dong,VNM_2025_hop_nhat_bctc.pdf,9,0.799,False,
+VNM,2025,hop_nhat,BS,338,Vay và nợ thuê tài chính dài hạn,62.907.826.150,62907826150.0,dong,VNM_2025_hop_nhat_bctc.pdf,9,0.799,False,
+VNM,2025,hop_nhat,BS,341,Trái phiếu phát hành dài hạn,245.547.119.760,245547119760.0,dong,VNM_2025_hop_nhat_bctc.pdf,9,0.799,False,
+VNM,2025,hop_nhat,BS,400,Vốn chủ sở hữu,34.483.015.286.107,34483015286107.0,dong,VNM_2025_hop_nhat_bctc.pdf,9,0.799,False,
+VNM,2025,hop_nhat,BS,410,Vốn chủ sở hữu,34.483.015.286.107,34483015286107.0,dong,VNM_2025_hop_nhat_bctc.pdf,9,0.799,False,
+VNM,2025,hop_nhat,BS,412,Thặng dư vốn cổ phần,34.110.709.700,34110709700.0,dong,VNM_2025_hop_nhat_bctc.pdf,9,0.799,False,
+VNM,2025,hop_nhat,BS,414,Cổ phiếu quỹ,746.826.728.845,746826728845.0,dong,VNM_2025_hop_nhat_bctc.pdf,9,0.799,False,tên gốc khác từ điển (độ giống 0.33)
+VNM,2025,hop_nhat,BS,417,Quỹ khác thuộc vốn chủ sở hữu,403.591.671.521,403591671521.0,dong,VNM_2025_hop_nhat_bctc.pdf,9,0.799,False,
+VNM,2025,hop_nhat,BS,418,Lợi nhuận sau thuế chưa phân phối,78.722.924.597,78722924597.0,dong,VNM_2025_hop_nhat_bctc.pdf,9,0.799,False,
+VNM,2025,hop_nhat,BS,418,Lợi nhuận sau thuế chưa phân phối #2,8.522.576.422.223,8522576422223.0,dong,VNM_2025_hop_nhat_bctc.pdf,9,0.799,False,Khớp Fuzzy tên (1.00) với mã 418
+VNM,2025,hop_nhat,BS,429,Lợi ích cổ đông không kiểm soát,3.797.632.379.221,3797632379221.0,dong,VNM_2025_hop_nhat_bctc.pdf,9,0.799,False,
+VNM,2025,hop_nhat,BS,440,Tổng cộng nguồn vốn,53.312.370.717.301,53312370717301.0,dong,VNM_2025_hop_nhat_bctc.pdf,9,0.799,False,
+VNM,2025,hop_nhat,IS,01,Doanh thu bán hàng và cung cấp dịch vụ,63.723.520.008.574,63723520008574.0,dong,VNM_2025_hop_nhat_bctc.pdf,10,0.837,False,
+VNM,2025,hop_nhat,IS,02,Các khoản giảm trừ doanh thu,777.633.252.347,777633252347.0,dong,VNM_2025_hop_nhat_bctc.pdf,10,0.837,False,Khớp Fuzzy tên (0.89) với mã 02
+VNM,2025,hop_nhat,IS,10,Doanh thu thuần về bán hàng và cung cấp dịch vụ,63.045.886.756.227,63045886756227.0,dong,VNM_2025_hop_nhat_bctc.pdf,10,0.837,False,
+VNM,2025,hop_nhat,IS,20,Lợi nhuận gộp về bán hàng và cung cấp dịch vụ,37436.412.561.096,,dong,VNM_2025_hop_nhat_bctc.pdf,10,0.0,True,"Tự động gộp chuỗi số bị dính dấu phân cách OCR; Khớp Fuzzy tên (0.82) với mã 20; chuỗi số bị OCR dính dấu, không tin cậy nên không dùng"
+VNM,2025,hop_nhat,IS,20,Lợi nhuận gộp về bán hàng và cung cấp dịch vụ #2,26.209.474.194.531,26209474194531.0,dong,VNM_2025_hop_nhat_bctc.pdf,10,0.8,False,tên gốc khác từ điển (độ giống 0.30)
+VNM,2025,hop_nhat,IS,21,Doanh thu hoạt động tài chính,1.496.851.902.188,1496851902188.0,dong,VNM_2025_hop_nhat_bctc.pdf,10,0.837,False,
+VNM,2025,hop_nhat,IS,22,Chi phí tài chính,350.234.100.207,350234100207.0,dong,VNM_2025_hop_nhat_bctc.pdf,10,0.837,False,
+VNM,2025,hop_nhat,IS,24,"Phần lãi hoặc lỗ trong công ty liên doanh, liên kết",(150.558.017.656),-150558017656.0,dong,VNM_2025_hop_nhat_bctc.pdf,10,0.837,False,
+VNM,2025,hop_nhat,IS,25,Chi phí bán hàng,13.641.689.163.684,13641689163684.0,dong,VNM_2025_hop_nhat_bctc.pdf,10,0.8,False,Khớp Fuzzy tên (0.80) với mã 25
+VNM,2025,hop_nhat,IS,26,Chi phí quản lý doanh nghiệp,1.904.069.825.709,1904069825709.0,dong,VNM_2025_hop_nhat_bctc.pdf,10,0.837,False,Khớp Fuzzy tên (0.85) với mã 26
+VNM,2025,hop_nhat,IS,30,Lợi nhuận thuần từ hoạt động kinh doanh,11.659.774.989.463,11659774989463.0,dong,VNM_2025_hop_nhat_bctc.pdf,10,0.8,False,tên gốc khác từ điển (độ giống 0.23)
+VNM,2025,hop_nhat,IS,40,Lợi nhuận khác,(9.789.764.525),-9789764525.0,dong,VNM_2025_hop_nhat_bctc.pdf,10,0.837,False,
+VNM,2025,hop_nhat,IS,50,Tổng lợi nhuận kế toán trước thuế,11.649.985.224.938,11649985224938.0,dong,VNM_2025_hop_nhat_bctc.pdf,10,0.837,False,
+VNM,2025,hop_nhat,IS,51,Chi phí thuế TNDN hiện hành,2.273.285.867.720,2273285867720.0,dong,VNM_2025_hop_nhat_bctc.pdf,10,0.837,False,
+VNM,2025,hop_nhat,IS,52,Chi phí thuế TNDN hoãn lại,(36.890.375.251),-36890375251.0,dong,VNM_2025_hop_nhat_bctc.pdf,10,0.837,False,
+VNM,2025,hop_nhat,IS,60,Lợi nhuận sau thuế thu nhập doanh nghiệp,9.413.589.732.469,9413589732469.0,dong,VNM_2025_hop_nhat_bctc.pdf,10,0.8,False,tên gốc khác từ điển (độ giống 0.00)
+VNM,2025,hop_nhat,IS,61,LNST phân bổ cho chủ sở hữu công ty mẹ,9.410.201.646.692,9410201646692.0,dong,VNM_2025_hop_nhat_bctc.pdf,11,0.823,False,
+VNM,2025,hop_nhat,IS,62,LNST phân bổ cho cổ đông không kiểm soát,3.388.085.777,3388085777.0,dong,VNM_2025_hop_nhat_bctc.pdf,11,0.823,False,
+VNM,2025,hop_nhat,IS,70,Lãi cơ bản trên cổ phiếu,4.028,4028.0,dong,VNM_2025_hop_nhat_bctc.pdf,11,0.823,False,Khớp Fuzzy tên (0.84) với mã 70
+VNM,2025,hop_nhat,CF,01,Lợi nhuận trước thuế,11.649.985.224.938,11649985224938.0,dong,VNM_2025_hop_nhat_bctc.pdf,12,0.849,False,Khớp Fuzzy tên (1.00) với mã 01
+VNM,2025,hop_nhat,CF,02,Khấu hao TSCĐ và BĐS ĐT,2.116.245.292.358,2116245292358.0,dong,VNM_2025_hop_nhat_bctc.pdf,12,0.849,False,
+VNM,2025,hop_nhat,CF,03,Các khoản dự phòng,63.666.536.783,63666536783.0,dong,VNM_2025_hop_nhat_bctc.pdf,12,0.849,False,
+VNM,2025,hop_nhat,CF,05,"Lãi, lỗ từ hoạt động đầu tư",(1.330.211.074.324),-1330211074324.0,dong,VNM_2025_hop_nhat_bctc.pdf,12,0.849,False,
+VNM,2025,hop_nhat,CF,05,"Lãi, lỗ từ hoạt động đầu tư #2",150.558.017.656,150558017656.0,dong,VNM_2025_hop_nhat_bctc.pdf,12,0.849,False,
+VNM,2025,hop_nhat,CF,06,Chi phí lãi vay,325.804.350.407,325804350407.0,dong,VNM_2025_hop_nhat_bctc.pdf,12,0.849,False,
+VNM,2025,hop_nhat,CF,08,Lợi nhuận từ HĐKD trước thay đổi vốn lưu động,"13.229,023.342.979",13229023342979.0,dong,VNM_2025_hop_nhat_bctc.pdf,12,0.6,False,"dấu phân cách lẫn lộn, coi tất cả là phân cách hàng nghìn"
+VNM,2025,hop_nhat,CF,09,"Tăng, giảm các khoản phải thu",136.261.036.214,136261036214.0,dong,VNM_2025_hop_nhat_bctc.pdf,12,0.849,False,
+VNM,2025,hop_nhat,CF,10,"Tăng, giảm hàng tồn kho",(1.689.559.253.003),-1689559253003.0,dong,VNM_2025_hop_nhat_bctc.pdf,12,0.849,False,
+VNM,2025,hop_nhat,CF,11,"Tăng, giảm các khoản phải trả",(197.094.749.141),-197094749141.0,dong,VNM_2025_hop_nhat_bctc.pdf,12,0.849,False,
+VNM,2025,hop_nhat,CF,12,"Tăng, giảm chi phí trả trước",(217.268.856.599),-217268856599.0,dong,VNM_2025_hop_nhat_bctc.pdf,12,0.849,False,
+VNM,2025,hop_nhat,CF,14,Tiền lãi vay đã trả,(311.507.363.285),-311507363285.0,dong,VNM_2025_hop_nhat_bctc.pdf,12,0.849,False,
+VNM,2025,hop_nhat,CF,15,Thuế thu nhập doanh nghiệp đã nộp,(1.536.124.518.348),-1536124518348.0,dong,VNM_2025_hop_nhat_bctc.pdf,12,0.849,False,
+VNM,2025,hop_nhat,CF,17,Tiền chi khác cho hoạt động kinh doanh,(745.592.590.297),-745592590297.0,dong,VNM_2025_hop_nhat_bctc.pdf,12,0.849,False,
+VNM,2025,hop_nhat,CF,20,Lưu chuyển tiền thuần từ hoạt động kinh doanh,8.668.137.048.520,8668137048520.0,dong,VNM_2025_hop_nhat_bctc.pdf,12,0.849,False,
+VNM,2025,hop_nhat,CF,25,Tiền chi đầu tư góp vốn vào đơn vị khác,(62.898.220.000),-62898220000.0,dong,VNM_2025_hop_nhat_bctc.pdf,13,0.8,False,tên gốc khác từ điển (độ giống 0.18)
+VNM,2025,hop_nhat,CF,26,Tiền thu hồi đầu tư góp vốn vào đơn vị khác,21.978.316.000,21978316000.0,dong,VNM_2025_hop_nhat_bctc.pdf,13,0.822,False,
+VNM,2025,hop_nhat,CF,27,"Tiền thu lãi cho vay, cổ tức và lợi nhuận được chia",1.428.883.820.811,1428883820811.0,dong,VNM_2025_hop_nhat_bctc.pdf,13,0.822,False,
+VNM,2025,hop_nhat,CF,30,Lưu chuyển tiền thuần từ hoạt động đầu tư,1.976.101215.676,,dong,VNM_2025_hop_nhat_bctc.pdf,13,0.0,True,"Tự động gộp chuỗi số bị dính dấu phân cách OCR; tên gốc khác từ điển (độ giống 0.00); chuỗi số bị OCR dính dấu, không tin cậy nên không dùng"
+VNM,2025,hop_nhat,CF,31,"Tiền thu từ phát hành cổ phiếu, nhận vốn góp của chủ sở hữu",7.200.000.000,7200000000.0,dong,VNM_2025_hop_nhat_bctc.pdf,13,0.822,False,
+VNM,2025,hop_nhat,CF,33,Tiền thu từ đi vay,19.498.782.774.514,19498782774514.0,dong,VNM_2025_hop_nhat_bctc.pdf,13,0.822,False,
+VNM,2025,hop_nhat,CF,36,"Cổ tức, lợi nhuận đã trả cho chủ sở hữu","(11.264.484,596.250)",-11264484596250.0,dong,VNM_2025_hop_nhat_bctc.pdf,13,0.6,False,"dấu phân cách lẫn lộn, coi tất cả là phân cách hàng nghìn"
+VNM,2025,hop_nhat,CF,30,Lưu chuyển tiền thuần từ hoạt động đầu tư #2,(11.081.926.065337),,dong,VNM_2025_hop_nhat_bctc.pdf,13,0.0,True,"Tự động gộp chuỗi số bị dính dấu phân cách OCR; Khớp Fuzzy tên (0.84) với mã 30; chuỗi số bị OCR dính dấu, không tin cậy nên không dùng"
+VNM,2025,hop_nhat,CF,50,Lưu chuyển tiền thuần trong năm,(437.687.801.141),-437687801141.0,dong,VNM_2025_hop_nhat_bctc.pdf,14,0.8,False,
+VNM,2025,hop_nhat,CF,60,Tiền và tương đương tiền đầu kỳ,"2.225,943.732.075",2225943732075.0,dong,VNM_2025_hop_nhat_bctc.pdf,14,0.6,False,"dấu phân cách lẫn lộn, coi tất cả là phân cách hàng nghìn"
+VNM,2025,hop_nhat,CF,61,Ảnh hưởng của thay đổi tỷ giá hối đoái quy đổi ngoại tệ,(59.814.324),-59814324.0,dong,VNM_2025_hop_nhat_bctc.pdf,14,0.8,False,
+VNM,2025,hop_nhat,CF,62,Tiền và tương đương tiền đầu kỳ,6.683.602.261,6683602261.0,dong,VNM_2025_hop_nhat_bctc.pdf,14,0.8,False,
+FPT,2022,hop_nhat,BS,141,,,2141118039562.0,dong,FPT_2023_hop_nhat_bctc.pdf,9,0.5,False,suy luận từ đẳng thức kế toán (không đọc được từ báo cáo)
+FPT,2022,hop_nhat,BS,221,,,10714231138520.0,dong,FPT_2023_hop_nhat_bctc.pdf,9,0.5,False,suy luận từ đẳng thức kế toán (không đọc được từ báo cáo)
+FPT,2022,hop_nhat,BS,421a,,,4103787447601.0,dong,FPT_2023_hop_nhat_bctc.pdf,9,0.5,False,suy luận từ đẳng thức kế toán (không đọc được từ báo cáo)
+FPT,2023,hop_nhat,IS,01,,,52625174861333.0,dong,FPT_2023_hop_nhat_bctc.pdf,13,0.5,False,suy luận từ đẳng thức kế toán (không đọc được từ báo cáo)
+FPT,2025,hop_nhat,BS,270,,,88141991634625.0,dong,FPT_2025_hop_nhat_bctc.pdf,8,0.5,False,suy luận từ đẳng thức kế toán (không đọc được từ báo cáo)
+FPT,2025,hop_nhat,BS,421a,,,7366782215178.0,dong,FPT_2025_hop_nhat_bctc.pdf,8,0.5,False,suy luận từ đẳng thức kế toán (không đọc được từ báo cáo)
+FPT,2025,hop_nhat,IS,60,,,11232339450734.0,dong,FPT_2025_hop_nhat_bctc.pdf,12,0.5,False,suy luận từ đẳng thức kế toán (không đọc được từ báo cáo)
+VNM,2022,hop_nhat,BS,228,,,1353423614905.0,dong,VNM_2023_hop_nhat_bctc.pdf,7,0.5,False,suy luận từ đẳng thức kế toán (không đọc được từ báo cáo)
+VNM,2022,hop_nhat,BS,123,,,17412895973430.0,dong,VNM_2023_hop_nhat_bctc.pdf,7,0.5,False,suy luận từ đẳng thức kế toán (không đọc được từ báo cáo)
+VNM,2022,hop_nhat,BS,311,,,4284158390163.0,dong,VNM_2023_hop_nhat_bctc.pdf,7,0.5,False,suy luận từ đẳng thức kế toán (không đọc được từ báo cáo)
+VNM,2022,hop_nhat,BS,411,,,24162177967746.0,dong,VNM_2023_hop_nhat_bctc.pdf,7,0.5,False,suy luận từ đẳng thức kế toán (không đọc được từ báo cáo)
+VNM,2022,hop_nhat,CF,20,,,8827273176516.0,dong,VNM_2023_hop_nhat_bctc.pdf,12,0.5,False,suy luận từ đẳng thức kế toán (không đọc được từ báo cáo)
+VNM,2022,hop_nhat,CF,70,,,2301672682503.0,dong,VNM_2023_hop_nhat_bctc.pdf,12,0.5,False,suy luận từ đẳng thức kế toán (không đọc được từ báo cáo)
+VNM,2022,hop_nhat,IS,31,,,289021799127.0,dong,VNM_2023_hop_nhat_bctc.pdf,10,0.5,False,suy luận từ đẳng thức kế toán (không đọc được từ báo cáo)
+VNM,2022,hop_nhat,IS,60,,,8577572319708.0,dong,VNM_2023_hop_nhat_bctc.pdf,10,0.5,False,suy luận từ đẳng thức kế toán (không đọc được từ báo cáo)
+VNM,2022,hop_nhat,IS,61,,,8516020694342.0,dong,VNM_2023_hop_nhat_bctc.pdf,10,0.5,False,suy luận từ đẳng thức kế toán (không đọc được từ báo cáo)
+VNM,2024,hop_nhat,CF,40,,,-3739092638543.0,dong,VNM_2024_hop_nhat_bctc.pdf,12,0.5,False,suy luận từ đẳng thức kế toán (không đọc được từ báo cáo)
+VNM,2024,hop_nhat,CF,70,,,2225943732075.0,dong,VNM_2024_hop_nhat_bctc.pdf,12,0.5,False,suy luận từ đẳng thức kế toán (không đọc được từ báo cáo)
+VNM,2024,hop_nhat,IS,11,,,36192433205321.0,dong,VNM_2024_hop_nhat_bctc.pdf,10,0.5,False,suy luận từ đẳng thức kế toán (không đọc được từ báo cáo)
+VNM,2025,hop_nhat,BS,123,,,21333574923111.0,dong,VNM_2025_hop_nhat_bctc.pdf,7,0.5,False,suy luận từ đẳng thức kế toán (không đọc được từ báo cáo)
+VNM,2025,hop_nhat,BS,252,,,511184069624.0,dong,VNM_2025_hop_nhat_bctc.pdf,7,0.5,False,suy luận từ đẳng thức kế toán (không đọc được từ báo cáo)
+VNM,2025,hop_nhat,BS,311,,,16977517405452.0,dong,VNM_2025_hop_nhat_bctc.pdf,7,0.5,False,suy luận từ đẳng thức kế toán (không đọc được từ báo cáo)
+VNM,2025,hop_nhat,CF,70,,,1794879718871.0,dong,VNM_2025_hop_nhat_bctc.pdf,12,0.5,False,suy luận từ đẳng thức kế toán (không đọc được từ báo cáo)
+VNM,2025,hop_nhat,CF,30,,,1387963916811.0,dong,VNM_2025_hop_nhat_bctc.pdf,12,0.5,False,suy luận từ đẳng thức kế toán (không đọc được từ báo cáo)
+VNM,2025,hop_nhat,IS,11,,,36836412561696.0,dong,VNM_2025_hop_nhat_bctc.pdf,10,0.5,False,suy luận từ đẳng thức kế toán (không đọc được từ báo cáo)

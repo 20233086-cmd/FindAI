@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 650" role="img" aria-labelledby="title desc">
+  <title id="title">FinAI friendly robot</title>
+  <desc id="desc">A friendly white and blue futuristic robot facing forward, with animated blinking cyan eyes.</desc>
+  <defs>
+    <linearGradient id="shell" x1="250" y1="90" x2="650" y2="570" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ffffff"/><stop offset=".42" stop-color="#dceeff"/><stop offset=".78" stop-color="#8dbde9"/><stop offset="1" stop-color="#3978b8"/>
+    </linearGradient>
+    <linearGradient id="shellSide" x1="300" y1="170" x2="620" y2="500" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#eafaff"/><stop offset=".5" stop-color="#78b9ed"/><stop offset="1" stop-color="#174d88"/>
+    </linearGradient>
+    <linearGradient id="face" x1="320" y1="190" x2="580" y2="390" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#102c50"/><stop offset=".55" stop-color="#07182e"/><stop offset="1" stop-color="#020d1e"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="300" y1="100" x2="600" y2="560" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8ffaff"/><stop offset=".45" stop-color="#25baff"/><stop offset="1" stop-color="#0756b5"/>
+    </linearGradient>
+    <radialGradient id="halo"><stop stop-color="#39caff" stop-opacity=".3"/><stop offset="1" stop-color="#39caff" stop-opacity="0"/></radialGradient>
+    <filter id="shadow" x="100" y="30" width="700" height="620" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="5" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .eye { transform-box: fill-box; transform-origin: center; animation: blink 5s infinite; }
+      .eye.right { animation-delay: .12s; }
+      .eye-glow { filter: url(#glow); }
+      @keyframes blink {
+        0%, 42%, 46%, 82%, 86%, 100% { transform: scaleY(1); }
+        44%, 84% { transform: scaleY(.08); }
+      }
+      @media (prefers-reduced-motion: reduce) { .eye { animation: none; } }
+    </style>
+  </defs>
+
+  <!-- Soft, clean technology backdrop -->
+  <ellipse cx="450" cy="350" rx="370" ry="300" fill="url(#halo)"/>
+  <g opacity=".18" stroke="#4bb9ef" stroke-width="2" fill="none">
+    <path d="M65 490H835M110 535H790M165 580H735"/>
+    <path d="M145 150V500M205 105V520M755 130V500M695 105V520"/>
+    <rect x="75" y="205" width="135" height="82" rx="13"/>
+    <path d="M95 265l25-25 18 12 28-35 25 16"/>
+    <rect x="690" y="185" width="135" height="95" rx="13"/>
+    <path d="M710 255v-25h17v25m12 0v-42h17v42m12 0v-58h17v58"/>
+  </g>
+  <ellipse cx="450" cy="584" rx="205" ry="30" fill="#168bd4" opacity=".18" filter="url(#shadow)"/>
+
+  <!-- Neck -->
+  <path d="M385 435h130l20 72q-85 45-170 0z" fill="#102e50"/>
+  <path d="M399 447h102l12 43q-63 26-126 0z" fill="url(#shellSide)" stroke="#9beaff" stroke-width="3"/>
+  <path d="M410 489h80" stroke="#23d8ff" stroke-width="5" stroke-linecap="round" filter="url(#glow)"/>
+
+  <!-- Shoulder and torso -->
+  <path d="M275 570q12-108 105-126h140q93 18 105 126l-25 54H300z" fill="url(#shell)" stroke="#a8dfff" stroke-width="5"/>
+  <path d="M315 540q22-72 83-80h104q61 8 83 80" fill="none" stroke="#ffffff" stroke-width="9" opacity=".75"/>
+  <path d="M342 567q108-28 216 0" stroke="#2b9ee9" stroke-width="4" opacity=".55"/>
+  <rect x="383" y="515" width="134" height="74" rx="18" fill="#f4fbff" stroke="#8bc9f4" stroke-width="3"/>
+  <path d="M410 561v-13h17v13m10 0v-25h17v25m10 0v-37h17v37" fill="#1688e8"/>
+  <path d="M407 544l27-15 18 4 32-28" fill="none" stroke="#0875d4" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M480 505l4 0-1 15" fill="none" stroke="#0875d4" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Arms -->
+  <path d="M285 472q-46 6-67 52l-20 62q-4 19 16 25l31 8q17 3 25-14l34-77" fill="url(#shellSide)" stroke="#a4ddff" stroke-width="5"/>
+  <path d="M615 472q46 6 67 52l20 62q4 19-16 25l-31 8q-17 3-25-14l-34-77" fill="url(#shellSide)" stroke="#a4ddff" stroke-width="5"/>
+  <path d="M221 532l-10 35m468-35l10 35" stroke="#27baff" stroke-width="7" stroke-linecap="round"/>
+
+  <!-- Head side modules -->
+  <rect x="258" y="208" width="64" height="145" rx="25" fill="url(#shellSide)" stroke="#b7e8ff" stroke-width="5"/>
+  <rect x="578" y="208" width="64" height="145" rx="25" fill="url(#shellSide)" stroke="#b7e8ff" stroke-width="5"/>
+  <rect x="270" y="245" width="39" height="70" rx="16" fill="#123e70" stroke="#4ccfff" stroke-width="3"/>
+  <rect x="591" y="245" width="39" height="70" rx="16" fill="#123e70" stroke="#4ccfff" stroke-width="3"/>
+  <path d="M279 265v30m342-30v30" stroke="#4deaff" stroke-width="5" stroke-linecap="round" filter="url(#glow)"/>
+
+  <!-- Head shell -->
+  <path d="M300 190q0-105 150-105t150 105v184q0 91-85 111H385q-85-20-85-111z" fill="url(#shell)" stroke="#bdeaff" stroke-width="6"/>
+  <path d="M326 171q18-61 124-61t124 61" fill="none" stroke="#ffffff" stroke-width="12" stroke-linecap="round" opacity=".9"/>
+  <path d="M350 105q100-35 200 0" stroke="#299de9" stroke-width="5" stroke-linecap="round" opacity=".7"/>
+  <path d="M320 375q12 75 78 91m184-91q-12 75-78 91" fill="none" stroke="#5f9fd4" stroke-width="4" opacity=".5"/>
+
+  <!-- Face screen -->
+  <rect x="326" y="198" width="248" height="190" rx="54" fill="url(#face)" stroke="#67dfff" stroke-width="5"/>
+  <path d="M346 219q82-28 208 0" stroke="#8deaff" stroke-width="4" opacity=".25" stroke-linecap="round"/>
+  <g class="eye-glow" fill="#37eaff">
+    <path class="eye" d="M368 280q29-42 58 0" fill="none" stroke="#38eaff" stroke-width="17" stroke-linecap="round"/>
+    <path class="eye right" d="M474 280q29-42 58 0" fill="none" stroke="#38eaff" stroke-width="17" stroke-linecap="round"/>
+  </g>
+  <g fill="#b9fbff" opacity=".85">
+    <circle cx="389" cy="269" r="3"/><circle cx="405" cy="263" r="3"/><circle cx="491" cy="263" r="3"/><circle cx="507" cy="269" r="3"/>
+  </g>
+  <path d="M416 326q34 30 68 0" fill="none" stroke="#8ffaff" stroke-width="8" stroke-linecap="round" filter="url(#glow)"/>
+  <path d="M350 321l13 5m174-5l13 5" stroke="#36dfff" stroke-width="5" stroke-linecap="round" opacity=".8"/>
+
+  <!-- Friendly cheek lights and forehead accent -->
+  <circle cx="350" cy="325" r="10" fill="#31cfff" opacity=".35"/>
+  <circle cx="550" cy="325" r="10" fill="#31cfff" opacity=".35"/>
+  <path d="M428 164h44" stroke="#39cfff" stroke-width="5" stroke-linecap="round" opacity=".8"/>
+  <circle cx="450" cy="145" r="5" fill="#2edcff" filter="url(#glow)"/>
+</svg>

@@ -1,0 +1,337 @@
+﻿ma_dn,ky,pham_vi,ten_chi_so,gia_tri,don_vi,trang_thai,ma_cong_thuc,nguon_dau_vao,ghi_chu
+FPT,2022,hop_nhat,roe,,ti_le,khong_xac_dinh,IS60 / BQ(BS400),IS:60,thiếu BS:400(bq)
+FPT,2022,hop_nhat,roe_cong_ty_me,,ti_le,khong_xac_dinh,IS61 / BQ(BS400 - BS429),IS:61,thiếu BS:400(bq)
+FPT,2022,hop_nhat,roa,,ti_le,khong_xac_dinh,IS60 / BQ(BS270),IS:60,thiếu BS:270(bq)
+FPT,2022,hop_nhat,ros,0.1474985939756995,ti_le,tinh_duoc,IS60 / IS10,IS:60; IS:10,
+FPT,2022,hop_nhat,gross_margin,0.3900809562344896,ti_le,tinh_duoc,IS20 / IS10,IS:20; IS:10,
+FPT,2022,hop_nhat,operating_margin,0.17244651379439438,ti_le,tinh_duoc,IS30 / IS10,IS:30; IS:10,lợi nhuận thuần từ HĐKD (đã gồm doanh thu/chi phí tài chính)
+FPT,2022,hop_nhat,ban_hang_tren_doanh_thu,0.10285138083357186,ti_le,tinh_duoc,IS25 / IS10,IS:25; IS:10,
+FPT,2022,hop_nhat,quan_ly_tren_doanh_thu,0.13284124964717145,ti_le,tinh_duoc,IS26 / IS10,IS:26; IS:10,
+FPT,2022,hop_nhat,thue_suat_hieu_dung,0.038585695185502554,ti_le,tinh_duoc,(IS51 + IS52) / IS50,IS:51; IS:52; IS:50,
+FPT,2022,hop_nhat,eps_co_ban,3847.0,dong_tren_co_phieu,tinh_duoc,IS70,IS:70,lãi cơ bản trên cổ phiếu theo báo cáo (đã trừ quỹ khen thưởng phúc lợi)
+FPT,2022,hop_nhat,current_ratio,1.2616739557217975,lan,tinh_duoc,BS100 / BS310,BS:100; BS:310,
+FPT,2022,hop_nhat,quick_ratio,1.141475547320677,lan,tinh_duoc,(BS110+BS120+BS130) / BS310,BS:110; BS:120; BS:130; BS:310,quy ước: tiền + đầu tư tài chính ngắn hạn + phải thu ngắn hạn
+FPT,2022,hop_nhat,cash_ratio,0.26263752321813927,lan,tinh_duoc,BS110 / BS310,BS:110; BS:310,chỉ tính tiền và tương đương tiền; tiền gửi có kỳ hạn nằm ở BS120
+FPT,2022,hop_nhat,d_e,1.0369991223444703,lan,tinh_duoc,BS300 / BS400,BS:300; BS:400,Tổng nợ phải trả / Vốn chủ sở hữu
+FPT,2022,hop_nhat,debt_to_assets,0.5090817717932756,ti_le,tinh_duoc,BS300 / BS270,BS:300; BS:270,
+FPT,2022,hop_nhat,vay_tren_von_chu,0.4883307418406794,lan,tinh_duoc,(BS320+BS338) / BS400,BS:320; BS:338; BS:400,chỉ gồm vay ngắn hạn và vay dài hạn
+FPT,2022,hop_nhat,vong_quay_hang_ton_kho,,lan,khong_xac_dinh,IS11 / BQ(BS140),IS:11,thiếu BS:140(bq)
+FPT,2022,hop_nhat,so_ngay_ton_kho,,ngay,khong_xac_dinh,365 / vong_quay_hang_ton_kho,IS:11,thiếu vòng quay hàng tồn kho
+FPT,2022,hop_nhat,ky_thu_tien_binh_quan,,ngay,khong_xac_dinh,BQ(BS131) / IS10 x 365,IS:10,thiếu BS:131(bq)
+FPT,2022,hop_nhat,so_ngay_tra_tien,,ngay,khong_xac_dinh,BQ(BS311) / IS11 x 365,IS:11,thiếu BS:311(bq)
+FPT,2022,hop_nhat,ccc,,ngay,khong_xac_dinh,so_ngay_ton_kho + ky_thu_tien - so_ngay_tra_tien,,thiếu một trong ba chỉ số thành phần
+FPT,2022,hop_nhat,vong_quay_tai_san,,lan,khong_xac_dinh,IS10 / BQ(BS270),IS:10,thiếu BS:270(bq)
+FPT,2022,hop_nhat,vong_quay_tscd,,lan,khong_xac_dinh,IS10 / BQ(BS220),IS:10,thiếu BS:220(bq)
+FPT,2022,hop_nhat,dupont_bien_loi_nhuan_rong,0.1474985939756995,ti_le,tinh_duoc,LNST / DT,IS:60; IS:10,
+FPT,2022,hop_nhat,dupont_vong_quay_tai_san,,lan,khong_xac_dinh,DT / BQ(TS),IS:10,thiếu BS:270(bq)
+FPT,2022,hop_nhat,dupont_don_bay_tai_chinh,,lan,khong_xac_dinh,BQ(TS) / BQ(VCSH),,"thiếu BS:270(bq), BS:400(bq)"
+FPT,2022,hop_nhat,dupont_roe,,ti_le,khong_xac_dinh,bien_ln x vong_quay_ts x don_bay,,thiếu nhân tố DuPont
+FPT,2022,hop_nhat,ebitda,10141073015316.0,dong,uoc_tinh,IS50 + IS23 + CF02 (+ CF02#2),IS:50; IS:23; CF:02,"EBITDA ước tính = LNTT + chi phí lãi vay + khấu hao/phân bổ; chưa loại thu nhập tài chính; thiếu CF:02#2, coi bằng 0"
+FPT,2022,hop_nhat,ebitda_margin,0.23042903547712146,ti_le,uoc_tinh,EBITDA / IS10,IS:10,
+FPT,2022,hop_nhat,net_debt_ebitda,0.5859338548995592,lan,uoc_tinh,(BS320+BS338-BS110) / EBITDA,BS:320; BS:338; BS:110,nợ ròng = vay - tiền và tương đương tiền; EBITDA ước tính
+FPT,2022,hop_nhat,net_debt_ebitda_gom_dau_tu_ngan_han,-0.7006394803130799,lan,uoc_tinh,(BS320+BS338-BS110-BS120) / EBITDA,BS:320; BS:338; BS:110; BS:120,trừ cả tiền gửi có kỳ hạn/đầu tư ngắn hạn (BS120); âm nghĩa là tiền nhiều hơn nợ vay
+FPT,2022,hop_nhat,interest_coverage,12.866160298331483,lan,uoc_tinh,(IS50 + IS23) / IS23,IS:50; IS:23,EBIT chưa loại thu nhập tài chính
+FPT,2022,hop_nhat,tang_truong_doanh_thu,,ti_le,khong_xac_dinh,IS10(t) / (t-1) - 1,IS:10,thiếu IS:10(kỳ trước)
+FPT,2022,hop_nhat,tang_truong_loi_nhuan_sau_thue,,ti_le,khong_xac_dinh,IS60(t) / (t-1) - 1,IS:60,thiếu IS:60(kỳ trước)
+FPT,2022,hop_nhat,tang_truong_tong_tai_san,,ti_le,khong_xac_dinh,BS270(t) / (t-1) - 1,BS:270,thiếu BS:270(kỳ trước)
+FPT,2022,hop_nhat,tang_truong_phai_thu_khach_hang,,ti_le,khong_xac_dinh,BS131(t) / (t-1) - 1,BS:131,thiếu BS:131(kỳ trước)
+FPT,2022,hop_nhat,tang_truong_hang_ton_kho,,ti_le,khong_xac_dinh,BS140(t) / (t-1) - 1,BS:140,thiếu BS:140(kỳ trước)
+FPT,2022,hop_nhat,cfo,5053831756700.0,dong,tinh_duoc,CF20,CF:20,lưu chuyển tiền thuần từ hoạt động kinh doanh
+FPT,2022,hop_nhat,ocf_tren_lnst,0.7785494315850231,lan,tinh_duoc,CF20 / LNST,CF:20; IS:60,chất lượng lợi nhuận: lưu chuyển tiền thuần từ HĐKD trên lợi nhuận sau thuế
+FPT,2022,hop_nhat,capex,,dong,khong_xac_dinh,-CF21,,thiếu CF:21
+FPT,2022,hop_nhat,fcf,,dong,khong_xac_dinh,CF20 + CF21,CF:20,thiếu CF:21
+FPT,2022,hop_nhat,fcf_margin,,ti_le,khong_xac_dinh,(CF20 + CF21) / IS10,CF:20; IS:10,thiếu FCF hoặc doanh thu
+FPT,2023,hop_nhat,roe,0.2817207978483245,ti_le,tinh_duoc,IS60 / BQ(BS400),IS:60; BS:400(bq),
+FPT,2023,hop_nhat,roe_cong_ty_me,0.28096925950955964,ti_le,uoc_tinh,IS61 / BQ(BS400 - BS429),IS:61; BS:400(bq); BS:429(bq),VCSH của công ty mẹ = VCSH - lợi ích cổ đông không kiểm soát; đầu vào độ tin cậy thấp: BS:429(bq)=0.60
+FPT,2023,hop_nhat,roa,0.13915527411099526,ti_le,tinh_duoc,IS60 / BQ(BS270),IS:60; BS:270(bq),
+FPT,2023,hop_nhat,ros,0.1480114108916087,ti_le,tinh_duoc,IS60 / IS10,IS:60; IS:10,
+FPT,2023,hop_nhat,gross_margin,0.38617187544864356,ti_le,tinh_duoc,IS20 / IS10,IS:20; IS:10,
+FPT,2023,hop_nhat,operating_margin,0.17316816883905012,ti_le,tinh_duoc,IS30 / IS10,IS:30; IS:10,lợi nhuận thuần từ HĐKD (đã gồm doanh thu/chi phí tài chính)
+FPT,2023,hop_nhat,ban_hang_tren_doanh_thu,0.09963437774111111,ti_le,uoc_tinh,IS25 / IS10,IS:25; IS:10,đầu vào độ tin cậy thấp: IS:25=0.60
+FPT,2023,hop_nhat,quan_ly_tren_doanh_thu,0.12591482241174515,ti_le,tinh_duoc,IS26 / IS10,IS:26; IS:10,
+FPT,2023,hop_nhat,thue_suat_hieu_dung,0.03375543321124934,ti_le,uoc_tinh,(IS51 + IS52) / IS50,IS:51; IS:52; IS:50,"đầu vào độ tin cậy thấp: IS:51=0.60, IS:52=0.60"
+FPT,2023,hop_nhat,eps_co_ban,4661.0,dong_tren_co_phieu,uoc_tinh,IS70,IS:70,lãi cơ bản trên cổ phiếu theo báo cáo (đã trừ quỹ khen thưởng phúc lợi); đầu vào độ tin cậy thấp: IS:70=0.60
+FPT,2023,hop_nhat,current_ratio,1.237898147039583,lan,tinh_duoc,BS100 / BS310,BS:100; BS:310,
+FPT,2023,hop_nhat,quick_ratio,1.148593020019361,lan,tinh_duoc,(BS110+BS120+BS130) / BS310,BS:110; BS:120; BS:130; BS:310,quy ước: tiền + đầu tư tài chính ngắn hạn + phải thu ngắn hạn
+FPT,2023,hop_nhat,cash_ratio,0.2792138078655711,lan,tinh_duoc,BS110 / BS310,BS:110; BS:310,chỉ tính tiền và tương đương tiền; tiền gửi có kỳ hạn nằm ở BS120
+FPT,2023,hop_nhat,d_e,1.0139245964070251,lan,tinh_duoc,BS300 / BS400,BS:300; BS:400,Tổng nợ phải trả / Vốn chủ sở hữu
+FPT,2023,hop_nhat,debt_to_assets,0.5034570798807134,ti_le,tinh_duoc,BS300 / BS270,BS:300; BS:270,
+FPT,2023,hop_nhat,vay_tren_von_chu,0.4692467914304498,lan,tinh_duoc,(BS320+BS338) / BS400,BS:320; BS:338; BS:400,chỉ gồm vay ngắn hạn và vay dài hạn
+FPT,2023,hop_nhat,vong_quay_hang_ton_kho,18.04780850745537,lan,tinh_duoc,IS11 / BQ(BS140),IS:11; BS:140(bq),
+FPT,2023,hop_nhat,so_ngay_ton_kho,20.224062098687615,ngay,tinh_duoc,365 / vong_quay_hang_ton_kho,IS:11,
+FPT,2023,hop_nhat,ky_thu_tien_binh_quan,59.128350039478015,ngay,uoc_tinh,BQ(BS131) / IS10 x 365,BS:131(bq); IS:10,ước tính: dùng doanh thu thuần thay doanh thu bán chịu
+FPT,2023,hop_nhat,so_ngay_tra_tien,32.841412772865056,ngay,uoc_tinh,BQ(BS311) / IS11 x 365,BS:311(bq); IS:11,ước tính: dùng giá vốn thay giá trị mua chịu; đầu vào độ tin cậy thấp: BS:311(bq)=0.60
+FPT,2023,hop_nhat,ccc,46.51099936530058,ngay,uoc_tinh,so_ngay_ton_kho + ky_thu_tien - so_ngay_tra_tien,,ước tính vì kỳ thu tiền và số ngày trả tiền dùng giả định
+FPT,2023,hop_nhat,vong_quay_tai_san,0.940165851218735,lan,tinh_duoc,IS10 / BQ(BS270),IS:10; BS:270(bq),
+FPT,2023,hop_nhat,vong_quay_tscd,4.098582202976466,lan,tinh_duoc,IS10 / BQ(BS220),IS:10; BS:220(bq),tài sản cố định (BS220) bình quân
+FPT,2023,hop_nhat,dupont_bien_loi_nhuan_rong,0.1480114108916087,ti_le,tinh_duoc,LNST / DT,IS:60; IS:10,
+FPT,2023,hop_nhat,dupont_vong_quay_tai_san,0.940165851218735,lan,tinh_duoc,DT / BQ(TS),IS:10; BS:270(bq),
+FPT,2023,hop_nhat,dupont_don_bay_tai_chinh,2.0245067939258545,lan,tinh_duoc,BQ(TS) / BQ(VCSH),BS:270(bq); BS:400(bq),
+FPT,2023,hop_nhat,dupont_roe,0.28172079784832443,ti_le,tinh_duoc,bien_ln x vong_quay_ts x don_bay,,
+FPT,2023,hop_nhat,ebitda,12322168868519.0,dong,uoc_tinh,IS50 + IS23 + CF02 (+ CF02#2),IS:50; IS:23; CF:02,"EBITDA ước tính = LNTT + chi phí lãi vay + khấu hao/phân bổ; chưa loại thu nhập tài chính; thiếu CF:02#2, coi bằng 0"
+FPT,2023,hop_nhat,ebitda_margin,0.23418206874011066,ti_le,uoc_tinh,EBITDA / IS10,IS:10,
+FPT,2023,hop_nhat,net_debt_ebitda,0.46800306418305987,lan,uoc_tinh,(BS320+BS338-BS110) / EBITDA,BS:320; BS:338; BS:110,nợ ròng = vay - tiền và tương đương tiền; EBITDA ước tính
+FPT,2023,hop_nhat,net_debt_ebitda_gom_dau_tu_ngan_han,-0.8389263838586275,lan,uoc_tinh,(BS320+BS338-BS110-BS120) / EBITDA,BS:320; BS:338; BS:110; BS:120,trừ cả tiền gửi có kỳ hạn/đầu tư ngắn hạn (BS120); âm nghĩa là tiền nhiều hơn nợ vay
+FPT,2023,hop_nhat,interest_coverage,12.052688942376976,lan,uoc_tinh,(IS50 + IS23) / IS23,IS:50; IS:23,EBIT chưa loại thu nhập tài chính
+FPT,2023,hop_nhat,tang_truong_doanh_thu,0.19560248882670606,ti_le,tinh_duoc,IS10(t) / (t-1) - 1,IS:10; IS:10(kỳ trước),doanh thu thuần so với cùng kỳ năm trước
+FPT,2023,hop_nhat,tang_truong_loi_nhuan_sau_thue,0.19975930933900532,ti_le,tinh_duoc,IS60(t) / (t-1) - 1,IS:60; IS:60(kỳ trước),lợi nhuận sau thuế so với cùng kỳ năm trước
+FPT,2023,hop_nhat,tang_truong_tong_tai_san,0.16713177775022237,ti_le,tinh_duoc,BS270(t) / (t-1) - 1,BS:270; BS:270(kỳ trước),tổng tài sản so với cuối năm trước
+FPT,2023,hop_nhat,tang_truong_phai_thu_khach_hang,0.1336120121018214,ti_le,tinh_duoc,BS131(t) / (t-1) - 1,BS:131; BS:131(kỳ trước),phải thu khách hàng so với cuối năm trước
+FPT,2023,hop_nhat,tang_truong_hang_ton_kho,-0.19759244863155678,ti_le,tinh_duoc,BS140(t) / (t-1) - 1,BS:140; BS:140(kỳ trước),hàng tồn kho so với cuối năm trước
+FPT,2023,hop_nhat,cfo,9517095698405.0,dong,tinh_duoc,CF20,CF:20,lưu chuyển tiền thuần từ hoạt động kinh doanh
+FPT,2023,hop_nhat,ocf_tren_lnst,1.2220127010737676,lan,tinh_duoc,CF20 / LNST,CF:20; IS:60,chất lượng lợi nhuận: lưu chuyển tiền thuần từ HĐKD trên lợi nhuận sau thuế
+FPT,2023,hop_nhat,capex,,dong,khong_xac_dinh,-CF21,,thiếu CF:21
+FPT,2023,hop_nhat,fcf,,dong,khong_xac_dinh,CF20 + CF21,CF:20,thiếu CF:21
+FPT,2023,hop_nhat,fcf_margin,,ti_le,khong_xac_dinh,(CF20 + CF21) / IS10,CF:20; IS:10,thiếu FCF hoặc doanh thu
+FPT,2024,hop_nhat,roe,0.2871563622532094,ti_le,tinh_duoc,IS60 / BQ(BS400),IS:60; BS:400(bq),
+FPT,2024,hop_nhat,roe_cong_ty_me,0.28690886348388644,ti_le,uoc_tinh,IS61 / BQ(BS400 - BS429),IS:61; BS:400(bq); BS:429(bq),VCSH của công ty mẹ = VCSH - lợi ích cổ đông không kiểm soát; đầu vào độ tin cậy thấp: BS:429(bq)=0.60
+FPT,2024,hop_nhat,roa,0.142534341217826,ti_le,tinh_duoc,IS60 / BQ(BS270),IS:60; BS:270(bq),
+FPT,2024,hop_nhat,ros,0.1500016448643131,ti_le,tinh_duoc,IS60 / IS10,IS:60; IS:10,
+FPT,2024,hop_nhat,gross_margin,0.3770692598719763,ti_le,tinh_duoc,IS20 / IS10,IS:20; IS:10,
+FPT,2024,hop_nhat,operating_margin,0.17542231138623582,ti_le,tinh_duoc,IS30 / IS10,IS:30; IS:10,lợi nhuận thuần từ HĐKD (đã gồm doanh thu/chi phí tài chính)
+FPT,2024,hop_nhat,ban_hang_tren_doanh_thu,0.09731231974937597,ti_le,tinh_duoc,IS25 / IS10,IS:25; IS:10,
+FPT,2024,hop_nhat,quan_ly_tren_doanh_thu,0.11255647284537186,ti_le,tinh_duoc,IS26 / IS10,IS:26; IS:10,
+FPT,2024,hop_nhat,thue_suat_hieu_dung,0.14835531852445497,ti_le,tinh_duoc,(IS51 + IS52) / IS50,IS:51; IS:52; IS:50,
+FPT,2024,hop_nhat,eps_co_ban,4944.0,dong_tren_co_phieu,uoc_tinh,IS70,IS:70,lãi cơ bản trên cổ phiếu theo báo cáo (đã trừ quỹ khen thưởng phúc lợi); đầu vào độ tin cậy thấp: IS:70=0.60
+FPT,2024,hop_nhat,current_ratio,1.3071449719609645,lan,tinh_duoc,BS100 / BS310,BS:100; BS:310,
+FPT,2024,hop_nhat,quick_ratio,1.2194842591222717,lan,uoc_tinh,(BS110+BS120+BS130) / BS310,BS:110; BS:120; BS:130; BS:310,"quy ước: tiền + đầu tư tài chính ngắn hạn + phải thu ngắn hạn; đầu vào độ tin cậy thấp: BS:110=0.60, BS:120=0.60"
+FPT,2024,hop_nhat,cash_ratio,0.26740702772639646,lan,uoc_tinh,BS110 / BS310,BS:110; BS:310,chỉ tính tiền và tương đương tiền; tiền gửi có kỳ hạn nằm ở BS120; đầu vào độ tin cậy thấp: BS:110=0.60
+FPT,2024,hop_nhat,d_e,1.0152519727756681,lan,tinh_duoc,BS300 / BS400,BS:300; BS:400,Tổng nợ phải trả / Vốn chủ sở hữu
+FPT,2024,hop_nhat,debt_to_assets,0.5037841354286484,ti_le,tinh_duoc,BS300 / BS270,BS:300; BS:270,
+FPT,2024,hop_nhat,vay_tren_von_chu,0.4183706447338036,lan,tinh_duoc,(BS320+BS338) / BS400,BS:320; BS:338; BS:400,chỉ gồm vay ngắn hạn và vay dài hạn
+FPT,2024,hop_nhat,vong_quay_hang_ton_kho,22.694805415926975,lan,tinh_duoc,IS11 / BQ(BS140),IS:11; BS:140(bq),
+FPT,2024,hop_nhat,so_ngay_ton_kho,16.082975522841313,ngay,tinh_duoc,365 / vong_quay_hang_ton_kho,IS:11,
+FPT,2024,hop_nhat,ky_thu_tien_binh_quan,56.89888947549607,ngay,uoc_tinh,BQ(BS131) / IS10 x 365,BS:131(bq); IS:10,ước tính: dùng doanh thu thuần thay doanh thu bán chịu
+FPT,2024,hop_nhat,so_ngay_tra_tien,32.755883534929566,ngay,uoc_tinh,BQ(BS311) / IS11 x 365,BS:311(bq); IS:11,ước tính: dùng giá vốn thay giá trị mua chịu
+FPT,2024,hop_nhat,ccc,40.22598146340782,ngay,uoc_tinh,so_ngay_ton_kho + ky_thu_tien - so_ngay_tra_tien,,ước tính vì kỳ thu tiền và số ngày trả tiền dùng giả định
+FPT,2024,hop_nhat,vong_quay_tai_san,0.9502185215819345,lan,tinh_duoc,IS10 / BQ(BS270),IS:10; BS:270(bq),
+FPT,2024,hop_nhat,vong_quay_tscd,4.416739229552558,lan,tinh_duoc,IS10 / BQ(BS220),IS:10; BS:220(bq),tài sản cố định (BS220) bình quân
+FPT,2024,hop_nhat,dupont_bien_loi_nhuan_rong,0.1500016448643131,ti_le,tinh_duoc,LNST / DT,IS:60; IS:10,
+FPT,2024,hop_nhat,dupont_vong_quay_tai_san,0.9502185215819345,lan,tinh_duoc,DT / BQ(TS),IS:10; BS:270(bq),
+FPT,2024,hop_nhat,dupont_don_bay_tai_chinh,2.014646854924365,lan,tinh_duoc,BQ(TS) / BQ(VCSH),BS:270(bq); BS:400(bq),
+FPT,2024,hop_nhat,dupont_roe,0.2871563622532094,ti_le,tinh_duoc,bien_ln x vong_quay_ts x don_bay,,
+FPT,2024,hop_nhat,ebitda,14156604255270.0,dong,uoc_tinh,IS50 + IS23 + CF02 (+ CF02#2),IS:50; IS:23; CF:02,"EBITDA ước tính = LNTT + chi phí lãi vay + khấu hao/phân bổ; chưa loại thu nhập tài chính; thiếu CF:02#2, coi bằng 0; đầu vào độ tin cậy thấp: CF:02=0.60"
+FPT,2024,hop_nhat,ebitda_margin,0.22524862093813713,ti_le,uoc_tinh,EBITDA / IS10,IS:10,
+FPT,2024,hop_nhat,net_debt_ebitda,0.3978294121923652,lan,uoc_tinh,(BS320+BS338-BS110) / EBITDA,BS:320; BS:338; BS:110,nợ ròng = vay - tiền và tương đương tiền; EBITDA ước tính; đầu vào độ tin cậy thấp: BS:110=0.60
+FPT,2024,hop_nhat,net_debt_ebitda_gom_dau_tu_ngan_han,-1.1410434201606434,lan,uoc_tinh,(BS320+BS338-BS110-BS120) / EBITDA,BS:320; BS:338; BS:110; BS:120,"trừ cả tiền gửi có kỳ hạn/đầu tư ngắn hạn (BS120); âm nghĩa là tiền nhiều hơn nợ vay; đầu vào độ tin cậy thấp: BS:110=0.60, BS:120=0.60"
+FPT,2024,hop_nhat,interest_coverage,21.066853790091407,lan,uoc_tinh,(IS50 + IS23) / IS23,IS:50; IS:23,EBIT chưa loại thu nhập tài chính
+FPT,2024,hop_nhat,tang_truong_doanh_thu,0.19443750820742234,ti_le,tinh_duoc,IS10(t) / (t-1) - 1,IS:10; IS:10(kỳ trước),doanh thu thuần so với cùng kỳ năm trước
+FPT,2024,hop_nhat,tang_truong_loi_nhuan_sau_thue,0.210498500348411,ti_le,tinh_duoc,IS60(t) / (t-1) - 1,IS:60; IS:60(kỳ trước),lợi nhuận sau thuế so với cùng kỳ năm trước
+FPT,2024,hop_nhat,tang_truong_tong_tai_san,0.1943699163634358,ti_le,tinh_duoc,BS270(t) / (t-1) - 1,BS:270; BS:270(kỳ trước),tổng tài sản so với cuối năm trước
+FPT,2024,hop_nhat,tang_truong_phai_thu_khach_hang,0.16332849719010367,ti_le,tinh_duoc,BS131(t) / (t-1) - 1,BS:131; BS:131(kỳ trước),phải thu khách hàng so với cuối năm trước
+FPT,2024,hop_nhat,tang_truong_hang_ton_kho,0.16527177317284036,ti_le,tinh_duoc,BS140(t) / (t-1) - 1,BS:140; BS:140(kỳ trước),hàng tồn kho so với cuối năm trước
+FPT,2024,hop_nhat,cfo,11703777188868.0,dong,tinh_duoc,CF20,CF:20,lưu chuyển tiền thuần từ hoạt động kinh doanh
+FPT,2024,hop_nhat,ocf_tren_lnst,1.2414609773851721,lan,tinh_duoc,CF20 / LNST,CF:20; IS:60,chất lượng lợi nhuận: lưu chuyển tiền thuần từ HĐKD trên lợi nhuận sau thuế
+FPT,2024,hop_nhat,capex,,dong,khong_xac_dinh,-CF21,,thiếu CF:21
+FPT,2024,hop_nhat,fcf,,dong,khong_xac_dinh,CF20 + CF21,CF:20,thiếu CF:21
+FPT,2024,hop_nhat,fcf_margin,,ti_le,khong_xac_dinh,(CF20 + CF21) / IS10,CF:20; IS:10,thiếu FCF hoặc doanh thu
+FPT,2025,hop_nhat,roe,0.28266139939519364,ti_le,uoc_tinh,IS60 / BQ(BS400),IS:60; BS:400(bq),đầu vào độ tin cậy thấp: IS:60=0.50
+FPT,2025,hop_nhat,roe_cong_ty_me,0.2829368545156183,ti_le,tinh_duoc,IS61 / BQ(BS400 - BS429),IS:61; BS:400(bq); BS:429(bq),VCSH của công ty mẹ = VCSH - lợi ích cổ đông không kiểm soát
+FPT,2025,hop_nhat,roa,0.14027975597384132,ti_le,uoc_tinh,IS60 / BQ(BS270),IS:60; BS:270(bq),"đầu vào độ tin cậy thấp: IS:60=0.50, BS:270(bq)=0.50"
+FPT,2025,hop_nhat,ros,0.1602037777624832,ti_le,uoc_tinh,IS60 / IS10,IS:60; IS:10,đầu vào độ tin cậy thấp: IS:60=0.50
+FPT,2025,hop_nhat,gross_margin,0.36924099799468557,ti_le,tinh_duoc,IS20 / IS10,IS:20; IS:10,
+FPT,2025,hop_nhat,operating_margin,0.1847262030330717,ti_le,tinh_duoc,IS30 / IS10,IS:30; IS:10,lợi nhuận thuần từ HĐKD (đã gồm doanh thu/chi phí tài chính)
+FPT,2025,hop_nhat,ban_hang_tren_doanh_thu,0.10786415508989976,ti_le,tinh_duoc,IS25 / IS10,IS:25; IS:10,
+FPT,2025,hop_nhat,quan_ly_tren_doanh_thu,0.10465026030921835,ti_le,uoc_tinh,IS26 / IS10,IS:26; IS:10,đầu vào độ tin cậy thấp: IS:26=0.60
+FPT,2025,hop_nhat,thue_suat_hieu_dung,0.13886418041220905,ti_le,tinh_duoc,(IS51 + IS52) / IS50,IS:51; IS:52; IS:50,
+FPT,2025,hop_nhat,eps_co_ban,5216.0,dong_tren_co_phieu,tinh_duoc,IS70,IS:70,lãi cơ bản trên cổ phiếu theo báo cáo (đã trừ quỹ khen thưởng phúc lợi)
+FPT,2025,hop_nhat,current_ratio,1.4000611210004246,lan,tinh_duoc,BS100 / BS310,BS:100; BS:310,
+FPT,2025,hop_nhat,quick_ratio,1.3137917775556638,lan,tinh_duoc,(BS110+BS120+BS130) / BS310,BS:110; BS:120; BS:130; BS:310,quy ước: tiền + đầu tư tài chính ngắn hạn + phải thu ngắn hạn
+FPT,2025,hop_nhat,cash_ratio,0.2533925055147049,lan,tinh_duoc,BS110 / BS310,BS:110; BS:310,chỉ tính tiền và tương đương tiền; tiền gửi có kỳ hạn nằm ở BS120
+FPT,2025,hop_nhat,d_e,1.014764321521835,lan,tinh_duoc,BS300 / BS400,BS:300; BS:400,Tổng nợ phải trả / Vốn chủ sở hữu
+FPT,2025,hop_nhat,debt_to_assets,0.5036640319078816,ti_le,uoc_tinh,BS300 / BS270,BS:300; BS:270,đầu vào độ tin cậy thấp: BS:270=0.50
+FPT,2025,hop_nhat,vay_tren_von_chu,0.4817012859558623,lan,tinh_duoc,(BS320+BS338) / BS400,BS:320; BS:338; BS:400,chỉ gồm vay ngắn hạn và vay dài hạn
+FPT,2025,hop_nhat,vong_quay_hang_ton_kho,21.83631823853529,lan,tinh_duoc,IS11 / BQ(BS140),IS:11; BS:140(bq),
+FPT,2025,hop_nhat,so_ngay_ton_kho,16.715272053320422,ngay,tinh_duoc,365 / vong_quay_hang_ton_kho,IS:11,
+FPT,2025,hop_nhat,ky_thu_tien_binh_quan,60.574803410955646,ngay,uoc_tinh,BQ(BS131) / IS10 x 365,BS:131(bq); IS:10,ước tính: dùng doanh thu thuần thay doanh thu bán chịu; đầu vào độ tin cậy thấp: BS:131(bq)=0.60
+FPT,2025,hop_nhat,so_ngay_tra_tien,34.090569747781906,ngay,uoc_tinh,BQ(BS311) / IS11 x 365,BS:311(bq); IS:11,ước tính: dùng giá vốn thay giá trị mua chịu
+FPT,2025,hop_nhat,ccc,43.199505716494166,ngay,uoc_tinh,so_ngay_ton_kho + ky_thu_tien - so_ngay_tra_tien,,ước tính vì kỳ thu tiền và số ngày trả tiền dùng giả định
+FPT,2025,hop_nhat,vong_quay_tai_san,0.8756332586727069,lan,uoc_tinh,IS10 / BQ(BS270),IS:10; BS:270(bq),đầu vào độ tin cậy thấp: BS:270(bq)=0.50
+FPT,2025,hop_nhat,vong_quay_tscd,4.367764469934465,lan,uoc_tinh,IS10 / BQ(BS220),IS:10; BS:220(bq),tài sản cố định (BS220) bình quân; đầu vào độ tin cậy thấp: BS:220(bq)=0.60
+FPT,2025,hop_nhat,dupont_bien_loi_nhuan_rong,0.1602037777624832,ti_le,uoc_tinh,LNST / DT,IS:60; IS:10,đầu vào độ tin cậy thấp: IS:60=0.50
+FPT,2025,hop_nhat,dupont_vong_quay_tai_san,0.8756332586727069,lan,uoc_tinh,DT / BQ(TS),IS:10; BS:270(bq),đầu vào độ tin cậy thấp: BS:270(bq)=0.50
+FPT,2025,hop_nhat,dupont_don_bay_tai_chinh,2.0149835408033003,lan,uoc_tinh,BQ(TS) / BQ(VCSH),BS:270(bq); BS:400(bq),đầu vào độ tin cậy thấp: BS:270(bq)=0.50
+FPT,2025,hop_nhat,dupont_roe,0.2826613993951937,ti_le,tinh_duoc,bien_ln x vong_quay_ts x don_bay,,
+FPT,2025,hop_nhat,ebitda,16767570795685.0,dong,uoc_tinh,IS50 + IS23 + CF02 (+ CF02#2),IS:50; IS:23; CF:02,"EBITDA ước tính = LNTT + chi phí lãi vay + khấu hao/phân bổ; chưa loại thu nhập tài chính; thiếu CF:02#2, coi bằng 0"
+FPT,2025,hop_nhat,ebitda_margin,0.23915126471654902,ti_le,uoc_tinh,EBITDA / IS10,IS:10,
+FPT,2025,hop_nhat,net_debt_ebitda,0.6292731299433257,lan,uoc_tinh,(BS320+BS338-BS110) / EBITDA,BS:320; BS:338; BS:110,nợ ròng = vay - tiền và tương đương tiền; EBITDA ước tính
+FPT,2025,hop_nhat,net_debt_ebitda_gom_dau_tu_ngan_han,-1.1378872475792965,lan,uoc_tinh,(BS320+BS338-BS110-BS120) / EBITDA,BS:320; BS:338; BS:110; BS:120,trừ cả tiền gửi có kỳ hạn/đầu tư ngắn hạn (BS120); âm nghĩa là tiền nhiều hơn nợ vay
+FPT,2025,hop_nhat,interest_coverage,17.108031093643245,lan,uoc_tinh,(IS50 + IS23) / IS23,IS:50; IS:23,EBIT chưa loại thu nhập tài chính
+FPT,2025,hop_nhat,tang_truong_doanh_thu,0.11557947649293299,ti_le,tinh_duoc,IS10(t) / (t-1) - 1,IS:10; IS:10(kỳ trước),doanh thu thuần so với cùng kỳ năm trước
+FPT,2025,hop_nhat,tang_truong_loi_nhuan_sau_thue,0.1914539116562748,ti_le,uoc_tinh,IS60(t) / (t-1) - 1,IS:60; IS:60(kỳ trước),lợi nhuận sau thuế so với cùng kỳ năm trước; đầu vào độ tin cậy thấp: IS:60=0.50
+FPT,2025,hop_nhat,tang_truong_tong_tai_san,0.22419440173380845,ti_le,uoc_tinh,BS270(t) / (t-1) - 1,BS:270; BS:270(kỳ trước),tổng tài sản so với cuối năm trước; đầu vào độ tin cậy thấp: BS:270=0.50
+FPT,2025,hop_nhat,tang_truong_phai_thu_khach_hang,0.20855817565894808,ti_le,uoc_tinh,BS131(t) / (t-1) - 1,BS:131; BS:131(kỳ trước),phải thu khách hàng so với cuối năm trước; đầu vào độ tin cậy thấp: BS:131=0.60
+FPT,2025,hop_nhat,tang_truong_hang_ton_kho,0.18150617585412077,ti_le,tinh_duoc,BS140(t) / (t-1) - 1,BS:140; BS:140(kỳ trước),hàng tồn kho so với cuối năm trước
+FPT,2025,hop_nhat,cfo,10136043915911.0,dong,tinh_duoc,CF20,CF:20,lưu chuyển tiền thuần từ hoạt động kinh doanh
+FPT,2025,hop_nhat,ocf_tren_lnst,0.9023982902554321,lan,uoc_tinh,CF20 / LNST,CF:20; IS:60,chất lượng lợi nhuận: lưu chuyển tiền thuần từ HĐKD trên lợi nhuận sau thuế; đầu vào độ tin cậy thấp: IS:60=0.50
+FPT,2025,hop_nhat,capex,,dong,khong_xac_dinh,-CF21,,thiếu CF:21
+FPT,2025,hop_nhat,fcf,,dong,khong_xac_dinh,CF20 + CF21,CF:20,thiếu CF:21
+FPT,2025,hop_nhat,fcf_margin,,ti_le,khong_xac_dinh,(CF20 + CF21) / IS10,CF:20; IS:10,thiếu FCF hoặc doanh thu
+VNM,2022,hop_nhat,roe,,ti_le,khong_xac_dinh,IS60 / BQ(BS400),IS:60,thiếu BS:400(bq)
+VNM,2022,hop_nhat,roe_cong_ty_me,,ti_le,khong_xac_dinh,IS61 / BQ(BS400 - BS429),IS:61,thiếu BS:400(bq)
+VNM,2022,hop_nhat,roa,,ti_le,khong_xac_dinh,IS60 / BQ(BS270),IS:60,thiếu BS:270(bq)
+VNM,2022,hop_nhat,ros,0.14306386274418775,ti_le,uoc_tinh,IS60 / IS10,IS:60; IS:10,đầu vào độ tin cậy thấp: IS:60=0.50
+VNM,2022,hop_nhat,gross_margin,0.3985778400709531,ti_le,tinh_duoc,IS20 / IS10,IS:20; IS:10,
+VNM,2022,hop_nhat,operating_margin,0.1749786772436917,ti_le,tinh_duoc,IS30 / IS10,IS:30; IS:10,lợi nhuận thuần từ HĐKD (đã gồm doanh thu/chi phí tài chính)
+VNM,2022,hop_nhat,ban_hang_tren_doanh_thu,,ti_le,khong_xac_dinh,IS25 / IS10,IS:10,thiếu IS:25
+VNM,2022,hop_nhat,quan_ly_tren_doanh_thu,0.026616837371731376,ti_le,uoc_tinh,IS26 / IS10,IS:26; IS:10,đầu vào độ tin cậy thấp: IS:26=0.60
+VNM,2022,hop_nhat,thue_suat_hieu_dung,0.18274079559630604,ti_le,tinh_duoc,(IS51 + IS52) / IS50,IS:51; IS:52; IS:50,
+VNM,2022,hop_nhat,eps_co_ban,3632.0,dong_tren_co_phieu,tinh_duoc,IS70,IS:70,lãi cơ bản trên cổ phiếu theo báo cáo (đã trừ quỹ khen thưởng phúc lợi)
+VNM,2022,hop_nhat,current_ratio,2.0616350884822205,lan,tinh_duoc,BS100 / BS310,BS:100; BS:310,
+VNM,2022,hop_nhat,quick_ratio,1.6862874503590672,lan,tinh_duoc,(BS110+BS120+BS130) / BS310,BS:110; BS:120; BS:130; BS:310,quy ước: tiền + đầu tư tài chính ngắn hạn + phải thu ngắn hạn
+VNM,2022,hop_nhat,cash_ratio,0.15024039480590534,lan,tinh_duoc,BS110 / BS310,BS:110; BS:310,chỉ tính tiền và tương đương tiền; tiền gửi có kỳ hạn nằm ở BS120
+VNM,2022,hop_nhat,d_e,0.47738598323022563,lan,tinh_duoc,BS300 / BS400,BS:300; BS:400,Tổng nợ phải trả / Vốn chủ sở hữu
+VNM,2022,hop_nhat,debt_to_assets,0.3231288157929092,ti_le,tinh_duoc,BS300 / BS270,BS:300; BS:270,
+VNM,2022,hop_nhat,vay_tren_von_chu,0.15032547056712964,lan,tinh_duoc,(BS320+BS338) / BS400,BS:320; BS:338; BS:400,chỉ gồm vay ngắn hạn và vay dài hạn
+VNM,2022,hop_nhat,vong_quay_hang_ton_kho,,lan,khong_xac_dinh,IS11 / BQ(BS140),IS:11,thiếu BS:140(bq)
+VNM,2022,hop_nhat,so_ngay_ton_kho,,ngay,khong_xac_dinh,365 / vong_quay_hang_ton_kho,IS:11,thiếu vòng quay hàng tồn kho
+VNM,2022,hop_nhat,ky_thu_tien_binh_quan,,ngay,khong_xac_dinh,BQ(BS131) / IS10 x 365,IS:10,thiếu BS:131(bq)
+VNM,2022,hop_nhat,so_ngay_tra_tien,,ngay,khong_xac_dinh,BQ(BS311) / IS11 x 365,IS:11,thiếu BS:311(bq)
+VNM,2022,hop_nhat,ccc,,ngay,khong_xac_dinh,so_ngay_ton_kho + ky_thu_tien - so_ngay_tra_tien,,thiếu một trong ba chỉ số thành phần
+VNM,2022,hop_nhat,vong_quay_tai_san,,lan,khong_xac_dinh,IS10 / BQ(BS270),IS:10,thiếu BS:270(bq)
+VNM,2022,hop_nhat,vong_quay_tscd,,lan,khong_xac_dinh,IS10 / BQ(BS220),IS:10,thiếu BS:220(bq)
+VNM,2022,hop_nhat,dupont_bien_loi_nhuan_rong,0.14306386274418775,ti_le,uoc_tinh,LNST / DT,IS:60; IS:10,đầu vào độ tin cậy thấp: IS:60=0.50
+VNM,2022,hop_nhat,dupont_vong_quay_tai_san,,lan,khong_xac_dinh,DT / BQ(TS),IS:10,thiếu BS:270(bq)
+VNM,2022,hop_nhat,dupont_don_bay_tai_chinh,,lan,khong_xac_dinh,BQ(TS) / BQ(VCSH),,"thiếu BS:270(bq), BS:400(bq)"
+VNM,2022,hop_nhat,dupont_roe,,ti_le,khong_xac_dinh,bien_ln x vong_quay_ts x don_bay,,thiếu nhân tố DuPont
+VNM,2022,hop_nhat,ebitda,12757023627166.0,dong,uoc_tinh,IS50 + IS23 + CF02 (+ CF02#2),IS:50; IS:23; CF:02,"EBITDA ước tính = LNTT + chi phí lãi vay + khấu hao/phân bổ; chưa loại thu nhập tài chính; thiếu CF:02#2, coi bằng 0"
+VNM,2022,hop_nhat,ebitda_margin,0.21277221679937597,ti_le,uoc_tinh,EBITDA / IS10,IS:10,
+VNM,2022,hop_nhat,net_debt_ebitda,0.20641296225802902,lan,uoc_tinh,(BS320+BS338-BS110) / EBITDA,BS:320; BS:338; BS:110,nợ ròng = vay - tiền và tương đương tiền; EBITDA ước tính
+VNM,2022,hop_nhat,net_debt_ebitda_gom_dau_tu_ngan_han,-1.1586433265458798,lan,uoc_tinh,(BS320+BS338-BS110-BS120) / EBITDA,BS:320; BS:338; BS:110; BS:120,trừ cả tiền gửi có kỳ hạn/đầu tư ngắn hạn (BS120); âm nghĩa là tiền nhiều hơn nợ vay
+VNM,2022,hop_nhat,interest_coverage,64.21122674488652,lan,uoc_tinh,(IS50 + IS23) / IS23,IS:50; IS:23,EBIT chưa loại thu nhập tài chính
+VNM,2022,hop_nhat,tang_truong_doanh_thu,,ti_le,khong_xac_dinh,IS10(t) / (t-1) - 1,IS:10,thiếu IS:10(kỳ trước)
+VNM,2022,hop_nhat,tang_truong_loi_nhuan_sau_thue,,ti_le,khong_xac_dinh,IS60(t) / (t-1) - 1,IS:60,thiếu IS:60(kỳ trước)
+VNM,2022,hop_nhat,tang_truong_tong_tai_san,,ti_le,khong_xac_dinh,BS270(t) / (t-1) - 1,BS:270,thiếu BS:270(kỳ trước)
+VNM,2022,hop_nhat,tang_truong_phai_thu_khach_hang,,ti_le,khong_xac_dinh,BS131(t) / (t-1) - 1,BS:131,thiếu BS:131(kỳ trước)
+VNM,2022,hop_nhat,tang_truong_hang_ton_kho,,ti_le,khong_xac_dinh,BS140(t) / (t-1) - 1,BS:140,thiếu BS:140(kỳ trước)
+VNM,2022,hop_nhat,cfo,8827273176516.0,dong,uoc_tinh,CF20,CF:20,lưu chuyển tiền thuần từ hoạt động kinh doanh; đầu vào độ tin cậy thấp: CF:20=0.50
+VNM,2022,hop_nhat,ocf_tren_lnst,1.029110900788826,lan,uoc_tinh,CF20 / LNST,CF:20; IS:60,"chất lượng lợi nhuận: lưu chuyển tiền thuần từ HĐKD trên lợi nhuận sau thuế; đầu vào độ tin cậy thấp: CF:20=0.50, IS:60=0.50"
+VNM,2022,hop_nhat,capex,,dong,khong_xac_dinh,-CF21,,thiếu CF:21
+VNM,2022,hop_nhat,fcf,,dong,khong_xac_dinh,CF20 + CF21,CF:20,thiếu CF:21
+VNM,2022,hop_nhat,fcf_margin,,ti_le,khong_xac_dinh,(CF20 + CF21) / IS10,CF:20; IS:10,thiếu FCF hoặc doanh thu
+VNM,2023,hop_nhat,roe,0.26589190522638234,ti_le,uoc_tinh,IS60 / BQ(BS400),IS:60; BS:400(bq),đầu vào độ tin cậy thấp: IS:60=0.60
+VNM,2023,hop_nhat,roe_cong_ty_me,0.2616013127951225,ti_le,uoc_tinh,IS61 / BQ(BS400 - BS429),IS:61; BS:400(bq),"VCSH của công ty mẹ = VCSH - lợi ích cổ đông không kiểm soát; thiếu BS:429(bq), coi bằng 0"
+VNM,2023,hop_nhat,roa,0.178325576613892,ti_le,uoc_tinh,IS60 / BQ(BS270),IS:60; BS:270(bq),đầu vào độ tin cậy thấp: IS:60=0.60
+VNM,2023,hop_nhat,ros,0.1494039455343886,ti_le,uoc_tinh,IS60 / IS10,IS:60; IS:10,đầu vào độ tin cậy thấp: IS:60=0.60
+VNM,2023,hop_nhat,gross_margin,0.40657897209918087,ti_le,tinh_duoc,IS20 / IS10,IS:20; IS:10,
+VNM,2023,hop_nhat,operating_margin,0.1806166764703435,ti_le,tinh_duoc,IS30 / IS10,IS:30; IS:10,lợi nhuận thuần từ HĐKD (đã gồm doanh thu/chi phí tài chính)
+VNM,2023,hop_nhat,ban_hang_tren_doanh_thu,0.21564232190651222,ti_le,tinh_duoc,IS25 / IS10,IS:25; IS:10,
+VNM,2023,hop_nhat,quan_ly_tren_doanh_thu,0.029081508477030987,ti_le,tinh_duoc,IS26 / IS10,IS:26; IS:10,
+VNM,2023,hop_nhat,thue_suat_hieu_dung,0.17765892600615832,ti_le,tinh_duoc,(IS51 + IS52) / IS50,IS:51; IS:52; IS:50,
+VNM,2023,hop_nhat,eps_co_ban,3796.0,dong_tren_co_phieu,tinh_duoc,IS70,IS:70,lãi cơ bản trên cổ phiếu theo báo cáo (đã trừ quỹ khen thưởng phúc lợi)
+VNM,2023,hop_nhat,current_ratio,2.096769337340578,lan,tinh_duoc,BS100 / BS310,BS:100; BS:310,
+VNM,2023,hop_nhat,quick_ratio,1.7258598170457407,lan,tinh_duoc,(BS110+BS120+BS130) / BS310,BS:110; BS:120; BS:130; BS:310,quy ước: tiền + đầu tư tài chính ngắn hạn + phải thu ngắn hạn
+VNM,2023,hop_nhat,cash_ratio,0.16990956509489272,lan,tinh_duoc,BS110 / BS310,BS:110; BS:310,chỉ tính tiền và tương đương tiền; tiền gửi có kỳ hạn nằm ở BS120
+VNM,2023,hop_nhat,d_e,0.5038473260455885,lan,tinh_duoc,BS300 / BS400,BS:300; BS:400,Tổng nợ phải trả / Vốn chủ sở hữu
+VNM,2023,hop_nhat,debt_to_assets,0.33503888148703903,ti_le,tinh_duoc,BS300 / BS270,BS:300; BS:270,
+VNM,2023,hop_nhat,vay_tren_von_chu,,lan,khong_xac_dinh,(BS320+BS338) / BS400,BS:338; BS:400,thiếu BS:320
+VNM,2023,hop_nhat,vong_quay_hang_ton_kho,6.141826410491989,lan,uoc_tinh,IS11 / BQ(BS140),IS:11; BS:140(bq),đầu vào độ tin cậy thấp: IS:11=0.60
+VNM,2023,hop_nhat,so_ngay_ton_kho,59.428576388364874,ngay,uoc_tinh,365 / vong_quay_hang_ton_kho,IS:11,đầu vào độ tin cậy thấp: IS:11=0.60
+VNM,2023,hop_nhat,ky_thu_tien_binh_quan,28.544292916215596,ngay,uoc_tinh,BQ(BS131) / IS10 x 365,BS:131(bq); IS:10,ước tính: dùng doanh thu thuần thay doanh thu bán chịu
+VNM,2023,hop_nhat,so_ngay_tra_tien,41.21330443467047,ngay,uoc_tinh,BQ(BS311) / IS11 x 365,BS:311(bq); IS:11,"ước tính: dùng giá vốn thay giá trị mua chịu; đầu vào độ tin cậy thấp: BS:311(bq)=0.50, IS:11=0.60"
+VNM,2023,hop_nhat,ccc,46.75956486991,ngay,uoc_tinh,so_ngay_ton_kho + ky_thu_tien - so_ngay_tra_tien,,ước tính vì kỳ thu tiền và số ngày trả tiền dùng giả định
+VNM,2023,hop_nhat,vong_quay_tai_san,1.1935801024267225,lan,tinh_duoc,IS10 / BQ(BS270),IS:10; BS:270(bq),
+VNM,2023,hop_nhat,vong_quay_tscd,4.909466850240537,lan,uoc_tinh,IS10 / BQ(BS220),IS:10; BS:220(bq),tài sản cố định (BS220) bình quân; đầu vào độ tin cậy thấp: BS:220(bq)=0.60
+VNM,2023,hop_nhat,dupont_bien_loi_nhuan_rong,0.1494039455343886,ti_le,uoc_tinh,LNST / DT,IS:60; IS:10,đầu vào độ tin cậy thấp: IS:60=0.60
+VNM,2023,hop_nhat,dupont_vong_quay_tai_san,1.1935801024267225,lan,tinh_duoc,DT / BQ(TS),IS:10; BS:270(bq),
+VNM,2023,hop_nhat,dupont_don_bay_tai_chinh,1.491047500169242,lan,tinh_duoc,BQ(TS) / BQ(VCSH),BS:270(bq); BS:400(bq),
+VNM,2023,hop_nhat,dupont_roe,0.26589190522638234,ti_le,tinh_duoc,bien_ln x vong_quay_ts x don_bay,,
+VNM,2023,hop_nhat,ebitda,13376581093211.0,dong,uoc_tinh,IS50 + IS23 + CF02 (+ CF02#2),IS:50; IS:23; CF:02,"EBITDA ước tính = LNTT + chi phí lãi vay + khấu hao/phân bổ; chưa loại thu nhập tài chính; thiếu CF:02#2, coi bằng 0"
+VNM,2023,hop_nhat,ebitda_margin,0.22158060948869812,ti_le,uoc_tinh,EBITDA / IS10,IS:10,
+VNM,2023,hop_nhat,net_debt_ebitda,,lan,khong_xac_dinh,(BS320+BS338-BS110) / EBITDA,BS:338; BS:110,thiếu BS320/338/110
+VNM,2023,hop_nhat,net_debt_ebitda_gom_dau_tu_ngan_han,,lan,khong_xac_dinh,(BS320+BS338-BS110-BS120) / EBITDA,BS:338; BS:110; BS:120,thiếu BS320/338/110/120
+VNM,2023,hop_nhat,interest_coverage,31.974468525361356,lan,uoc_tinh,(IS50 + IS23) / IS23,IS:50; IS:23,EBIT chưa loại thu nhập tài chính
+VNM,2023,hop_nhat,tang_truong_doanh_thu,0.006882824282317124,ti_le,tinh_duoc,IS10(t) / (t-1) - 1,IS:10; IS:10(kỳ trước),doanh thu thuần so với cùng kỳ năm trước
+VNM,2023,hop_nhat,tang_truong_loi_nhuan_sau_thue,0.05150429852138383,ti_le,uoc_tinh,IS60(t) / (t-1) - 1,IS:60; IS:60(kỳ trước),"lợi nhuận sau thuế so với cùng kỳ năm trước; đầu vào độ tin cậy thấp: IS:60=0.60, IS:60(kỳ trước)=0.50"
+VNM,2023,hop_nhat,tang_truong_tong_tai_san,0.08643722316541425,ti_le,tinh_duoc,BS270(t) / (t-1) - 1,BS:270; BS:270(kỳ trước),tổng tài sản so với cuối năm trước
+VNM,2023,hop_nhat,tang_truong_phai_thu_khach_hang,0.03760103777459478,ti_le,tinh_duoc,BS131(t) / (t-1) - 1,BS:131; BS:131(kỳ trước),phải thu khách hàng so với cuối năm trước
+VNM,2023,hop_nhat,tang_truong_hang_ton_kho,0.10663867241413039,ti_le,tinh_duoc,BS140(t) / (t-1) - 1,BS:140; BS:140(kỳ trước),hàng tồn kho so với cuối năm trước
+VNM,2023,hop_nhat,cfo,7887423562363.0,dong,tinh_duoc,CF20,CF:20,lưu chuyển tiền thuần từ hoạt động kinh doanh
+VNM,2023,hop_nhat,ocf_tren_lnst,0.8744998165085804,lan,uoc_tinh,CF20 / LNST,CF:20; IS:60,chất lượng lợi nhuận: lưu chuyển tiền thuần từ HĐKD trên lợi nhuận sau thuế; đầu vào độ tin cậy thấp: IS:60=0.60
+VNM,2023,hop_nhat,capex,,dong,khong_xac_dinh,-CF21,,thiếu CF:21
+VNM,2023,hop_nhat,fcf,,dong,khong_xac_dinh,CF20 + CF21,CF:20,thiếu CF:21
+VNM,2023,hop_nhat,fcf_margin,,ti_le,khong_xac_dinh,(CF20 + CF21) / IS10,CF:20; IS:10,thiếu FCF hoặc doanh thu
+VNM,2024,hop_nhat,roe,0.26553015525937607,ti_le,tinh_duoc,IS60 / BQ(BS400),IS:60; BS:400(bq),
+VNM,2024,hop_nhat,roe_cong_ty_me,0.2638283993896166,ti_le,uoc_tinh,IS61 / BQ(BS400 - BS429),IS:61; BS:400(bq),"VCSH của công ty mẹ = VCSH - lợi ích cổ đông không kiểm soát; thiếu BS:429(bq), coi bằng 0"
+VNM,2024,hop_nhat,roa,0.17550463275194245,ti_le,tinh_duoc,IS60 / BQ(BS270),IS:60; BS:270(bq),
+VNM,2024,hop_nhat,ros,0.15300248827456606,ti_le,tinh_duoc,IS60 / IS10,IS:60; IS:10,
+VNM,2024,hop_nhat,gross_margin,0.4141970777608894,ti_le,tinh_duoc,IS20 / IS10,IS:20; IS:10,
+VNM,2024,hop_nhat,operating_margin,0.18765762286309837,ti_le,tinh_duoc,IS30 / IS10,IS:30; IS:10,lợi nhuận thuần từ HĐKD (đã gồm doanh thu/chi phí tài chính)
+VNM,2024,hop_nhat,ban_hang_tren_doanh_thu,0.21620496283272156,ti_le,tinh_duoc,IS25 / IS10,IS:25; IS:10,
+VNM,2024,hop_nhat,quan_ly_tren_doanh_thu,0.02958626793103355,ti_le,tinh_duoc,IS26 / IS10,IS:26; IS:10,
+VNM,2024,hop_nhat,thue_suat_hieu_dung,0.1850711063673466,ti_le,tinh_duoc,(IS51 + IS52) / IS50,IS:51; IS:52; IS:50,
+VNM,2024,hop_nhat,eps_co_ban,4022.0,dong_tren_co_phieu,tinh_duoc,IS70,IS:70,lãi cơ bản trên cổ phiếu theo báo cáo (đã trừ quỹ khen thưởng phúc lợi)
+VNM,2024,hop_nhat,current_ratio,2.0343755128660095,lan,tinh_duoc,BS100 / BS310,BS:100; BS:310,
+VNM,2024,hop_nhat,quick_ratio,1.7183407206493637,lan,tinh_duoc,(BS110+BS120+BS130) / BS310,BS:110; BS:120; BS:130; BS:310,quy ước: tiền + đầu tư tài chính ngắn hạn + phải thu ngắn hạn
+VNM,2024,hop_nhat,cash_ratio,0.12058496081475749,lan,tinh_duoc,BS110 / BS310,BS:110; BS:310,chỉ tính tiền và tương đương tiền; tiền gửi có kỳ hạn nằm ở BS120
+VNM,2024,hop_nhat,d_e,0.5217683563782506,lan,tinh_duoc,BS300 / BS400,BS:300; BS:400,Tổng nợ phải trả / Vốn chủ sở hữu
+VNM,2024,hop_nhat,debt_to_assets,0.3428697634507521,ti_le,tinh_duoc,BS300 / BS270,BS:300; BS:270,
+VNM,2024,hop_nhat,vay_tren_von_chu,,lan,khong_xac_dinh,(BS320+BS338) / BS400,BS:338; BS:400,thiếu BS:320
+VNM,2024,hop_nhat,vong_quay_hang_ton_kho,6.1265632233800575,lan,uoc_tinh,IS11 / BQ(BS140),IS:11; BS:140(bq),đầu vào độ tin cậy thấp: IS:11=0.50
+VNM,2024,hop_nhat,so_ngay_ton_kho,59.57663157822234,ngay,uoc_tinh,365 / vong_quay_hang_ton_kho,IS:11,đầu vào độ tin cậy thấp: IS:11=0.50
+VNM,2024,hop_nhat,ky_thu_tien_binh_quan,28.36138251798458,ngay,uoc_tinh,BQ(BS131) / IS10 x 365,BS:131(bq); IS:10,ước tính: dùng doanh thu thuần thay doanh thu bán chịu; đầu vào độ tin cậy thấp: BS:131(bq)=0.60
+VNM,2024,hop_nhat,so_ngay_tra_tien,38.72607367062022,ngay,uoc_tinh,BQ(BS311) / IS11 x 365,BS:311(bq); IS:11,ước tính: dùng giá vốn thay giá trị mua chịu; đầu vào độ tin cậy thấp: IS:11=0.50
+VNM,2024,hop_nhat,ccc,49.21194042558671,ngay,uoc_tinh,so_ngay_ton_kho + ky_thu_tien - so_ngay_tra_tien,,ước tính vì kỳ thu tiền và số ngày trả tiền dùng giả định
+VNM,2024,hop_nhat,vong_quay_tai_san,1.1470704478805327,lan,tinh_duoc,IS10 / BQ(BS270),IS:10; BS:270(bq),
+VNM,2024,hop_nhat,vong_quay_tscd,4.895568773901046,lan,uoc_tinh,IS10 / BQ(BS220),IS:10; BS:220(bq),tài sản cố định (BS220) bình quân; đầu vào độ tin cậy thấp: BS:220(bq)=0.60
+VNM,2024,hop_nhat,dupont_bien_loi_nhuan_rong,0.15300248827456606,ti_le,tinh_duoc,LNST / DT,IS:60; IS:10,
+VNM,2024,hop_nhat,dupont_vong_quay_tai_san,1.1470704478805327,lan,tinh_duoc,DT / BQ(TS),IS:10; BS:270(bq),
+VNM,2024,hop_nhat,dupont_don_bay_tai_chinh,1.512952399579533,lan,tinh_duoc,BQ(TS) / BQ(VCSH),BS:270(bq); BS:400(bq),
+VNM,2024,hop_nhat,dupont_roe,0.26553015525937607,ti_le,tinh_duoc,bien_ln x vong_quay_ts x don_bay,,
+VNM,2024,hop_nhat,ebitda,13974237947571.0,dong,uoc_tinh,IS50 + CF06 + CF02 (+ CF02#2),IS:50; CF:06; CF:02,"EBITDA ước tính = LNTT + chi phí lãi vay + khấu hao/phân bổ; chưa loại thu nhập tài chính; thiếu CF:02#2, coi bằng 0"
+VNM,2024,hop_nhat,ebitda_margin,0.2261840031398673,ti_le,uoc_tinh,EBITDA / IS10,IS:10,
+VNM,2024,hop_nhat,net_debt_ebitda,,lan,khong_xac_dinh,(BS320+BS338-BS110) / EBITDA,BS:338; BS:110,thiếu BS320/338/110
+VNM,2024,hop_nhat,net_debt_ebitda_gom_dau_tu_ngan_han,,lan,khong_xac_dinh,(BS320+BS338-BS110-BS120) / EBITDA,BS:338; BS:110; BS:120,thiếu BS320/338/110/120
+VNM,2024,hop_nhat,interest_coverage,42.51264902260603,lan,uoc_tinh,(IS50 + CF06) / CF06,IS:50; CF:06,EBIT chưa loại thu nhập tài chính
+VNM,2024,hop_nhat,tang_truong_doanh_thu,0.023417581796223885,ti_le,tinh_duoc,IS10(t) / (t-1) - 1,IS:10; IS:10(kỳ trước),doanh thu thuần so với cùng kỳ năm trước
+VNM,2024,hop_nhat,tang_truong_loi_nhuan_sau_thue,0.04806761293141304,ti_le,uoc_tinh,IS60(t) / (t-1) - 1,IS:60; IS:60(kỳ trước),lợi nhuận sau thuế so với cùng kỳ năm trước; đầu vào độ tin cậy thấp: IS:60(kỳ trước)=0.60
+VNM,2024,hop_nhat,tang_truong_tong_tai_san,0.0451023046899659,ti_le,tinh_duoc,BS270(t) / (t-1) - 1,BS:270; BS:270(kỳ trước),tổng tài sản so với cuối năm trước
+VNM,2024,hop_nhat,tang_truong_phai_thu_khach_hang,-0.0031302530984012034,ti_le,uoc_tinh,BS131(t) / (t-1) - 1,BS:131; BS:131(kỳ trước),phải thu khách hàng so với cuối năm trước; đầu vào độ tin cậy thấp: BS:131=0.60
+VNM,2024,hop_nhat,tang_truong_hang_ton_kho,-0.0720032233782597,ti_le,tinh_duoc,BS140(t) / (t-1) - 1,BS:140; BS:140(kỳ trước),hàng tồn kho so với cuối năm trước
+VNM,2024,hop_nhat,cfo,9685937539346.0,dong,tinh_duoc,CF20,CF:20,lưu chuyển tiền thuần từ hoạt động kinh doanh
+VNM,2024,hop_nhat,ocf_tren_lnst,1.0246532516178712,lan,tinh_duoc,CF20 / LNST,CF:20; IS:60,chất lượng lợi nhuận: lưu chuyển tiền thuần từ HĐKD trên lợi nhuận sau thuế
+VNM,2024,hop_nhat,capex,,dong,khong_xac_dinh,-CF21,,thiếu CF:21
+VNM,2024,hop_nhat,fcf,,dong,khong_xac_dinh,CF20 + CF21,CF:20,thiếu CF:21
+VNM,2024,hop_nhat,fcf_margin,,ti_le,khong_xac_dinh,(CF20 + CF21) / IS10,CF:20; IS:10,thiếu FCF hoặc doanh thu
+VNM,2025,hop_nhat,roe,0.26645722369999775,ti_le,tinh_duoc,IS60 / BQ(BS400),IS:60; BS:400(bq),
+VNM,2025,hop_nhat,roe_cong_ty_me,0.2989064033481519,ti_le,tinh_duoc,IS61 / BQ(BS400 - BS429),IS:61; BS:400(bq); BS:429(bq),VCSH của công ty mẹ = VCSH - lợi ích cổ đông không kiểm soát
+VNM,2025,hop_nhat,roa,0.17374428404327524,ti_le,tinh_duoc,IS60 / BQ(BS270),IS:60; BS:270(bq),
+VNM,2025,hop_nhat,ros,0.14931330522588337,ti_le,tinh_duoc,IS60 / IS10,IS:60; IS:10,
+VNM,2025,hop_nhat,gross_margin,,ti_le,khong_xac_dinh,IS20 / IS10,IS:10,thiếu IS:20
+VNM,2025,hop_nhat,operating_margin,0.1849410895677722,ti_le,tinh_duoc,IS30 / IS10,IS:30; IS:10,lợi nhuận thuần từ HĐKD (đã gồm doanh thu/chi phí tài chính)
+VNM,2025,hop_nhat,ban_hang_tren_doanh_thu,0.21637714790864798,ti_le,tinh_duoc,IS25 / IS10,IS:25; IS:10,
+VNM,2025,hop_nhat,quan_ly_tren_doanh_thu,0.030201333087299883,ti_le,tinh_duoc,IS26 / IS10,IS:26; IS:10,
+VNM,2025,hop_nhat,thue_suat_hieu_dung,0.1919655217829602,ti_le,tinh_duoc,(IS51 + IS52) / IS50,IS:51; IS:52; IS:50,
+VNM,2025,hop_nhat,eps_co_ban,4028.0,dong_tren_co_phieu,tinh_duoc,IS70,IS:70,lãi cơ bản trên cổ phiếu theo báo cáo (đã trừ quỹ khen thưởng phúc lợi)
+VNM,2025,hop_nhat,current_ratio,1.9579168955207298,lan,tinh_duoc,BS100 / BS310,BS:100; BS:310,
+VNM,2025,hop_nhat,quick_ratio,1.5743527054193271,lan,uoc_tinh,(BS110+BS120+BS130) / BS310,BS:110; BS:120; BS:130; BS:310,"quy ước: tiền + đầu tư tài chính ngắn hạn + phải thu ngắn hạn; đầu vào độ tin cậy thấp: BS:110=0.60, BS:120=0.60"
+VNM,2025,hop_nhat,cash_ratio,0.09691425483130132,lan,uoc_tinh,BS110 / BS310,BS:110; BS:310,chỉ tính tiền và tương đương tiền; tiền gửi có kỳ hạn nằm ở BS120; đầu vào độ tin cậy thấp: BS:110=0.60
+VNM,2025,hop_nhat,d_e,0.5460472431127632,lan,tinh_duoc,BS300 / BS400,BS:300; BS:400,Tổng nợ phải trả / Vốn chủ sở hữu
+VNM,2025,hop_nhat,debt_to_assets,0.3531892350283998,ti_le,tinh_duoc,BS300 / BS270,BS:300; BS:270,
+VNM,2025,hop_nhat,vay_tren_von_chu,,lan,khong_xac_dinh,(BS320+BS338) / BS400,BS:338; BS:400,thiếu BS:320
+VNM,2025,hop_nhat,vong_quay_hang_ton_kho,5.881535950029559,lan,uoc_tinh,IS11 / BQ(BS140),IS:11; BS:140(bq),đầu vào độ tin cậy thấp: IS:11=0.50
+VNM,2025,hop_nhat,so_ngay_ton_kho,62.05861922822483,ngay,uoc_tinh,365 / vong_quay_hang_ton_kho,IS:11,đầu vào độ tin cậy thấp: IS:11=0.50
+VNM,2025,hop_nhat,ky_thu_tien_binh_quan,27.484718823529676,ngay,uoc_tinh,BQ(BS131) / IS10 x 365,BS:131(bq); IS:10,ước tính: dùng doanh thu thuần thay doanh thu bán chịu; đầu vào độ tin cậy thấp: BS:131(bq)=0.60
+VNM,2025,hop_nhat,so_ngay_tra_tien,103.3057620342661,ngay,uoc_tinh,BQ(BS311) / IS11 x 365,BS:311(bq); IS:11,"ước tính: dùng giá vốn thay giá trị mua chịu; đầu vào độ tin cậy thấp: BS:311(bq)=0.50, IS:11=0.50"
+VNM,2025,hop_nhat,ccc,-13.762423982511592,ngay,uoc_tinh,so_ngay_ton_kho + ky_thu_tien - so_ngay_tra_tien,,ước tính vì kỳ thu tiền và số ngày trả tiền dùng giả định
+VNM,2025,hop_nhat,vong_quay_tai_san,1.1636222490717243,lan,tinh_duoc,IS10 / BQ(BS270),IS:10; BS:270(bq),
+VNM,2025,hop_nhat,vong_quay_tscd,5.0037448173814445,lan,tinh_duoc,IS10 / BQ(BS220),IS:10; BS:220(bq),tài sản cố định (BS220) bình quân
+VNM,2025,hop_nhat,dupont_bien_loi_nhuan_rong,0.14931330522588337,ti_le,tinh_duoc,LNST / DT,IS:60; IS:10,
+VNM,2025,hop_nhat,dupont_vong_quay_tai_san,1.1636222490717243,lan,tinh_duoc,DT / BQ(TS),IS:10; BS:270(bq),
+VNM,2025,hop_nhat,dupont_don_bay_tai_chinh,1.5336172074220875,lan,tinh_duoc,BQ(TS) / BQ(VCSH),BS:270(bq); BS:400(bq),
+VNM,2025,hop_nhat,dupont_roe,0.26645722369999775,ti_le,tinh_duoc,bien_ln x vong_quay_ts x don_bay,,
+VNM,2025,hop_nhat,ebitda,14092034867703.0,dong,uoc_tinh,IS50 + CF06 + CF02 (+ CF02#2),IS:50; CF:06; CF:02,"EBITDA ước tính = LNTT + chi phí lãi vay + khấu hao/phân bổ; chưa loại thu nhập tài chính; thiếu CF:02#2, coi bằng 0"
+VNM,2025,hop_nhat,ebitda_margin,0.22352028962953938,ti_le,uoc_tinh,EBITDA / IS10,IS:10,
+VNM,2025,hop_nhat,net_debt_ebitda,,lan,khong_xac_dinh,(BS320+BS338-BS110) / EBITDA,BS:338; BS:110,thiếu BS320/338/110
+VNM,2025,hop_nhat,net_debt_ebitda_gom_dau_tu_ngan_han,,lan,khong_xac_dinh,(BS320+BS338-BS110-BS120) / EBITDA,BS:338; BS:110; BS:120,thiếu BS320/338/110/120
+VNM,2025,hop_nhat,interest_coverage,36.757611002998125,lan,uoc_tinh,(IS50 + CF06) / CF06,IS:50; CF:06,EBIT chưa loại thu nhập tài chính
+VNM,2025,hop_nhat,tang_truong_doanh_thu,0.020447132897492448,ti_le,tinh_duoc,IS10(t) / (t-1) - 1,IS:10; IS:10(kỳ trước),doanh thu thuần so với cùng kỳ năm trước
+VNM,2025,hop_nhat,tang_truong_loi_nhuan_sau_thue,-0.0041578020105372815,ti_le,tinh_duoc,IS60(t) / (t-1) - 1,IS:60; IS:60(kỳ trước),lợi nhuận sau thuế so với cùng kỳ năm trước
+VNM,2025,hop_nhat,tang_truong_tong_tai_san,-0.031548054976210604,ti_le,tinh_duoc,BS270(t) / (t-1) - 1,BS:270; BS:270(kỳ trước),tổng tài sản so với cuối năm trước
+VNM,2025,hop_nhat,tang_truong_phai_thu_khach_hang,-0.019085495430495536,ti_le,uoc_tinh,BS131(t) / (t-1) - 1,BS:131; BS:131(kỳ trước),phải thu khách hàng so với cuối năm trước; đầu vào độ tin cậy thấp: BS:131(kỳ trước)=0.60
+VNM,2025,hop_nhat,tang_truong_hang_ton_kho,0.2026502676550539,ti_le,tinh_duoc,BS140(t) / (t-1) - 1,BS:140; BS:140(kỳ trước),hàng tồn kho so với cuối năm trước
+VNM,2025,hop_nhat,cfo,8668137048520.0,dong,tinh_duoc,CF20,CF:20,lưu chuyển tiền thuần từ hoạt động kinh doanh
+VNM,2025,hop_nhat,ocf_tren_lnst,0.9208110077946341,lan,tinh_duoc,CF20 / LNST,CF:20; IS:60,chất lượng lợi nhuận: lưu chuyển tiền thuần từ HĐKD trên lợi nhuận sau thuế
+VNM,2025,hop_nhat,capex,,dong,khong_xac_dinh,-CF21,,thiếu CF:21
+VNM,2025,hop_nhat,fcf,,dong,khong_xac_dinh,CF20 + CF21,CF:20,thiếu CF:21
+VNM,2025,hop_nhat,fcf_margin,,ti_le,khong_xac_dinh,(CF20 + CF21) / IS10,CF:20; IS:10,thiếu FCF hoặc doanh thu
